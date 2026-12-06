@@ -407,7 +407,7 @@ const D = {
   "iedc": {
    "name": "IEDC GMC Kozhikode",
    "tag": "Ecosystem",
-   "role": "Student Lead · early advocate",
+   "role": "Founding member and lead · early advocate",
    "text": "Pushed for an Innovation and Entrepreneurship Development Centre at the medical college, driven by a vision of a biomedical technology corridor from Malabar. Launched on 16 May 2026 and now building a workflow with NIT Calicut, the Kerala Startup Mission, TinkerHub and TinkerSpace.",
    "links": [
     {
@@ -723,7 +723,7 @@ const D = {
   {
    "cat": "Ecosystems",
    "title": "IEDC, GMC Kozhikode",
-   "role": "Student Lead · early advocate",
+   "role": "Founding member and lead · early advocate",
    "text": "Pushed for an Innovation and Entrepreneurship Development Centre at the medical college, driven by a vision of a biomedical technology corridor originating from Malabar. Launched on 16 May 2026 and now building a workflow with NIT Calicut, the Kerala Startup Mission, TinkerHub and TinkerSpace.",
    "result": "Ideathons, programmes and summits delivered",
    "img": "p-nitvisit.jpg",
@@ -1268,7 +1268,7 @@ const D = {
   {
    "name": "IEDC GMC Kozhikode",
    "mono": "IE",
-   "rel": "Student Lead",
+   "rel": "Founding member and lead",
    "logo": "logo-iedc.png",
    "hasLogo": true
   },
@@ -1345,7 +1345,7 @@ const D = {
   {
    "name": "Government Medical College, Kozhikode",
    "mono": "GMC",
-   "rel": "Generalist · Literary Club Secretary · IEDC Student Lead",
+   "rel": "Generalist · Literary Club Secretary · IEDC founding member and lead",
    "logo": "logo-gmckkd.png",
    "hasLogo": true
   },

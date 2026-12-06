@@ -72,7 +72,7 @@ Homepage services overlay groups these as: Edtech systems, Events, Brand, MedTec
 | Founder / strategist | **Medinn** | Strategist behind MedTech Malabar |
 | Edtech Growth Strategist and **COO** | **Cytokine Lectures** | 3+ years; Head of Operations from 2022, later COO. The biggest piece of the Medinn story |
 | **Outreach Lead** | **MEDPG Calicut** | Since July 2026. Offline NEET PG programme; podcasts, posters; Evolve 60-day MCQ campaign |
-| Founding member and lead (site: "Student Lead") | **IEDC GMC Kozhikode** | Launched 16 May 2026. **(check: "lead" vs "Student Lead")** |
+| Founding member and lead (confirmed 6 Dec 2026; site updated) | **IEDC GMC Kozhikode** | Launched 16 May 2026. **(check: "lead" vs "Student Lead")** |
 | Marketing and Outreach Head | **Med/Acc** | Medical accelerator; started as Consulting Intern (2025) on clinical validation and product evaluation |
 | Undergraduate Student Lead | **Doctors AI** | Since 2024; also undergraduate student member of ICAIM |
 | Distribution partner | **KNYA Medical Apparel** | Scrubs via campus and student ambassadors, 2025 onwards |
@@ -206,7 +206,9 @@ Cytokine Lectures, MEDPG Calicut, Doctor Bhatia's, DOPA, Doc Tutorials, Maya Edu
 
 - LinkedIn newsletter URL (to replace profile-link "Follow" buttons and add a Subscribe button).
 - Whether to register Medinn as a company or media house, and what a media house would sell. Name options were discussed; nothing decided.
-- Exact title wording: "Founding member and lead" vs "Student Lead" at IEDC.
+- (Resolved 6 Dec 2026) IEDC title is "Founding member and lead".
+- Company registration: confirmed NOT registered (6 Dec 2026).
+- Publication count: owner will supply an ORCID record; update the "4-time published" wording from it.
 - Confirm: Gandhi College = Government Medical College, Kozhikode; makerspace = TinkerSpace; IIM Kozhikode mention.
 - Update the site's Research section to say "4-time published" if that is accurate.
 - Career direction was still open (a list of options was prepared). You are weighing outside opportunities (e.g. a CEO vacancy poster I advised a short inquiry email for, with no payment or ID shared) against building in Kerala. Intent stated: stay in Malabar.
