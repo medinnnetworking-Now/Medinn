@@ -25,6 +25,8 @@ MedTech Malabar turns genuine curiosity into building. It gives curious doctors,
 4. **Validate.** Clinical Validation Desk (study design, ethics submissions), regulatory and standards clinic, pilot placements. Output: validation data and, where possible, a paper.
 5. **Launch.** Incubation with the partner hospital, mentors, KSUM and IEDC links, demo day. Output: teams ready to incorporate and raise.
 
+Diagnostics thread: teardown labs and an Open Diagnostics hackathon on closed lab and IVD systems, detailed in `DIAGNOSTICS.md`.
+
 Cross-cutting: a **Careers in MedTech** series (talks and 1:1s with people working in industry, regulation, hospital administration and startups), so that "diverging" has visible, honest examples rather than guesses.
 
 ## 5. Choosing domains from disease burden

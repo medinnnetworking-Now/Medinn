@@ -53,6 +53,8 @@ Burden evidence to collect (VERIFY, do not publish until sourced): Kerala preval
 
 Rule from the thesis: every software project must name the hardware or measurement it depends on.
 
+Diagnostics (open point-of-care and lab systems): see `DIAGNOSTICS.md`.
+
 ## 5. Programme and activities (what actually creates traction)
 **Pipeline (existing): Ideation, Prototyping, Product, Startup.** Concrete activities per stage:
 
