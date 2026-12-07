@@ -73,7 +73,7 @@ Homepage services overlay groups these as: Edtech systems, Events, Brand, MedTec
 | Edtech Growth Strategist and **COO** | **Cytokine Lectures** | 3+ years; Head of Operations from 2022, later COO. The biggest piece of the Medinn story |
 | **Outreach Lead** | **MEDPG Calicut** | Since July 2026. Offline NEET PG programme; podcasts, posters; Evolve 60-day MCQ campaign |
 | Founding member and lead (confirmed 6 Dec 2026; site updated) | **IEDC GMC Kozhikode** | Launched 16 May 2026. **(check: "lead" vs "Student Lead")** |
-| Marketing and Outreach Head | **Med/Acc** | Medical accelerator; started as Consulting Intern (2025) on clinical validation and product evaluation |
+| ~~Marketing and Outreach Head~~ | ~~Med/Acc~~ (DROPPED 7 Dec 2026: owner has no ties) | Medical accelerator; started as Consulting Intern (2025) on clinical validation and product evaluation |
 | Undergraduate Student Lead | **Doctors AI** | Since 2024; also undergraduate student member of ICAIM |
 | Distribution partner | **KNYA Medical Apparel** | Scrubs via campus and student ambassadors, 2025 onwards |
 | Freelance brand strategist | Various | RM Healthcare (Nilambur), Reezet Health (shelved), Project HealthSpan |
@@ -239,3 +239,8 @@ Cytokine Lectures, MEDPG Calicut, Doctor Bhatia's, DOPA, Doc Tutorials, Maya Edu
 - IEDC CMC team: nodal officers Dr. Shaji S Nair (HOD Biochemistry), Dr. Rojith K Balakrishnan (Medicine), Dr. Trinette D'Couto (Paediatrics); student leads Dr. Sidharth Narayanan and Shishir O Raghavan; eight sub-leads.
 - Projects from Build for CMC: CliniKit, OBDM, BrightSteps, BreatheQuest, IV Automation (IR drop counter), IV infusion controller (concept), BrainLine, EpiLog, and others.
 - Owner's position: TinkerHub is the one reliable supportive ecosystem; IEDC and the college depend on individual professors, so the plan is designed to outlast transfers.
+
+## 17. Updated 7 Dec 2026
+
+- **Med/Acc: dropped. Owner has no ties.** Still listed on the public site (content.js, index.html, classic.html: universe node, logo, proof lines, timeline); remove if the owner wants the site corrected.
+- Very likely joining a **diagnostics and lab chain** with **RM Healthcare**: educational content and podcasting for labs, diagnostics, preventive medicine, AI and tech. Declared in the MedTech Malabar proposal's interests.
