@@ -29,12 +29,32 @@ def link_refs(s):
         return ''.join(f'<a class="ref" href="#ref-{n}">[{n}]</a>' for n in nums)
     return re.sub(r'\s*\[(\d+(?:,\s*\d+)*)\]',lambda m:r(m),s)
 CRIT=("Nobody gives us a written instruction","We often call this respect","Perhaps the real measure")
+FIGS=[("I remember standing for over two and a half hours","s02-ward","critique","The ward round: my STAND bar runs down at 2:20 of 2:30."),
+("Then I noticed something else","s03-reflex","critique","The corridor: nobody is told to stand. Everyone knows."),
+("One of the most visible expressions","s04-honorific","insight","The question before the question: what do I call you?"),
+("In my first year, during my anatomy posting","s05-logbook","critique","The logbook: &ldquo;Dr.&rdquo; before the name, no &ldquo;Sir&rdquo; after it."),
+("During my obstetrics posting","s06-roster","critique","The roster: a question about a schedule becomes a question about my college."),
+("In a final-year medicine ward class","s07-class","critique","The class: the room laughs. The dignity bar empties."),
+("The clearest illustration of institutional dependency","s08-gate","critique","The signature gate: a junior resident&rsquo;s line, in Malayalam, as a tool to silence dissent."),
+("But something else has become entangled","s10-entangled","critique","Clinical role and human deference, tangled together."),
+("The most striking study concerns the chair","s15-chair","evidence","The chair: doctors sat in 38 of 60 encounters when it was within three feet of the bed, against 5 of 65 without it."),
+("Nor does it stay with faculty.","s12-survey87","evidence","87% of seniors expected &ldquo;Sir&rdquo; or &ldquo;Madam&rdquo; in a survey of 240 students."),
+("We often call this respect.","s11-fear","insight","Two identical rooms. In one, you fear the cost of speaking."),
+("Lefroy and colleagues describe this uncertainty","s13-survey43","evidence","UK junior doctors: 43% used first names, 71% found those consultants more approachable."),
+("Imagine a medical college","s14-asked","insight","What if everyone stated how they would like to be addressed?"),
+]
+FIGN=[0]
+def figure(f,c,cap):
+    FIGN[0]+=1
+    return f'<figure class="fig {c}"><img class="px" src="/essays/img/px-{f}.png" width="960" height="396" loading="lazy" alt="Pixel scene. {cap}"><figcaption><b>Fig. {FIGN[0]}</b> &middot; {cap}</figcaption></figure>'
 out=[]
 for st,t in body_items:
     if st=='Heading2': out.append(f'<h2>{e(t)}</h2>'); continue
     para=link_refs(e(t))
     cls=' class="crit"' if t.startswith(CRIT) else ''
     out.append(f'<p{cls}>{para}</p>')
+    for pre,f,c,cap in FIGS:
+        if t.startswith(pre): out.append(figure(f,c,cap))
 txt='\n'.join(out)
 # reference list
 def fmt_ref(i,r):
@@ -55,7 +75,7 @@ head=head.replace('keep-the-lights-on',SL)
 head=re.sub(r'(og:title" content=")[^"]*',r'\g<1>'+e(T),head); head=re.sub(r'(og:description" content=")[^"]*',r'\g<1>'+e(D),head)
 head=head.replace('bilmc-002-og.jpg','bilmc-003-og.jpg').replace('Article 002','Article 003').replace('</head>','')
 page=f'''{head}
-<style>@font-face{{font-family:'Noto Sans Malayalam';src:url(/essays/fonts/noto-sans-malayalam.ttf);unicode-range:U+0D00-0D7F,U+200C-200D}}.prose p{{font-family:var(--serif),'Noto Sans Malayalam',serif}}.prose .ref{{font-family:var(--mono);font-size:.7em;color:var(--blue);text-decoration:none;vertical-align:super;margin-left:2px}}.abs{{border:3px solid var(--black);padding:18px 22px;margin:30px 0 0;font-size:.95em;line-height:1.55}}.abs b{{font-family:var(--mono);font-size:.7em;letter-spacing:.1em;text-transform:uppercase;color:var(--red);display:block;margin-bottom:6px}}.abs .kw{{font-family:var(--mono);font-size:.75em;margin-top:10px;color:var(--grey)}}.decl{{font-family:var(--mono);font-size:13px;line-height:1.6;color:var(--grey);margin-top:34px;border-top:1px solid var(--line);padding-top:14px}}</style></head><body>
+<style>@font-face{{font-family:'Noto Sans Malayalam';src:url(/essays/fonts/noto-sans-malayalam.ttf);unicode-range:U+0D00-0D7F,U+200C-200D}}.prose p{{font-family:var(--serif),'Noto Sans Malayalam',serif}}.prose figure.fig img.px{{image-rendering:pixelated;border:0}}.prose .ref{{font-family:var(--mono);font-size:.7em;color:var(--blue);text-decoration:none;vertical-align:super;margin-left:2px}}.abs{{border:3px solid var(--black);padding:18px 22px;margin:30px 0 0;font-size:.95em;line-height:1.55}}.abs b{{font-family:var(--mono);font-size:.7em;letter-spacing:.1em;text-transform:uppercase;color:var(--red);display:block;margin-bottom:6px}}.abs .kw{{font-family:var(--mono);font-size:.75em;margin-top:10px;color:var(--grey)}}.decl{{font-family:var(--mono);font-size:13px;line-height:1.6;color:var(--grey);margin-top:34px;border-top:1px solid var(--line);padding-top:14px}}</style></head><body>
 <div class="wrap">
  <div class="run"><a href="/before-i-leave-medical-college">&larr; Before I Leave Medical College</a><span class="tag insight">Article 003</span></div>
  <header class="head">

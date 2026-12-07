@@ -1,0 +1,22 @@
+[
+ {"name":"s01-title","scene":"title","line":"01","off":2.6},
+ {"name":"s02-ward","scene":"ward","line":"06","off":6.5},
+ {"name":"s03-reflex","scene":"corridor","line":"07","off":3.4},
+ {"name":"s04-honorific","scene":"cave","line":"31","off":2.2},
+ {"name":"s05-logbook","scene":"logbook","line":"11","off":6.3},
+ {"name":"s06-roster","scene":"roster","line":"15","off":3.4},
+ {"name":"s07-class","scene":"class","line":"17","off":6.8},
+ {"name":"s07b-tear","scene":"class","line":"19","off":1.2},
+ {"name":"s08-gate","scene":"gate","line":"22","off":0.8},
+ {"name":"s09-withheld","scene":"gate","line":"25","off":1.6},
+ {"name":"s10-entangled","scene":"corridor","line":"10","off":3.2},
+ {"name":"s11-fear","scene":"fear","line":"34","off":2.2},
+ {"name":"s12-survey87","scene":"cave","line":"30","off":2.6},
+ {"name":"s13-survey43","scene":"induct","line":"40","off":2.8},
+ {"name":"s14-asked","scene":"induct","line":"39","off":3.8},
+ {"name":"s15-chair","scene":"bedside","line":"37","off":4.6},
+ {"name":"s16-hope","scene":"bedside","line":"38","off":1.2},
+ {"name":"s17-save","scene":"save","line":"46","off":3.6},
+ {"name":"x-bedside-ask","scene":"bedside","line":"36","off":1.5},
+ {"name":"x-limit","scene":"limit","line":"44","off":9.6}
+]
