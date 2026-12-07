@@ -228,8 +228,7 @@ Cytokine Lectures, MEDPG Calicut, Doctor Bhatia's, DOPA, Doc Tutorials, Maya Edu
 ## 15. Added 7 Dec 2026 (owner's account)
 
 - COO of Cytokine Lectures (recorded content for clinicians to skill up), running operations 3 to 4 years.
-- Preventive nutrition startup: referral network of doctors and dietitians for metabolic health, preventive orthopaedics, postpartum and postmenopausal health.
-- Part of **Midam Health** (current).
+- Co-founder of **Mitham Wellness** (mithamwellness.com): doctor-led, nutrition-based preventive guidance for lifestyle diseases; a referral network of doctors and dietitians (metabolic health, preventive orthopaedics, postpartum, postmenopausal). First branch **Mitham Health** (diabetes, cholesterol, blood pressure, fatty liver, weight); first pilot cohort, 30-day Nutritional Reset, from 1 Dec 2026 in Tirur, Kaavilakkad. Next branch: Mitham Mind. Co-founded with another GMC Kozhikode alumnus.
 - Trained clinician with **4 published research papers** (ORCID https://orcid.org/0009-0004-6361-5050).
 - MedTech Malabar: plan for a **medical device museum at NMCH, GMC Kozhikode** with the Superintendent's support; open-source projects through CMC and IEDC CMC, commercial projects through KMCT Medical College; zonal competitions with the IMA MSN Students Union; IV drop-count IR sensor prototype came from Build for CMC.
 - Declared: no other conflicts of interest beyond the listed ventures. Part time on MedTech Malabar.
