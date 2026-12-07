@@ -124,7 +124,7 @@ window.render = function (t) {
   const seg = SEG.find(s => t >= s.t0 && t < s.t1) || SEG[SEG.length - 1];
   fb.clear(C.ink);
   let r;
-  if (seg.type === 'hop') { r = overworld(fb, { t: t - seg.t0 }, seg.from, seg.to, HOP); }
+  if (seg.type === 'hop') { r = overworld(fb, { t: t - seg.t0 }, seg.from - 1, seg.to - 1, HOP); }
   else {
     const st = { t: t - seg.t0, L: seg.L, dur: seg.dur, ml: ML_INK };
     r = DRAW[seg.S.id](fb, st); drawDialog(seg, t);
