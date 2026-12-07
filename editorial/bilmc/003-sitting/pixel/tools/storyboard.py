@@ -18,6 +18,7 @@ rows = [('s01-title', 'Six people, all standing. Colour code: red critique, blac
 ('s14-asked', 'What if everyone stated how they would like to be addressed?'),
 ('s15-chair', 'Evidence: a chair near the bed. Seated in 38 of 60 encounters vs 5 of 65.'),
 ('s16-hope', 'Someone sits. Authority, without unquestionability.'),
+('s18-note', 'A note: this is my experience, not everyone\'s. The hierarchy that exists.'),
 ('s17-save', 'Save point. Not yet.')]
 red = {'s02-ward','s03-reflex','s05-logbook','s06-roster','s07-class','s07b-tear','s08-gate','s09-withheld','s10-entangled'}
 blue = {'s12-survey87','s13-survey43','s15-chair'}

@@ -1,7 +1,7 @@
 // scenes.js — the twelve places + the overworld road. Each draw(fb, st) returns {lut, regions?, mos?, shake?, pick?, lutB?}
 import { W, H, FB, C, T, LUT, RGB, NPAL, darken, whiten, bayer, bayer8, hash, vnoise, clamp, ss, eio, eo, lerp } from './px.js';
 import { text, textW, textOutlined } from './font.js';
-import { scaleBlit, layer, outline, person, bubble, tag, chair, bench, bed, drip, door, windowPane, floorTiles, wallFill, logbook, meter } from './sprites.js';
+import { ceilLight, clock, board, plant, curtain, monitor, locker, exitSign, sanitizer, shelf, desk, banner, skeleton, KIND, scaleBlit, layer, outline, person, bubble, tag, chair, bench, bed, drip, door, windowPane, floorTiles, wallFill, logbook, meter } from './sprites.js';
 import { win, card, hand, portrait } from './ui.js';
 import { drawFootage, RAMPS } from './footage.js';
 
@@ -18,7 +18,8 @@ export const LUTX = {
 const ctext = (fb, s, cx, y, c, sh = C.ink, sc = 1) => text(fb, s, Math.round(cx - textW(s, sc) / 2), y, c, sh, sc);
 const ph = (st, id) => st.t - (st.L[id] ? st.L[id].a : 1e9);
 const stars = (fb, t, h) => { for (let i = 0; i < 70; i++) { const x = (hash(i, 1) * W) | 0, y = (hash(i, 2) * h) | 0; if (((t * 2 + hash(i, 3) * 9) | 0) % 5) fb.px(x, y, hash(i, 4) > .8 ? C.white : C.steel); } };
-function crowd(fb, list) { const l = layer(); list.slice().sort((a, b) => a.y - b.y).forEach(p => person(l, p.x, p.y, p)); outline(l); fb.blit(l, 0, 0); }
+function shadow(fb, x, y, r) { for (let dx = -r; dx <= r; dx++) for (let dy = -1; dy <= 1; dy++) { if ((dx / r) ** 2 + (dy / 1.6) ** 2 <= 1 && bayer(x + dx, y + dy) < (dy === 0 ? .85 : .45)) fb.px(x + dx, y + dy, C.night); } }
+function crowd(fb, list) { list.forEach((p, i) => { if (p.seed === undefined && p.kind !== 'hero') p.seed = i + 3; }); const l = layer(); const ord = list.slice().sort((a, b) => a.y - b.y); ord.forEach(p => { if (p.pose !== 'sit' && p.pose !== 'sitslump') shadow(fb, Math.round(p.x), Math.round(p.y), Math.round(6 * (KIND[p.kind || 'hero'].u * 1.62))); }); ord.forEach(p => person(l, p.x, p.y, p)); outline(l); fb.blit(l, 0, 0); }
 // memory flash: the author's footage as a cartridge screen (thumbnail expands, mosaic, plays in 4 greens)
 const FLASH = (fb, st, id, a, dur, regions) => {
   const p = st.t - a; if (p < 0 || p > dur) return null;
@@ -72,7 +73,7 @@ function sTitle(fb, st) {
     textOutlined(fb, 'STANDING', 160 - Math.round(textW('STANDING', 3) / 2), 22, (y) => y < 3 ? C.yellow : y < 5 ? C.amber : C.orange, C.ink, 3);
     ctext(fb, 'A WARD ROUND IN 16 BITS', 160, 56, C.silver, C.ink); ctext(fb, 'BEFORE I LEAVE MEDICAL COLLEGE  ·  003', 160, 68, C.steel, C.ink);
     if (t > 1.8 && Math.floor(t * 2) % 2 === 0) ctext(fb, 'PRESS START', 160, 90, C.white, C.ink);
-    ctext(fb, 'DRAFT CUT · PLACEHOLDER VOICE', 160, 3, C.steel, null);
+    if (!/plate=1/.test(location.search)) ctext(fb, 'DRAFT CUT · PLACEHOLDER VOICE', 160, 3, C.steel, null);
     return { lut: darken(LUT.full, 1 - clamp(t / .8, 0, 1)) };
   }
   const p = t - na;
@@ -96,6 +97,7 @@ function sWard(fb, st) {
   wallFill(fb, Y0, C.silver, C.white); floorTiles(fb, Y0, C.silver, C.steel);
   windowPane(fb, 160, 22, 36, 30); windowPane(fb, 204, 22, 36, 30);
   fb.rect(250, 22, 44, 28, C.ink); drawFootage(fb, 'F2', t, 252, 24, 40, 24, RAMPS.c8, false); fb.rect(268, 50, 8, 3, C.slate);
+  ceilLight(fb, 150); ceilLight(fb, 262); curtain(fb, 0, 40, 30, 74, C.teal, C.green); plant(fb, 304, Y0 + 14, 1); monitor(fb, 108, 34, t);
   bed(fb, 118, Y0 + 8, { patient: 'lie' }); drip(fb, 100, Y0 + 8, t);
   const ache = p > .15;
   crowd(fb, [
@@ -117,7 +119,9 @@ function sCorridor(fb, st) {
   const t = st.t, dp = ph(st, '07'), up = dp > 1.2, open = clamp((dp - .5) / .5, 0, 1);
   wallFill(fb, Y0, C.slate, C.steel); floorTiles(fb, Y0, C.steel, C.slate);
   for (let i = 0; i < 5; i++) { fb.rect(20 + i * 62, 30, 20, 40, C.ink); fb.rect(22 + i * 62, 32, 16, 36, C.dslate); }
-  door(fb, 270, Y0 + 2, open, 24, 56); fb.rect(244, Y0 - 62, 14, 6, C.green); text(fb, 'ICU', 245, Y0 - 61, C.white, null);
+  for (let i = 0; i < 5; i++) ceilLight(fb, 24 + i * 62, 3, 30);
+  board(fb, 44, 34, 34, 26); sanitizer(fb, 126, 104); plant(fb, 236, Y0 + 14, 1); fb.rect(0, Y0 + 22, W, 2, C.amber);
+  door(fb, 270, Y0 + 2, open, 24, 56); exitSign(fb, 282, 50);
   bench(fb, 30, Y0 + 12, 96);
   const cs = [['hero', 54], ['intern', 78], ['student', 100]].map(([k, x], i) => ({ kind: k, x, y: Y0 + 12, pose: up ? 'stand' : 'sit', f: 1, t, seed: i, mood: up && k === 'hero' ? 'flat' : 'neutral', dy: 0 }));
   const sx = 262 - 40 * ss(1, 3.5, dp);
@@ -139,6 +143,7 @@ function sLogbook(fb, st) {
   wallFill(fb, Y0, C.tan, C.sand); floorTiles(fb, Y0, C.brown, C.dbrown);
   windowPane(fb, 20, 20, 50, 40, C.yellow, C.orange);
   fb.rect(140, 100, 180, 6, C.dbrown); fb.rect(146, 106, 4, 14, C.dbrown); fb.rect(306, 106, 4, 14, C.dbrown);
+  shelf(fb, 74, 10, 58, 2, 'jars'); skeleton(fb, 100, Y0 + 4);
   logbook(fb, 150, 14, 160, 86);
   text(fb, 'ANATOMY POSTING', 158, 20, C.dbrown, null); text(fb, 'REFLECTION', 158, 30, C.dbrown, null);
   ['Dr. ------- took us', 'through the plexus.', 'Dr. ------- showed', 'the dissection.', 'Dr. ------- and group', 'were kind to teach.'].forEach((s, i) => text(fb, s, 158, 44 + i * 9, C.umber, null)); 
@@ -159,6 +164,7 @@ function sRoster(fb, st) {
   wallFill(fb, Y0, C.dslate, C.slate); floorTiles(fb, Y0, C.steel, C.slate);
   win(fb, 40, 16, 150, 76, 'ink'); ctext(fb, 'OBSTETRICS · DUTY ROSTER', 115, 22, C.ink, null); fb.hline(46, 184, 32, C.ink);
   for (let r = 0; r < 5; r++) { text(fb, ['MON', 'TUE', 'WED', 'THU', 'FRI'][r], 48, 38 + r * 10, C.ink, null); text(fb, r < 2 ? 'NIGHT ??' : r === 3 ? '???' : 'DAY ?', 90, 38 + r * 10, C.crimson, null); fb.hline(88, 180, 46 + r * 10, C.steel); }
+  clock(fb, 214, 18, t * 2); board(fb, 238, 8, 66, 34); plant(fb, 18, Y0 + 14, 1); ceilLight(fb, 90); ceilLight(fb, 250);
   crowd(fb, [{ kind: 'hero', x: 70, y: Y0 + 8, f: 1, t, mood: a15 > 0 ? 'sad' : 'neutral' }, { kind: 'sr', x: 238, y: Y0 + 8, f: -1, t, pose: a15 > 0 ? 'point' : 'stand' }]); tag(fb, 238, Y0 - 52, 'PROFESSOR');
   if (a14 > .6 && a15 < 0) bubble(fb, 76, Y0 - 38, 'DUTY?', {});
   if (a15 > 0) { const bs = ['WHICH COLLEGE?', 'ARE YOU AN FMG?']; for (let i = 0; i <= Math.min(1, Math.floor(a15 / 1.6)); i++) bubble(fb, 214 - 24 * i, Y0 - 56 - 16 * i, bs[i], { fill: C.pink, col: C.crimson }); }
@@ -170,11 +176,13 @@ function sRoster(fb, st) {
 function sClass(fb, st) {
   const t = st.t, a17 = ph(st, '17'), a19 = ph(st, '19'), a20 = ph(st, '20'), tr = a19 > 0.2;
   wallFill(fb, Y0, C.dslate, C.slate); floorTiles(fb, Y0, C.slate, C.dslate);
-  fb.rect(220, 20, 70, 44, C.night); fb.rect(222, 22, 66, 40, C.dslate); text(fb, 'MEDICINE', 234, 36, C.white, null);
+  fb.rect(220, 20, 70, 44, C.night); fb.rect(222, 22, 66, 40, C.dslate); text(fb, 'MEDICINE', 234, 36, C.white, null); fb.rect(220, 64, 70, 2, C.dbrown);
+  windowPane(fb, 16, 20, 40, 32, C.cyan, C.blue); windowPane(fb, 66, 20, 40, 32, C.cyan, C.blue); clock(fb, 150, 20, t * 2); ceilLight(fb, 110); ceilLight(fb, 170, 3, 30);
   const dig = clamp(1 - Math.max(0, a17) / (st.L['19'].a - st.L['17'].a + 3), 0, 1);
   const rows = []; for (let r = 0; r < 3; r++) for (let c = 0; c < 4; c++) rows.push({ kind: ['student', 'intern'][(r + c) % 2], x: 22 + c * 52 + r * 10, y: Y0 + 4 + r * 7, pose: 'sit', f: 1, t: tr ? 0 : t, seed: r * 4 + c, mood: tr ? 'flat' : 'neutral' });
   rows.splice(5, 1);
   crowd(fb, [...rows, { kind: 'hero', x: 88, y: Y0 + 10, pose: 'sit', f: 1, t, mood: a17 > 2 ? 'sad' : 'neutral', tear: tr }, { kind: 'prof', x: 240, y: Y0 + 8, f: -1, t: tr ? 0 : t, pose: 'point' }]);
+  for (let r = 0; r < 3; r++) for (let c = 0; c < 4; c++) if (!(r * 4 + c === 5)) desk(fb, 22 + c * 52 + r * 10 - 12, Y0 + 11 + r * 7, 26);
   tag(fb, 240, Y0 - 64, 'PROFESSOR');
   [['SO MUCH THINKING!', .5], ['STRESS...!', 3.2], ['LOOK AT THAT HAIR!', 6.2]].forEach(([s, a]) => { if (a17 > a && a17 < a + 2.6 && a19 < 0) bubble(fb, 236, Y0 - 76, s, { fill: C.pink, col: C.crimson }); });
   if (a17 > 1 && !tr) for (let i = 0; i < Math.min(8, Math.floor((a17 - 1) * 1.6)); i++) { const x = 50 + (hash(i, 3) * 150 | 0), yy = (Y0 - 16 - ((t * 20 + hash(i, 4) * 40) % 40)) | 0; if (Math.floor(t * 6 + i) % 3) text(fb, 'HA', x, yy, C.silver, null); }
@@ -203,7 +211,7 @@ function sGate(fb, st) {
   const hp = a26 > 4 ? lerp(1, .58, ss(4, 4.5, a26)) : 1; meter(fb, 10, 21, 148, 'HP', hp, C.lime, C.green);
   win(fb, 84, 98, 130, 30, 'author'); text(fb, 'YOU', 90, 103, C.white, C.night); const sp = a25 > 0 ? clamp(1 - (a25 / 6) * .35, .4, 1) : 1; meter(fb, 90, 114, 118, 'STAND', a26 > 4 ? sp - .2 * ss(4, 4.5, a26) : sp, C.lime, C.green);
   if (a22 > 0 && a22 < 9 && st.ml) { win(fb, 70, 36, 244, 30, 'ink'); fb.blit(st.ml, 78, 41); }
-  if (a25 > 0 && a25 < 3) { win(fb, 80, 8, 224, 17, 'crit'); ctext(fb, 'SIGNATURE WITHHELD?', 192, 14, C.white, C.ink); }
+  if (a25 > 0 && a25 < 3) { win(fb, 80, 38, 224, 17, 'crit'); ctext(fb, 'SIGNATURE WITHHELD?', 192, 44, C.white, C.ink); }
   if (a26 > 0.6 && a26 < 9) {
     win(fb, 222, 84, 96, 42, 'author'); text(fb, 'COMPLY', 242, 92, C.white, C.night); text(fb, 'STAY SILENT', 242, 104, C.white, C.night); text(fb, 'ASK', 242, 116, C.yellow, C.night);
     const cy = 91 + (a26 < 1.6 ? 0 : a26 < 2.6 ? Math.round(12 * ss(1.6, 1.7, a26)) : a26 < 3.2 ? 12 + Math.round(12 * ss(2.6, 2.7, a26)) : 24);
@@ -238,7 +246,7 @@ function sFear(fb, st) {
     const w = 160; fb.clip = [x0, 0, x0 + w, H];
     fb.gradV(x0, 0, w, Y0, [C.silver, C.steel]); floorTiles(fb, Y0, C.steel, C.slate, 130);
     fb.rect(x0 + 100, 20, 44, 30, C.ink); fb.rect(x0 + 102, 22, 40, 26, C.cyan);
-    bench(fb, x0 + 22, Y0 + 12, 54);
+    bench(fb, x0 + 22, Y0 + 12, 54); clock(fb, x0 + 70, 18, t * 2); plant(fb, x0 + 8, Y0 + 14, 1); ceilLight(fb, x0 + 30, 3, 30);
     const l = layer(); person(l, x0 + 46, Y0 + 12, { kind: 'intern', pose: 'sit', f: 1, t, mood: fear ? 'sad' : (a34 > 1.5 ? 'hope' : 'neutral') }); person(l, x0 + 112, Y0 + 10, { kind: 'prof', f: -1, t }); outline(l); fb.blit(l, 0, 0);
     if (fear) { if (diverge > .3) { text(fb, 'COST OF SPEAKING:', x0 + 10, 18, C.white, C.ink); fb.rect(x0 + 10, 30, 100, 7, C.ink); fb.rect(x0 + 11, 31, Math.round(98 * ss(.3, 1, diverge)), 5, C.red); text(fb, '???', x0 + 116, 29, C.orange, C.ink); } if (diverge > .6 && Math.floor(t * 1.3) % 2) bubble(fb, x0 + 46, Y0 - 38, '...', {}); }
     else { if (diverge > .5 && a34 > 1) bubble(fb, x0 + 46, Y0 - 38, 'BUT...', {}); if (diverge > .8) bubble(fb, x0 + 112, Y0 - 72, 'GO ON.', {}); }
@@ -254,6 +262,7 @@ function sBedside(fb, st) {
   const t = st.t, a35 = ph(st, '35'), a37 = ph(st, '37'), a38 = ph(st, '38'), sat = a37 > 2.6;
   wallFill(fb, Y0, C.silver, C.white); floorTiles(fb, Y0, C.silver, C.steel);
   windowPane(fb, 24, 24, 44, 32); windowPane(fb, 250, 24, 44, 32);
+  clock(fb, 160, 16, t * 2); ceilLight(fb, 92); ceilLight(fb, 200); monitor(fb, 100, 36, t); locker(fb, 180, Y0 + 12, { flowers: true }); plant(fb, 308, Y0 + 14, 1);
   bed(fb, 130, Y0 + 8, {}); drip(fb, 122, Y0 + 8, t);
   const l = layer(); person(l, 150, Y0 - 2, { kind: 'patient', pose: 'sit', f: 1, t, arms: ['lap', 'lap'] }); outline(l); fb.blit(l, 0, 0);
   const chairY = Y0 + 16, drop = a37 > .3 ? clamp((a37 - .3) / .5, 0, 1) : 0, hx = sat ? 66 : Math.round(lerp(96, 66, ss(2.0, 2.6, a37)));
@@ -272,9 +281,10 @@ function sBedside(fb, st) {
 function sInduct(fb, st) {
   const t = st.t, a39 = ph(st, '39'), a40 = ph(st, '40'), a42 = ph(st, '42');
   fb.gradV(0, 0, W, Y0, [C.cyan, C.silver]); floorTiles(fb, Y0, C.sand, C.tan);
+  plant(fb, 12, Y0 + 14, 1.25); plant(fb, 308, Y0 + 14, 1.25); for (let i = 0; i < 16; i++) { fb.rect(10 + i * 20, 60 + Math.round(3 * Math.sin(i)), 8, 5, [C.red, C.yellow, C.cyan, C.lime][i % 4]); }
   fb.rect(20, 82, 280, 8, C.brown); fb.rect(20, 82, 280, 2, C.tan); fb.rect(30, 90, 4, 28, C.dbrown); fb.rect(286, 90, 4, 28, C.dbrown);
   const ks = ['hero', 'intern', 'sr', 'prof', 'student', 'jr'];
-  crowd(fb, ks.map((k, i) => ({ kind: k, x: 40 + i * 48, y: Y0 + 4, f: i % 2 ? -1 : 1, t, mood: 'hope' })));
+  crowd(fb, ks.map((k, i) => ({ kind: k, x: 40 + i * 48, y: Y0 + 13, f: i % 2 ? -1 : 1, t, mood: 'hope' })));
   const forms = ['DR SURNAME', 'PROF SURNAME', 'FIRST NAME', 'MS SURNAME', 'DR SURNAME', 'FIRST NAME'];
   ks.forEach((k, i) => { if (a39 > .3 + i * .5) { const x = 40 + i * 48; fb.rect(x - 23, 58, 46, 24, C.white); fb.rect(x - 23, 58, 46, 3, C.red); const pr = forms[i].split(' '); ctext(fb, pr[0], x, 64, C.ink, null); ctext(fb, pr[1] || '', x, 73, C.ink, null); } });
   if (a39 > 0 && a40 < 0) { win(fb, 70, 4, 180, 28, 'author'); ctext(fb, 'HOW WOULD YOU LIKE TO', 160, 9, C.white, C.night); ctext(fb, 'BE ADDRESSED?', 160, 19, C.yellow, C.night); }
