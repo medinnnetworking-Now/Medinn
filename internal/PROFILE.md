@@ -218,9 +218,9 @@ Cytokine Lectures, MEDPG Calicut, Doctor Bhatia's, DOPA, Doc Tutorials, Maya Edu
 
 ## 14. Added 6 Dec 2026 (owner's account)
 
-- Says he is **CEO of a clinical edtech startup for doctors, about 3 years (check: section 5 lists COO of Cytokine Lectures; settle title and which startup).**
+- **COO of Cytokine Lectures** (clinical edtech for doctors, about 3 years), as in section 5.
 - New initiative: a **nutrition-backed preventive tool for doctors with AI**, aimed at pre-diabetes, diabetes and metabolic illness.
 - Core interest is MedTech; focus moving to preventive diagnostics and preventive health for Malabar.
 - Wants to act as a **facilitator and spearhead** for MedTech Malabar. Target arrangement about Rs 50,000 a month, alongside his own ventures. Says he has no conflict of interest with medtech or health tech projects (a disclosure note is proposed in `editorial/medtech-malabar/OPERATING-MODEL.md`).
-- Partners named: Samagada Foundation (check spelling and role), TinkerHub, KMCT Medical College, IEDC CMC, IIM Kozhikode, an IIT (check which).
+- Partners named: Samagada Foundation (Kailasha Siroda), TinkerHub, KMCT Medical College, IEDC CMC, IIM Kozhikode, IIT Palakkad.
 - Medinn identity: unregistered, "medical innovation networking".
