@@ -37,7 +37,7 @@ Rules: changing lane needs written agreement; patient data never leaves the host
   - Cytokine Lectures, the clinical edtech startup for doctors, three years running, where he is COO,
   - a new nutrition-backed preventive initiative with an AI tool for doctors, aimed at pre-diabetes, diabetes and metabolic illness.
 - Brand: Medinn (medical innovation networking), currently unregistered. Facilitation is the identity; what to build on it is answered by this programme.
-- Time: core plan of about 10 hours a week (12 in the first quarter).
+- Time: 10 to 20 hours a week, higher in the setup quarter and hackathon weeks.
 
 ## 6. Funding the facilitator role
 - Owner's figure: about **Rs 50,000 a month** (Rs 6 lakh a year) to facilitate, run hackathons and spearhead, while continuing his other work.

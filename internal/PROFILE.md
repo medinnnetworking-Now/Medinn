@@ -244,3 +244,4 @@ Cytokine Lectures, MEDPG Calicut, Doctor Bhatia's, DOPA, Doc Tutorials, Maya Edu
 
 - **Med/Acc: dropped. Owner has no ties.** Still listed on the public site (content.js, index.html, classic.html: universe node, logo, proof lines, timeline); remove if the owner wants the site corrected.
 - Very likely joining a **diagnostics and lab chain** with **RM Healthcare**: educational content and podcasting for labs, diagnostics, preventive medicine, AI and tech. Declared in the MedTech Malabar proposal's interests.
+- Time on MedTech Malabar: **10 to 20 hours a week** (7 Dec 2026).
