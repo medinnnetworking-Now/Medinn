@@ -233,3 +233,10 @@ Cytokine Lectures, MEDPG Calicut, Doctor Bhatia's, DOPA, Doc Tutorials, Maya Edu
 - Trained clinician with **4 published research papers** (ORCID https://orcid.org/0009-0004-6361-5050).
 - MedTech Malabar: plan for a **medical device museum at NMCH, GMC Kozhikode** with the Superintendent's support; open-source projects through CMC and IEDC CMC, commercial projects through KMCT Medical College; zonal competitions with the IMA MSN Students Union; IV drop-count IR sensor prototype came from Build for CMC.
 - Declared: no other conflicts of interest beyond the listed ventures. Part time on MedTech Malabar.
+
+## 16. Added 7 Dec 2026 (from PEDITALK deck)
+
+- IEDC CMC events since launch: Build for CMC (5-6 Sep), NIT Calicut CEID meeting with Dr. Sudhir A. P. (23 Sep: innovation pipeline, shared problem shelves, inter-college hackathon), Claude Hackathon (4 Oct), Repair Café (18 Oct), MEDFLOW (Dept of Medicine, Oct), PEDITALK (Dept of Paediatrics, 18 Nov, KCR Hall, IMCH, with TinkerSpace Calicut).
+- IEDC CMC team: nodal officers Dr. Shaji S Nair (HOD Biochemistry), Dr. Rojith K Balakrishnan (Medicine), Dr. Trinette D'Couto (Paediatrics); student leads Dr. Sidharth Narayanan and Shishir O Raghavan; eight sub-leads.
+- Projects from Build for CMC: CliniKit, OBDM, BrightSteps, BreatheQuest, IV Automation (IR drop counter), IV infusion controller (concept), BrainLine, EpiLog, and others.
+- Owner's position: TinkerHub is the one reliable supportive ecosystem; IEDC and the college depend on individual professors, so the plan is designed to outlast transfers.

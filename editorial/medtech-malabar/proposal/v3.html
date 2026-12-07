@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>MedTech Malabar: proposal</title>
+<style>
+@font-face{font-family:'Bricolage';src:url(../../../bricolage.woff2) format('woff2');font-weight:200 800}
+@font-face{font-family:'Geist';src:url(../../../geist.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:'Geist Mono';src:url(../../../geist-mono.woff2) format('woff2');font-weight:100 900}
+@page{size:A4;margin:0}
+:root{--bg:#05070D;--surf:#0D1220;--surf2:#141B2C;--line:rgba(190,210,255,.14);--tx:#EDF1FA;--mut:#8E9AB3;--acc:#6E95FF;--acc2:#B4C8FF;--hd:'Bricolage',Arial,sans-serif;--bd:'Geist',Arial,sans-serif;--mono:'Geist Mono',monospace}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--tx);font-family:var(--bd);font-size:10.4pt;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;padding:15mm 15mm 17mm;position:relative;overflow:hidden;page-break-after:always;background:var(--bg)}
+.page:last-child{page-break-after:auto}
+h1,h2,h3{font-family:var(--hd);font-weight:600;letter-spacing:-.03em;line-height:1.02;margin:0}
+h2{font-size:27pt;margin:2mm 0 4mm}
+h3{font-size:13pt;letter-spacing:-.02em;line-height:1.15;margin:0 0 1.5mm}
+p{margin:0 0 2.6mm}
+.k{font-family:var(--mono);font-size:7.6pt;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.mut{color:var(--mut)}
+.lead{font-size:12pt;color:rgba(237,241,250,.88);max-width:150mm}
+.foot{position:absolute;left:15mm;right:15mm;bottom:7mm;display:flex;justify-content:space-between;font-family:var(--mono);font-size:6.8pt;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:5mm;padding:4.5mm 5mm}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm}
+.card p{font-size:9.4pt;color:rgba(237,241,250,.82);margin:0}
+.card h3{color:var(--tx)}
+ul{margin:0;padding-left:4.2mm}li{margin:0 0 1.4mm;font-size:9.6pt;color:rgba(237,241,250,.86)}
+.big{font-family:var(--hd);font-size:25pt;font-weight:600;color:var(--acc);letter-spacing:-.03em;line-height:1}
+.tl{display:grid;grid-template-columns:27mm 1fr 34mm;gap:4mm;padding:3mm 0;border-top:1px solid var(--line);align-items:start}
+.tl:first-of-type{border-top:0}
+.tl .d{font-family:var(--mono);font-size:7.6pt;color:var(--acc);letter-spacing:.06em;text-transform:uppercase;padding-top:1mm}
+.tl h3{font-size:11pt;margin-bottom:.8mm}
+.tl p{font-size:8.9pt;color:rgba(237,241,250,.78);margin:0}
+.tl img{width:34mm;height:21mm;object-fit:cover;border-radius:2.5mm}
+.pill{display:inline-block;font-family:var(--mono);font-size:7pt;letter-spacing:.08em;text-transform:uppercase;padding:1mm 2.6mm;border:1px solid var(--line);border-radius:99px;color:var(--acc2);margin:0 1.5mm 1.5mm 0}
+table{width:100%;border-collapse:collapse;font-size:9pt}
+th{font-family:var(--mono);font-size:7pt;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);text-align:left;padding:2mm 2.5mm;border-bottom:1px solid var(--line2,rgba(190,210,255,.25))}
+td{padding:2.2mm 2.5mm;border-bottom:1px solid var(--line);vertical-align:top;color:rgba(237,241,250,.86)}
+td:first-child{font-family:var(--mono);font-size:8pt;color:var(--acc2);white-space:nowrap}
+.glow{position:absolute;right:-40mm;top:-40mm;width:120mm;height:120mm;border-radius:50%;background:radial-gradient(circle,rgba(110,149,255,.22),rgba(110,149,255,0) 65%)}
+.z>*:not(.foot):not(.glow){zoom:var(--z,1.12)}
+
+.tag{display:inline-block;font-family:var(--mono);font-size:6.6pt;letter-spacing:.08em;text-transform:uppercase;padding:.7mm 2mm;border-radius:99px;background:var(--acc);color:#05070D;margin-left:2mm;vertical-align:middle;font-weight:600}
+.ph{border-radius:3mm;object-fit:cover;width:100%;display:block}
+.cap{font-size:7.8pt;color:var(--mut);margin-top:1mm}
+.sm td{font-size:8.6pt;padding:1.7mm 2.2mm}
+</style></head>
+<body>
+<!-- 1 cover -->
+<section class="page" style="padding:0">
+ <img src="../../../sidharth-2026.jpg" style="position:absolute;right:0;top:0;width:118mm;height:297mm;object-fit:cover;object-position:50% 20%">
+ <div style="position:absolute;right:0;top:0;width:118mm;height:297mm;background:linear-gradient(90deg,#05070D 0%,rgba(5,7,13,.55) 35%,rgba(5,7,13,0) 70%),linear-gradient(0deg,#05070D 0%,rgba(5,7,13,0) 35%)"></div>
+ <div style="position:absolute;left:15mm;top:15mm;display:flex;align-items:center;gap:3mm"><img src="../../../medinn-logo.png" style="height:9mm;background:#fff;border-radius:99px;padding:1mm 3mm"><span class="k" style="color:var(--acc2)">Medinn · Medical Innovation Networking</span></div>
+ <div style="position:absolute;left:15mm;bottom:34mm;width:132mm">
+  <div class="k">Proposal · December 2026</div>
+  <h1 style="font-size:60pt;letter-spacing:-.055em;line-height:.9;margin:5mm 0 6mm">MedTech Malabar</h1>
+  <p class="lead">A place in the heart of Malabar where hospitals, engineers and makers build simple medical technology, test it with clinicians, and see it come into being. <b style="color:var(--acc2)">Built on TinkerHub.</b></p>
+  <p style="margin-top:8mm;font-size:11pt"><b>Dr. Sidharth Narayanan</b><br><span class="mut">Founder, Medinn · Founding member and lead, IEDC CMC<br>COO, Cytokine Lectures · House Surgeon, GMC Kozhikode</span></p>
+ </div>
+ <div class="foot" style="right:auto;width:90mm"><span>medinn.in/medtech-malabar</span></div>
+</section>
+
+<!-- 2 idea -->
+<section class="page z" style="--z:1.1"><div class="glow"></div>
+ <div class="k">The idea</div>
+ <h2>Build here. Validate here. Start here.</h2>
+ <p class="lead">Malabar has hospitals with real clinical problems and engineers who can build. What it lacks is the bridge: a place where an idea becomes a prototype, is piloted in a real ward, and becomes a product or a startup.</p>
+ <div class="grid3" style="margin:5mm 0">
+  <div class="card"><div class="big">1</div><h3>Prototype</h3><p>With TinkerHub makers at TinkerSpace Calicut.</p></div>
+  <div class="card"><div class="big">2</div><h3>Pilot and validate</h3><p>In real wards, with IEDC CMC, Calicut Medical College and KMCT Medical College.</p></div>
+  <div class="card"><div class="big">3</div><h3>Launch</h3><p>Open projects released for public good; commercial projects incubated.</p></div>
+ </div>
+ <div class="k" style="margin-top:6mm">Why now</div>
+ <div class="grid2" style="margin-top:2mm">
+  <div class="card"><h3>Doctors are looking beyond the clinic</h3><p>Medical students are diverging from core clinical practice because of peak saturation and few jobs. Everyone wants to understand what happens beyond the curriculum.</p></div>
+  <div class="card"><h3>India needs its own devices</h3><p>Many machines are imported closed systems. Simple indigenous devices, designed here, make care cheaper and easier to reach.</p></div>
+  <div class="card"><h3>Builders need a hospital</h3><p>Many people already build in healthcare. Their limit is prototyping and validation in a healthcare setting.</p></div>
+  <div class="card"><h3>Hospitals want in, not ready yet</h3><p>Hospitals see this segment and have money to invest, but are not ready. We are the bridge that makes them ready.</p></div>
+ </div>
+ <div class="card" style="margin-top:5mm;background:var(--acc);color:#05070D;border:0"><p style="color:#05070D;font-weight:500;font-size:10.5pt">This is not built as a way for Medinn to make money. It is built so founders, hospitals and students gain, and Malabar becomes known for it.</p></div>
+ <div class="foot"><span>MedTech Malabar · Proposal</span><span>2</span></div>
+</section>
+
+<!-- 3 TinkerHub spine -->
+<section class="page"><div class="glow"></div>
+ <div class="k">The spine of the plan</div>
+ <h2>TinkerHub is where things get built</h2>
+ <p class="lead">In Malabar, TinkerHub and TinkerSpace Calicut are where people actually come together and work on projects. Everything we have built so far came through them, and everything we plan rests on them.</p>
+ <div style="display:grid;grid-template-columns:1.1fr 1fr;gap:5mm;margin:5mm 0 4mm">
+  <div><img class="ph" src="img/p029.jpg" style="height:62mm"><div class="cap">TinkerHub makers and clinicians, Calicut</div></div>
+  <div><img class="ph" src="img/p209.jpg" style="height:62mm;object-position:50% 30%"><div class="cap">Makers and clinicians on one bench, Medical Repair Café, 18 Oct 2026</div></div>
+ </div>
+ <div class="grid2">
+  <div class="card"><h3>What TinkerHub has already done with us</h3><ul>
+   <li>Surgical Hackathon, TinkerHub Cochin (2025)</li>
+   <li>Build for CMC, TinkerSpace Calicut: the first medical hackathon, 40+ builders (Sep 2026)</li>
+   <li>Claude Hackathon, TinkerSpace Calicut: second prize, Cosense (Oct 2026)</li>
+   <li>India's first Medical Repair Café, with TinkerHub makers (Oct 2026)</li>
+   <li>Problem shelves opened to the Kozhikode maker community</li>
+   <li>PEDITALK, in association with TinkerSpace (Nov 2026)</li></ul></div>
+  <div class="card"><h3>What TinkerHub brings</h3><ul>
+   <li>A standing community of builders and the culture of making</li>
+   <li>A bench: electronics, 3D printing, rapid prototyping</li>
+   <li>The hackathon engine and the means to run it across Kerala</li>
+   <li>Reach to engineers beyond any one college</li>
+   <li>Continuity: a base that does not depend on one posting or one person</li></ul></div>
+ </div>
+ <div class="card" style="margin-top:4mm;background:var(--surf2)"><div class="k">The ask of TinkerHub Foundation</div><p style="margin-top:1.5mm">A standing MedTech Malabar track at TinkerSpace Calicut: a regular medical bench, co-hosted hackathons, makers onboarded to clinical problems, and the problem shelf distributed through TinkerHub's community. In return TinkerHub gains real clinical problems, ward access for validation, and a new kind of work for its makers.</p></div>
+ <div class="foot"><span>MedTech Malabar · Proposal</span><span>3</span></div>
+</section>
+
+<!-- 4 timeline -->
+<section class="page">
+ <div class="k">What we have already done</div>
+ <h2>The journey so far</h2>
+ <div class="tl"><div class="d">19 Oct 2024</div><div><h3>IEDC Summit, NIT Calicut</h3><p>HealthTech panel with Dr. Moopen's iNEST: where the IEDC work began, two years before IEDC CMC.</p></div><img src="img/p021.jpg"></div>
+ <div class="tl"><div class="d">2025</div><div><h3>Surgical Hackathon<span class="tag">TinkerHub</span></h3><p>Co-organised at TinkerHub Cochin: clinicians, designers and engineers on surgical problems.</p></div><div></div></div>
+ <div class="tl"><div class="d">16 May 2026</div><div><h3>Oncoscope 2.0: IEDC CMC launched</h3><p>Inception at the all-India undergraduate oncology conference, GMC Kozhikode.</p></div><img src="img/p020.jpg"></div>
+ <div class="tl"><div class="d">5 to 6 Sep 2026</div><div><h3>Build for CMC<span class="tag">TinkerHub</span></h3><p>First medical hackathon at the college, TinkerSpace Calicut, 40+ builders, with IEDC CMC. Produced the IV drop counter, CliniKit, OBDM and more.</p></div><img src="img/p029.jpg"></div>
+ <div class="tl"><div class="d">23 Sep 2026</div><div><h3>NIT Calicut Centre for Entrepreneurship, Innovation and Development</h3><p>Met Dr. Sudhir A. P. Agreed an innovation pipeline, shared problem shelves for makers and engineers, and an inter-college hackathon.</p></div><img src="img/p124.jpg" style="object-position:50% 25%"></div>
+ <div class="tl"><div class="d">4 Oct 2026</div><div><h3>Claude Hackathon, Assistive Tech<span class="tag">TinkerHub</span></h3><p>48 hours at TinkerSpace Calicut with Claude Community India. Team Cosense won second prize.</p></div><img src="../../../claude-hackathon.jpg"></div>
+ <div class="tl"><div class="d">18 Oct 2026</div><div><h3>India's first Medical Repair Café<span class="tag">TinkerHub</span></h3><p>GMC Kozhikode, with IEDC and TinkerSpace Calicut. 6 devices opened, 5 repaired. Featured in Malayala Manorama.</p></div><img src="../../../rc-team.jpg"></div>
+ <div class="tl"><div class="d">Oct 2026</div><div><h3>MEDFLOW: Department of Medicine<span class="tag">TinkerHub</span></h3><p>The department sat down to name its own problems; a problem shelf is now open. Chaired by the IEDC nodal officers and the HOD.</p></div><img src="img/p034.jpg" style="object-position:50% 20%"></div>
+ <div class="tl"><div class="d">18 Nov 2026</div><div><h3>PEDITALK: Department of Paediatrics<span class="tag">TinkerHub</span></h3><p>KCR Hall, IMCH, with IEDC CMC and TinkerSpace Calicut. Problem shelf for Paediatrics and the eight-challenge device programme.</p></div><div></div></div>
+ <div class="foot"><span>MedTech Malabar · Proposal</span><span>4</span></div>
+</section>
+
+<!-- 5 photos + projects -->
+<section class="page">
+ <div class="k">From Oncoscope to the bench</div>
+ <h2>What came out of it</h2>
+ <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin-bottom:3mm">
+  <div><img class="ph" src="img/p020.jpg" style="height:24mm"><div class="cap">Inception, Oncoscope 2.0</div></div>
+  <div><img class="ph" src="img/p024.jpg" style="height:24mm"><div class="cap">The first ideation</div></div>
+  <div><img class="ph" src="img/p026.jpg" style="height:24mm"><div class="cap">Innovation at its helm</div></div>
+  <div><img class="ph" src="img/p028.jpg" style="height:24mm"><div class="cap">For a better CMC</div></div>
+ </div>
+ <table class="sm">
+  <tr><th>Project</th><th>What it is</th><th>Stage</th></tr>
+  <tr><td>CliniKit</td><td>Open clinical calculator, 100 tools, paediatric dosing for 59 drugs, AI co-pilot</td><td>Live, validating</td></tr>
+  <tr><td>OBDM</td><td>Blood requests, blood centre and donors in one loop</td><td>Live, validating</td></tr>
+  <tr><td>BrightSteps</td><td>Game-based screening for learning disabilities</td><td>Live</td></tr>
+  <tr><td>BreatheQuest</td><td>Gamified incentive spirometry; ESP32 device, 1 to 2 thousand rupees, built in a month</td><td>Prototype</td></tr>
+  <tr><td>IV Automation</td><td>IR drop counter with Wi-Fi alerts, built in about 3 hours at TinkerSpace</td><td>Prototype</td></tr>
+  <tr><td>IV infusion controller</td><td>Peristaltic pump on an ESP32, 3D-printed rotor</td><td>Concept</td></tr>
+  <tr><td>BrainLine</td><td>Stroke fast-track, door-to-needle under 60 minutes</td><td>Pipeline</td></tr>
+  <tr><td>EpiLog</td><td>Anonymised real-time case logging for outbreaks</td><td>Pipeline</td></tr>
+  <tr><td>Other builds</td><td>Clinical Handover, Staff It, X-Sight, MedCare, MedicalSlicer AI Copilot, Patient Journey, glucoseGuild, KGMC Portal, Eat Healthy Game</td><td>Live</td></tr>
+ </table>
+ <div style="display:grid;grid-template-columns:62mm 1fr;gap:5mm;margin-top:4mm;align-items:center">
+  <img class="ph" src="img/p120.jpg" style="height:52mm;object-position:50% 40%">
+  <div class="card"><h3>IV Automation: the hardware that started it</h3><p>An infrared emitter and receiver clip onto the drip chamber and count drops. A microcontroller turns them into a live rate and alerts over Wi-Fi when a line runs too fast, too slow or dry. Built at the first medical hackathon at TinkerSpace Calicut; next is a 3D-printed clip-on housing and the infusion controller.</p></div>
+ </div>
+ <div class="foot"><span>MedTech Malabar · Proposal</span><span>5</span></div>
+</section>
+
+<!-- 6 paediatric programme -->
+<section class="page z" style="--z:1.05">
+ <div class="k">Paediatric indigenous medical device programme</div>
+ <h2>Eight open challenges</h2>
+ <p class="lead">Many paediatric and NICU technologies are expensive, imported or poorly adapted to children. We propose building, retrofitting or improving them here, with clinical validation.</p>
+ <div class="grid2" style="margin-top:4mm">
+  <div class="card" style="border-color:var(--acc)"><h3>01 Non-contact neonatal bilirubinometer <span class="tag">High priority</span></h3><p>Affordable optical screening validated against serum bilirubin. A bench prototype is roughly 3,000 to 8,500 rupees in parts (rough research figure, excluding validation).</p></div>
+  <div class="card"><h3>02 LED phototherapy with monitoring</h3><p>Irradiance, distance and exposure time with automatic logs.</p></div>
+  <div class="card"><h3>03 Smart incubator retrofit</h3><p>Independent temperature and humidity sensing, alerts and logging.</p></div>
+  <div class="card"><h3>04 Neonatal respiratory support</h3><p>Bubble CPAP with pressure and flow monitoring and alarms.</p></div>
+  <div class="card"><h3>05 Universal paediatric pulse oximetry</h3><p>3D-printed probe holders, light shielding, wireless data.</p></div>
+  <div class="card"><h3>06 Non-contact respiratory monitor</h3><p>Camera, thermal or radar breathing and apnoea alerts.</p></div>
+  <div class="card"><h3>07 Integrated paediatric anthropometry</h3><p>AR height, digital head circumference and MUAC with WHO Z-scores.</p></div>
+  <div class="card"><h3>08 Paediatric airway equipment</h3><p>3D-printed blades, video-laryngoscopy adaptations, simulators.</p></div>
+ </div>
+ <div class="card" style="margin-top:5mm;background:var(--surf2)"><div class="k">How it runs</div><p style="margin-top:1.5mm">Audit the devices and workflows in use, shortlist 8 to 10 problems, pair clinicians with engineering students, build with TinkerHub at TinkerSpace, then validate, document openly and translate. Potential engineering collaborators: NIT Calicut, Government Engineering College Kozhikode, KMCT College of Engineering and IIT Palakkad. The same format repeats department by department.</p></div>
+ <div class="foot"><span>MedTech Malabar · Proposal</span><span>6</span></div>
+</section>
+
+<!-- 7 pilots + museum + doors -->
+<section class="page z" style="--z:1.05">
+ <div class="k">What the pilots taught us</div>
+ <h2>Biomedical engineers want to learn the devices</h2>
+ <p class="lead">The Repair Café and teardown labs showed a large knowledge gap among biomedical engineers in Malabar, and a strong appetite to learn about medical devices.</p>
+ <div class="grid2" style="margin:4mm 0">
+  <div class="card"><h3>What the devices told us</h3><ul><li>No record of maintenance contracts or servicing</li><li>Donated devices never registered with the biomedical team</li><li>Basic care, like filter changes, was never taught</li><li>Calibration is costly; how much really happens?</li></ul></div>
+  <div class="card"><h3>What worked</h3><ul><li>A BPL monitor reflowed back to live vitals</li><li>A Mindray SV300 ventilator documented part by part</li><li>Students, engineers and makers learning on one bench</li><li>The Superintendent called it a model initiative</li></ul></div>
+ </div>
+ <div class="card" style="padding:5.5mm;background:var(--surf2)"><div class="k">Next: a medical device museum</div>
+  <h3 style="font-size:16pt;margin:2mm 0 2.5mm">A learning space at NMCH, GMC Kozhikode</h3>
+  <p>With the Superintendent's support, a museum of medical devices where biomedical engineers can explore high-quality devices, and students with no exposure to them can learn how they work, are cared for and fail. The museum teaches the device, the teardown lab opens it, the hackathon improves it.</p></div>
+ <div class="k" style="margin-top:6mm">Three doors for a project</div>
+ <div class="grid3" style="margin-top:2mm">
+  <div class="card"><h3>IEDC CMC and Calicut Medical College</h3><p>Piloting in wards and open-source projects.</p></div>
+  <div class="card"><h3>KMCT Medical College</h3><p>Driving medical innovation, with a deep interest in medical electronics. The commercial-project door.</p></div>
+  <div class="card"><h3>NIT Calicut</h3><p>Engineering depth and the MOU that links it to CMC.</p></div>
+ </div>
+ <div class="foot"><span>MedTech Malabar · Proposal</span><span>7</span></div>
+</section>
+
+<!-- 8 build next -->
+<section class="page z" style="--z:1.04">
+ <div class="k">What we build next</div>
+ <h2>Simple devices that change care at the bedside</h2>
+ <p class="lead">Hardware that is not very tech intensive, built on accessible basics, and improved by retrofitting what hospitals already use.</p>
+ <div class="grid2" style="margin-top:3mm">
+  <div class="card"><h3>IV drop counter to infusion safety</h3><p>Drugs such as oxytocin in labour rooms and adrenaline in medicine wards are often run on or off by hand with little regulation. Counting, alerting and then controlling flow could make a real safety difference.</p></div>
+  <div class="card"><h3>Sensors in medical-grade rubber</h3><p>Embed sensors into urinary catheters and other rubber devices.</p></div>
+  <div class="card"><h3>Retrofitting and Edge AI</h3><p>Small sensors on existing equipment, with Edge AI on the device.</p></div>
+  <div class="card"><h3>Affordable ABPM</h3><p>Around-the-clock blood pressure monitoring for a state with many hypertensive patients. Flagship project.</p></div>
+  <div class="card"><h3>Haemoglobin and anaemia checkers</h3><p>Glucometer-style point-of-care devices and phone-camera strip readers.</p></div>
+  <div class="card"><h3>Cold storage and waste sensing</h3><p>Sensors for cold chains, biomedical waste management and patient care environments.</p></div>
+  <div class="card"><h3>Remote ICU and telehealth</h3><p>Specialist care in remote areas, as Cloud Physician delivers remote ICUs.</p></div>
+  <div class="card"><h3>Open systems and AI for hospitals</h3><p>Open alternatives to closed instruments, and hospital tools built with MedGemma and other new models, with clinicians in charge.</p></div>
+ </div>
+ <p class="mut" style="margin-top:4mm;font-size:9pt">We also draw on Anthropic's and NVIDIA's healthcare programmes, alongside our work with Claude Community India, for credits, mentorship and collaboration.</p>
+ <div class="foot"><span>MedTech Malabar · Proposal</span><span>8</span></div>
+</section>
+
+<!-- 9 resilience -->
+<section class="page"><div class="glow"></div>
+ <div class="k">Built to last</div>
+ <h2>Not dependent on any one person</h2>
+ <p class="lead">Institutions move when good people listen, and people get transferred. So the plan is built so that no single professor, post or posting can stop it.</p>
+ <div class="grid2" style="margin-top:4mm">
+  <div class="card"><h3>1. TinkerHub is the constant</h3><p>The build floor, the maker community and the hackathon engine sit outside any one institution and do not move with a transfer.</p></div>
+  <div class="card"><h3>2. Many champions, not one</h3><p>IEDC CMC already has nodal officers from Biochemistry, Medicine and Paediatrics, a student lead, and eight student sub-leads. Each department gets its own champions.</p></div>
+  <div class="card"><h3>3. A format any department can repeat</h3><p>MEDFLOW in Medicine, then PEDITALK in Paediatrics: sensitise, name the problems, open a problem shelf, match builders. Written down as a playbook.</p></div>
+  <div class="card"><h3>4. Agreements that outlast people</h3><p>Institution-level MOUs and standing, ethics-approved validation protocols, building on the existing NIT Calicut and CMC MOU.</p></div>
+  <div class="card"><h3>5. Student succession</h3><p>Sub-leads are trained to lead; every outgoing lead hands over in writing.</p></div>
+  <div class="card"><h3>6. Open records and many hosts</h3><p>Problem shelves, designs and documentation kept open and outside any one institution. CMC, KMCT, NIT Calicut and other hospitals each host, so there is no single point.</p></div>
+ </div>
+ <div class="card" style="margin-top:5mm;background:var(--acc)"><p style="color:#05070D;font-weight:500;font-size:10.5pt">Today we have the ears and the attention of the right people. The plan turns that goodwill into structure while it lasts.</p></div>
+ <div class="foot"><span>MedTech Malabar · Proposal</span><span>9</span></div>
+</section>
+
+<!-- 10 twelve months -->
+<section class="page z" style="--z:1.05">
+ <div class="k">Working towards it</div>
+ <h2>The next twelve months</h2>
+ <p class="lead">Zonal, college and hospital-level hackathons, a problem shelf in every department, and in-house solutions, with TinkerHub in every step.</p>
+ <table style="margin-top:4mm">
+  <tr><th>When</th><th>What happens</th><th>What it leaves behind</th></tr>
+  <tr><td>Months 1 to 3</td><td>Sensitization in more departments after MEDFLOW and PEDITALK. Problem shelf opened to TinkerHub makers. Paediatric device audit. Device museum plan with the Superintendent. First TinkerSpace medical bench sessions.</td><td>Champions in each department; 30+ problems; museum plan</td></tr>
+  <tr><td>Months 4 to 6</td><td>Hackathons with Calicut Medical College and with KMCT, hosted with TinkerHub. First zonal rounds with the IMA MSN Students Union. Bilirubinometer and IV controller bench builds.</td><td>Prototypes; teams</td></tr>
+  <tr><td>Months 7 to 9</td><td>Inter-college hackathon with NIT Calicut and other colleges. Hospital-to-hospital problem hackathons. Pilot of IV drop counter and ABPM prototype with IEDC CMC.</td><td>First pilots; validation protocols</td></tr>
+  <tr><td>Months 10 to 12</td><td>Demo day. Open-source projects released through Calicut Medical College; commercial projects incubated through KMCT. Startup hardware support opens.</td><td>Validated devices; startups; year report</td></tr>
+ </table>
+ <div class="grid2" style="margin-top:5mm">
+  <div class="card"><h3>Two lanes</h3><p><b>Open source:</b> built with Calicut Medical College and IEDC CMC, released openly. <b>Commercial:</b> built with KMCT Medical College for startups, team-owned IP. Each project chooses its lane at the start.</p></div>
+  <div class="card"><h3>Open to everyone building</h3><p>Hospitals, colleges, biomedical engineers, makers, startups and the people of code: anyone who needs clinicians, a ward and a bench.</p></div>
+ </div>
+ <div class="foot"><span>MedTech Malabar · Proposal</span><span>10</span></div>
+</section>
+
+<!-- 11 partners -->
+<section class="page z" style="--z:1.2">
+ <div class="k">Who builds it with us</div>
+ <h2>Partners</h2>
+ <div class="card" style="border-color:var(--acc);background:var(--surf2);margin:3mm 0"><h3>TinkerHub Foundation and TinkerSpace Calicut</h3><p>The build floor, the maker community and the hackathon engine. The anchor partner.</p></div>
+ <div class="grid3">
+  <div class="card"><h3>Medical colleges</h3><p>Government Medical College Kozhikode and IEDC CMC. KMCT Medical College.</p></div>
+  <div class="card"><h3>Engineering and management</h3><p>NIT Calicut, Government Engineering College Kozhikode, KMCT College of Engineering, IIT Palakkad, IIM Kozhikode.</p></div>
+  <div class="card"><h3>Medical students</h3><p>IMA MSN Students Union and IMA IEDC units.</p></div>
+  <div class="card"><h3>Hospitals</h3><p>A partner hospital in incubation; private and public hospital groups.</p></div>
+  <div class="card"><h3>Funders</h3><p>Samagada Foundation (Kailasha Siroda), Zerodha, KSUM, K-DISC, CSR.</p></div>
+  <div class="card"><h3>Network</h3><p>People of Healthcare mentors, Claude Community India, Cytokine Lectures, MEDPG Calicut, Med/Acc.</p></div>
+ </div>
+ <div class="foot"><span>MedTech Malabar · Proposal</span><span>11</span></div>
+</section>
+
+<!-- 12 founder -->
+<section class="page">
+ <div style="display:grid;grid-template-columns:50mm 1fr;gap:7mm;align-items:end">
+  <img src="../../../sidharth-face.jpg" style="width:50mm;height:60mm;object-fit:cover;object-position:50% 15%;border-radius:5mm">
+  <div><div class="k">Behind it</div><h2 style="font-size:23pt;margin-bottom:2mm">Dr. Sidharth Narayanan</h2><p class="mut" style="margin:0">Trained clinician and house surgeon, GMC Kozhikode. Founder of Medinn. COO of Cytokine Lectures. Founding member and lead of IEDC CMC. Two-time university debate and extempore champion.</p></div>
+ </div>
+ <div class="grid2" style="margin-top:6mm">
+  <div class="card"><h3>Ventures and roles now</h3><ul>
+   <li><b>Medinn:</b> medical innovation networking; strategist behind MedTech Malabar</li>
+   <li><b>Cytokine Lectures:</b> recorded content for clinicians to skill up; COO, running operations for 3 to 4 years</li>
+   <li><b>Preventive nutrition startup:</b> referral network of doctors and dietitians for metabolic health, preventive orthopaedics, postpartum and postmenopausal health</li>
+   <li><b>Midam Health:</b> part of the team</li>
+   <li><b>IEDC GMC Kozhikode:</b> founding member and lead</li>
+   <li><b>MEDPG Calicut:</b> Outreach Lead</li>
+   <li><b>Med/Acc:</b> Marketing and Outreach Head</li>
+   <li><b>Doctors AI:</b> Undergraduate Student Lead; ICAIM student member</li>
+  </ul></div>
+  <div class="card"><h3>Earlier work and connections</h3><ul>
+   <li>DOPA, NEET UG content creator (2020 to 21)</li>
+   <li>Medicine Magnum, all-India quiz, with Doc Tutorials (2021)</li>
+   <li>Doctor Bhatia's, marketing intern (2022)</li>
+   <li>GTech uLearn x YIP 5.0, outreach (2023)</li>
+   <li>KNYA Medical Apparel, distribution partner</li>
+   <li>Hospex Healthcare Expo, Kochi; CureKart</li>
+   <li>Freelance: RM Healthcare, Reezet Health, Project HealthSpan</li>
+   <li>Oncoscope: Organising Head 2025, committee 2026</li>
+   <li>The Handover 2026, Nutrition Primers, Corporate MD</li>
+  </ul></div>
+ </div>
+ <div class="grid2" style="margin-top:4mm">
+  <div class="card"><h3>Research and credentials</h3><ul>
+   <li>4 published research papers</li>
+   <li>Indian Journal of Medical and Paediatric Oncology: nutritional assessment of cancer patients (2026); metastatic solitary fibrous tumour, case report (2025)</li>
+   <li>Peer reviewer, JMIRx Med; co-author, Cytokine Prescription Guide</li>
+   <li>KUHS Research Appreciation Award 2024</li>
+   <li>Bio-entrepreneurship Advanced Certification, IIT Palakkad TI-Hub (2025)</li>
+  </ul></div>
+  <div class="card"><h3>Awards and prizes</h3><ul>
+   <li>Claude Hackathon, second prize, team Cosense</li>
+   <li>Young Innovators Programme (K-DISC), district winner</li>
+   <li>MedMeet 3.0, third prize</li>
+  </ul>
+  <p style="margin-top:3mm"><span class="k">ORCID</span><br>orcid.org/0009-0004-6361-5050</p></div>
+ </div>
+ <div class="foot"><span>MedTech Malabar · Proposal</span><span>12</span></div>
+</section>
+
+<!-- 13 commitment -->
+<section class="page z" style="--z:1.1"><div class="glow"></div>
+ <div class="k">Commitment and declaration</div>
+ <h2>How I will work on this</h2>
+ <p class="lead">I will work on MedTech Malabar part time, not full time, through Claude Code and in person: holding hackathons, convening partners and keeping the pipeline moving, while continuing to build Cytokine Lectures, the preventive nutrition startup and Midam Health.</p>
+ <div class="grid3" style="margin:5mm 0">
+  <div class="card"><div class="big">~10</div><h3>hours a week</h3><p>12 in the first quarter, for setup.</p></div>
+  <div class="card"><div class="big">Calicut</div><h3>based here</h3><p>On the ground with IEDC CMC, TinkerSpace and the colleges.</p></div>
+  <div class="card"><div class="big">Facilitator</div><h3>my role</h3><p>Bringing students, clinicians and builders together, not building every project.</p></div>
+ </div>
+ <div class="card" style="background:var(--surf2)"><h3>Support for the role</h3><p>About Rs 50,000 a month, tied to the deliverables above and paid through a partner host while Medinn remains unregistered. The programme itself is not built to earn money for Medinn.</p></div>
+ <div class="card" style="margin-top:4mm;background:var(--surf2)"><div class="k">Declaration of interests</div><h3 style="margin-top:1.5mm">No other conflicts of interest</h3><p>I declare that I have no conflict of interest in what I have proposed here, what I am doing now, or what I plan to do. My interests are the ventures and roles listed on the previous page. Any of them that takes part in MedTech Malabar enters through the same gates as every other team.</p></div>
+ <div class="k" style="margin-top:7mm">First 30 days</div>
+ <ul style="margin-top:2mm"><li>Agree the standing MedTech Malabar track with TinkerHub Foundation at TinkerSpace Calicut</li><li>Run the next department sensitization and open its problem shelf</li><li>Approach the Superintendent on the device museum at NMCH</li><li>Approach the CMC biomedical wing and KMCT Medical College for the teardown lab</li><li>Plan the first hackathon with TinkerHub and the IMA MSN Students Union</li><li>Open conversations with Samagada Foundation, Zerodha, Anthropic and NVIDIA healthcare programmes</li></ul>
+ <div class="foot"><span>MedTech Malabar · Proposal</span><span>13</span></div>
+</section>
+
+<!-- 14 contact -->
+<section class="page" style="display:flex;flex-direction:column;justify-content:center"><div class="glow"></div>
+ <div class="k">Be part of it</div>
+ <h1 style="font-size:46pt;letter-spacing:-.05em;line-height:.95;margin:4mm 0 6mm;max-width:150mm">Bring your problem, your bench or your hospital.</h1>
+ <p class="lead">Hospitals, medical colleges, engineering institutes, biomedical engineers, makers, startups and funders: there is a place for each.</p>
+ <div style="margin-top:12mm;display:flex;align-items:center;gap:6mm"><img src="../../../sidharth-face.jpg" style="width:26mm;height:26mm;border-radius:50%;object-fit:cover;border:1.5mm solid rgba(255,255,255,.7)"><div><b style="font-size:13pt">Dr. Sidharth Narayanan</b><br><span class="mut">Medinn · medinn.in<br>medinnnetworking@gmail.com<br>linkedin.com/in/dr-sidharth-narayanan-7013281b8</span></div></div>
+ <div class="foot"><span>Medinn · Medical Innovation Networking</span><span>14</span></div>
+</section>
+</body></html>
