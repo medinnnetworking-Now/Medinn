@@ -1,0 +1,285 @@
+[
+ {
+  "id": "01",
+  "place": "Title",
+  "text": "I stood for over two and a half hours on a ward round.",
+  "sub": "I stood for over two and a half hours on a ward round."
+ },
+ {
+  "id": "02",
+  "place": "Title",
+  "text": "Nobody told us to. Nobody sat.",
+  "sub": "Nobody told us to. Nobody sat."
+ },
+ {
+  "id": "03",
+  "place": "Ward Round",
+  "text": "The professor asked question after question. Residents, interns, students, all of us, standing around the bed.",
+  "sub": "The professor asked question after question. Residents, interns, students, all of us, standing around the bed."
+ },
+ {
+  "id": "04",
+  "place": "Ward Round",
+  "text": "My legs were aching. So were everyone's. Nobody seemed inclined to sit down.",
+  "sub": "My legs were aching. So were everyone's. Nobody seemed inclined to sit down."
+ },
+ {
+  "id": "05",
+  "place": "Ward Round",
+  "text": "I don't want to generalise this to every round or every department. But I have seen it, wherever the discussion at the bedside runs long.",
+  "sub": "I don't want to generalise this to every round or every department. But I have seen it, wherever the discussion at the bedside runs long."
+ },
+ {
+  "id": "06",
+  "place": "Ward Round",
+  "text": "A ward round is a clinical encounter, a class, and an expression of hierarchy, all at once. They don't need the same things.",
+  "sub": "A ward round is a clinical encounter, a class, and an expression of hierarchy, all at once. They don't need the same things."
+ },
+ {
+  "id": "07",
+  "place": "Corridor",
+  "text": "I feel an almost reflexive need to stand when a professor enters a room. Even when nobody has asked me to.",
+  "sub": "I feel an almost reflexive need to stand when a professor enters a room. Even when nobody has asked me to."
+ },
+ {
+  "id": "08",
+  "place": "Corridor",
+  "text": "Nobody gives us a written instruction. We learn it by watching, by correction, by repetition, until we stop asking why.",
+  "sub": "Nobody gives us a written instruction. We learn it by watching, by correction, by repetition, until we stop asking why."
+ },
+ {
+  "id": "09",
+  "place": "Corridor",
+  "text": "Medicine needs hierarchy. A first-year can't make the decisions a senior resident makes. In an emergency, the team needs clear roles. That hierarchy protects patients.",
+  "sub": "Medicine needs hierarchy. A first-year can't make the decisions a senior resident makes. In an emergency, the team needs clear roles. That hierarchy protects patients."
+ },
+ {
+  "id": "10",
+  "place": "Corridor",
+  "text": "But something else got tangled up with it: a hierarchy of human deference.",
+  "sub": "But something else got tangled up with it: a hierarchy of human deference."
+ },
+ {
+  "id": "11",
+  "place": "Logbook Town",
+  "text": "In my first year, in my anatomy posting, I wrote a reflection in my logbook and mentioned the faculty by name. I wrote Dr. before each name. I didn't write Sir or Madam after it.",
+  "sub": "In my first year, in my anatomy posting, I wrote a reflection in my logbook and mentioned the faculty by name. I wrote Dr. before each name. I didn't write Sir or Madam after it."
+ },
+ {
+  "id": "12",
+  "place": "Logbook Town",
+  "text": "A professor called me back from my hostel that afternoon and, pointing at the entry, asked me what was wrong with it.",
+  "sub": "A professor called me back from my hostel that afternoon and, pointing at the entry, asked me what was wrong with it."
+ },
+ {
+  "id": "13",
+  "place": "Logbook Town",
+  "text": "I was shocked. The issue had stopped being the teaching. It was whether I had shown enough respect on paper.",
+  "sub": "I was shocked. The issue had stopped being the teaching. It was whether I had shown enough respect on paper."
+ },
+ {
+  "id": "14",
+  "place": "Duty Roster",
+  "text": "In my obstetrics posting, I asked a professor about the duty schedule.",
+  "sub": "In my obstetrics posting, I asked a professor about the duty schedule."
+ },
+ {
+  "id": "15",
+  "place": "Duty Roster",
+  "text": "I wasn't answered. I was asked which college I had studied at, and whether I was an F M G.",
+  "sub": "I wasn't answered. I was asked which college I had studied at, and whether I was an FMG."
+ },
+ {
+  "id": "16",
+  "place": "Duty Roster",
+  "text": "I had asked about a duty schedule. The reply became a question about who I was.",
+  "sub": "I had asked about a duty schedule. The reply became a question about who I was."
+ },
+ {
+  "id": "17",
+  "place": "The Class",
+  "text": "In my final year, in a medicine class, a professor kept joking about my appearance. My hair. My baldness. Saying it was too much thinking and stress.",
+  "sub": "In my final year, in a medicine class, a professor kept joking about my appearance. My hair. My baldness. Saying it was too much thinking and stress."
+ },
+ {
+  "id": "18",
+  "place": "The Class",
+  "text": "The comments continued, even though I was visibly uncomfortable.",
+  "sub": "The comments continued, even though I was visibly uncomfortable."
+ },
+ {
+  "id": "19",
+  "place": "The Class",
+  "text": "I remember sitting there with tears rolling down my face, while it went on in front of everyone.",
+  "sub": "I remember sitting there with tears rolling down my face, while it went on in front of everyone."
+ },
+ {
+  "id": "20",
+  "place": "The Class",
+  "text": "I don't say this to suggest every professor behaves this way. Many invest deeply in their students. But there is a difference between correcting someone and diminishing them.",
+  "sub": "I don't say this to suggest every professor behaves this way. Many invest deeply in their students. But there is a difference between correcting someone and diminishing them."
+ },
+ {
+  "id": "21",
+  "place": "Signature Gate",
+  "text": "I once raised a question about house surgeons' duties in a posting where they weren't written down. Not whether we should work hard. Of course we should. Only whether it was clear what was expected.",
+  "sub": "I once raised a question about house surgeons' duties in a posting where they weren't written down. Not whether we should work hard. Of course we should. Only whether it was clear what was expected."
+ },
+ {
+  "id": "22",
+  "place": "Signature Gate",
+  "text": "A junior resident replied:",
+  "sub": "A junior resident replied:"
+ },
+ {
+  "id": "22b",
+  "place": "Signature Gate",
+  "text": "ML",
+  "ml": "എടാ സർ അല്ലേ logbook sign ചെയ്ത് തരേണ്ട? വെറുതെ ഒരു പ്രശ്നമാക്കണോ?",
+  "sub": "എടാ സർ അല്ലേ logbook sign ചെയ്ത് തരേണ്ട? വെറുതെ ഒരു പ്രശ്നമാക്കണോ?"
+ },
+ {
+  "id": "23",
+  "place": "Signature Gate",
+  "text": "In English: Hey, isn't it Sir who has to sign your logbook? Why make an issue out of nothing?",
+  "sub": "In English: Hey, isn't it Sir who has to sign your logbook? Why make an issue out of nothing?"
+ },
+ {
+  "id": "24",
+  "place": "Signature Gate",
+  "text": "A signature is meant to certify that the work was done. What happens when it becomes leverage?",
+  "sub": "A signature is meant to certify that the work was done. What happens when it becomes leverage?"
+ },
+ {
+  "id": "25",
+  "place": "Signature Gate",
+  "text": "Nobody has to say, don't question me or I won't sign. The possibility is enough.",
+  "sub": "Nobody has to say, don't question me or I won't sign. The possibility is enough."
+ },
+ {
+  "id": "26",
+  "place": "Signature Gate (win)",
+  "text": "Telling juniors to be more confident is not enough. Speaking up shouldn't carry a personal cost.",
+  "sub": "Telling juniors to be more confident is not enough. Speaking up shouldn't carry a personal cost."
+ },
+ {
+  "id": "27",
+  "place": "Hidden Curriculum",
+  "text": "Everything around the formal curriculum teaches too: how a professor speaks to a resident. Whether questions are welcome. What happens to the one who challenges.",
+  "sub": "Everything around the formal curriculum teaches too: how a professor speaks to a resident. Whether questions are welcome. What happens to the one who challenges."
+ },
+ {
+  "id": "28",
+  "place": "Hidden Curriculum",
+  "text": "The hidden curriculum isn't always negative. A good senior can teach more than a lecture. But it can also teach that humiliation is correction, and silence is safer.",
+  "sub": "The hidden curriculum isn't always negative. A good senior can teach more than a lecture. But it can also teach that humiliation is correction, and silence is safer."
+ },
+ {
+  "id": "29",
+  "place": "Hidden Curriculum",
+  "text": "The student who goes through it today may repeat it tomorrow, sometimes without recognising it.",
+  "sub": "The student who goes through it today may repeat it tomorrow, sometimes without recognising it."
+ },
+ {
+  "id": "30",
+  "place": "Hidden Curriculum",
+  "text": "It reaches students too. In a survey of 240 students at a South Indian medical college, 87 percent of seniors expected juniors to say Sir or Madam.",
+  "sub": "It reaches students too. In a survey of 240 students at a South Indian medical college, 87 percent of seniors expected juniors to say Sir or Madam."
+ },
+ {
+  "id": "31",
+  "place": "Hidden Curriculum",
+  "text": "Even approaching a senior a year ahead starts with a guess: Sir? Madam? Doctor? Just their name? The conversation begins with a measurement of distance.",
+  "sub": "Even approaching a senior a year ahead starts with a guess: Sir? Madam? Doctor? Just their name? The conversation begins with a measurement of distance."
+ },
+ {
+  "id": "32",
+  "place": "Fear",
+  "text": "If so much of this is uncomfortable, why does it continue? Habit. Dependency. Fear. And a sincere belief that deference produces discipline.",
+  "sub": "If so much of this is uncomfortable, why does it continue? Habit. Dependency. Fear. And a sincere belief that deference produces discipline."
+ },
+ {
+  "id": "33",
+  "place": "Fear",
+  "text": "We often call it respect. But is it always? Do not mistake our fear for respect.",
+  "sub": "We often call it respect. But is it always? Do not mistake our fear for respect."
+ },
+ {
+  "id": "34",
+  "place": "Fear",
+  "text": "Respect can disagree, and keep its dignity. Fear calculates the cost of speaking. Silence is not evidence of respect.",
+  "sub": "Respect can disagree, and keep its dignity. Fear calculates the cost of speaking. Silence is not evidence of respect."
+ },
+ {
+  "id": "35",
+  "place": "Bedside",
+  "text": "And the patient is part of this conversation.",
+  "sub": "And the patient is part of this conversation."
+ },
+ {
+  "id": "36",
+  "place": "Bedside",
+  "text": "If we learn that authority should rarely be questioned, what does that teach us about the patient who wants to ask? I don't claim a causal link. But it is a question worth asking.",
+  "sub": "If we learn that authority should rarely be questioned, what does that teach us about the patient who wants to ask? I don't claim a causal link. But it is a question worth asking."
+ },
+ {
+  "id": "37",
+  "place": "Bedside",
+  "text": "In a trial of 51 hospitalists, when a chair was placed within three feet of the bed, doctors sat in 38 of 60 encounters. Without it, five of 65.",
+  "sub": "In a trial of 51 hospitalists, when a chair was placed within three feet of the bed, doctors sat in 38 of 60 encounters. Without it, five of 65."
+ },
+ {
+  "id": "38",
+  "place": "Bedside",
+  "text": "Behaviour follows design. Medicine requires authority. It does not require unquestionability.",
+  "sub": "Behaviour follows design. Medicine requires authority. It does not require unquestionability."
+ },
+ {
+  "id": "39",
+  "place": "Induction",
+  "text": "Imagine a medical college where, at induction, everyone states how they would like to be addressed. Doctor Surname. Professor. First name. It shows in the directory. It can change.",
+  "sub": "Imagine a medical college where, at induction, everyone states how they would like to be addressed. Dr Surname. Professor. First name. It shows in the directory. It can change."
+ },
+ {
+  "id": "40",
+  "place": "Induction",
+  "text": "In a survey of 410 junior doctors in the UK, they addressed 43 percent of consultants by first name, and 71 percent of those consultants were seen as more approachable.",
+  "sub": "In a survey of 410 junior doctors in the UK, they addressed 43 percent of consultants by first name, and 71 percent of those consultants were seen as more approachable."
+ },
+ {
+  "id": "41",
+  "place": "Induction",
+  "text": "The survey can't show cause. But in my own college, leaving out Sir after a name was treated as an offence. Respect and first names can coexist.",
+  "sub": "The survey can't show cause. But in my own college, leaving out Sir after a name was treated as an offence. Respect and first names can coexist."
+ },
+ {
+  "id": "42",
+  "place": "Induction",
+  "text": "And why can't we simply ask?",
+  "sub": "And why can't we simply ask?"
+ },
+ {
+  "id": "43",
+  "place": "Limit",
+  "text": "This is not the solution to the whole problem. The hierarchy survives through the logbook, the thesis, the internal assessment, the exposure, the duty list.",
+  "sub": "This is not the solution to the whole problem. The hierarchy survives through the logbook, the thesis, the internal assessment, the exposure, the duty list."
+ },
+ {
+  "id": "44",
+  "place": "Limit",
+  "text": "For that we need transparent assessment, defined duties, safeguards, and protection for those who raise legitimate concerns.",
+  "sub": "For that we need transparent assessment, defined duties, safeguards, and protection for those who raise legitimate concerns."
+ },
+ {
+  "id": "45",
+  "place": "Save",
+  "text": "A profession that insists on evidence and questioning in clinical practice should be able to ask the same of its own culture.",
+  "sub": "A profession that insists on evidence and questioning in clinical practice should be able to ask the same of its own culture."
+ },
+ {
+  "id": "46",
+  "place": "Save",
+  "text": "I'm still standing. Maybe, one day, somebody pulls up a chair.",
+  "sub": "I'm still standing. Maybe, one day, somebody pulls up a chair."
+ }
+]
