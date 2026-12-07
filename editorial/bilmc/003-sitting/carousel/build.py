@@ -26,22 +26,23 @@ S.append(f'''<section class="slide" id="s04">{run("insight","The honorific")}
 {P("There is nothing inherently wrong with them. Courtesy matters.",46,400,34)}
 {P("But there is a difference between <b>choosing</b> to address someone respectfully and <b>feeling compelled</b> to, because the consequences of not doing so may be unpleasant.",46,400,24)}{foot()}</section>''')
 S.append(f'''<section class="slide" id="s05">{run("critique","What happened to me · 1")}
-{lab("In my anatomy posting")}
+{lab("In my anatomy posting, in first year")}
 {H("I wrote “Dr.” before each name. I did not write “Sir” after it.",78,12)}
-{P("A professor called me back from my hostel in the afternoon, pointed at the logbook entry, and asked what was wrong with it. I was reprimanded for not showing enough respect <span class='r'>on paper.</span>",44,400,30)}{foot()}</section>''')
+{P("It was a logbook reflection. A professor called me back from my hostel in the afternoon, pointed at the entry, and asked what was wrong with it. I was reprimanded for not showing enough respect <span class='r'>on paper.</span>",44,400,30)}{foot()}</section>''')
 S.append(f'''<section class="slide" id="s06">{run("critique","What happened to me · 2")}
 {lab("I asked about a duty schedule")}
 {H("I got no answer. I was asked <span class='r'>which college I studied at.</span>",80,12)}
 {P("And whether I was an FMG, insinuating that a student educated here would never talk back.",46,400,30)}
 {P("A question about a schedule became a question about my background and standing.",40,400,22,"var(--grey)")}{foot()}</section>''')
 S.append(f'''<section class="slide" id="s07">{run("critique","What happened to me · 3")}
-{lab("In a final-year ward class")}
+{lab("Body shaming, by a professor, in my final year")}
 {H("The jokes about my appearance continued. <span class='r'>In front of the group.</span>",78,12)}
 {P("I remember sitting there with tears rolling down my face as the remarks went on.",46,400,30)}
 {P("There is a difference between correcting someone and diminishing them.",46,600,24)}{foot()}</section>''')
 S.append(f'''<section class="slide" id="s08">{run("critique","The signature")}
-{H("“Isn’t it the sir who signs your logbook?”",90)}
-{P("That was a junior resident’s reply when I questioned a house surgeon’s undocumented duties.",42,400,30)}
+<p class="lab" style="margin-top:6px;color:var(--grey)">A junior resident, when I questioned a house surgeon’s undocumented duties</p>
+<h2 class="h" style="margin-top:14px;font-size:70px;line-height:1.3;font-family:'Noto Sans Malayalam',var(--serif);font-weight:700">എടാ സർ അല്ലേ logbook sign ചെയ്ത് തരേണ്ട? വെറുതെ ഒരു പ്രശ്നമാക്കണോ?</h2>
+{P("“Hey, isn’t it Sir who has to sign your logbook? Why make an issue out of nothing?”",44,400,34)}
 {P("It was used as <b>a tool to silence my dissent.</b>",46,400,22)}{foot()}</section>''')
 S.append(f'''<section class="slide" id="s09">{run("insight","Dependency")}
 {H("Nobody needs to say, “I will refuse to sign.”",86)}
@@ -84,5 +85,5 @@ S.append(f'''<section class="slide t-black" id="s17">{run("insight","Read the fu
 <p class="cap" style="margin-top:30px;font-size:28px;color:#fff;opacity:.8">Or read it at {URL}</p>{foot()}</section>''')
 body='\n'.join(S);parts=body.split('@@N@@');total=len(parts)-1
 body=''.join(p+(f'{i+1:02d} / {total:02d}' if i<total else '') for i,p in enumerate(parts))
-open('slides.html','w').write('<!doctype html><html lang="en"><head><meta charset="utf-8"><title>BILMC 003 carousel</title><link rel="stylesheet" href="../../../system/ledger.css"></head><body>\n'+body+'\n</body></html>')
+open('slides.html','w').write('<!doctype html><html lang="en"><head><meta charset="utf-8"><title>BILMC 003 carousel</title><link rel="stylesheet" href="../../../system/ledger.css"><style>@font-face{font-family:"Noto Sans Malayalam";src:url(../../../../essays/fonts/noto-sans-malayalam.ttf);unicode-range:U+0D00-0D7F,U+200C-200D}</style></head><body>\n'+body+'\n</body></html>')
 print(len(S),'slides')

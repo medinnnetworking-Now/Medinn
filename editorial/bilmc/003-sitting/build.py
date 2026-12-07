@@ -14,6 +14,15 @@ abstract=items[i_abs+1][1]; kw=items[i_abs+2][1].replace('Keywords:','').strip()
 i_decl=[i for i,(s,t) in enumerate(items) if s=='Heading2' and t=='Declarations'][0]
 i_ref=[i for i,(s,t) in enumerate(items) if s=='Heading2' and t=='References'][0]
 body_items=items[i_abs+3:i_decl]; refs=[t for s,t in items[i_ref+1:]]
+
+ML="എടാ സർ അല്ലേ logbook sign ചെയ്ത് തരേണ്ട? വെറുതെ ഒരു പ്രശ്നമാക്കണോ?"
+EN="Hey, isn’t it Sir who has to sign your logbook? Why make an issue out of nothing?"
+def edit(t):
+    if t.startswith("The clearest illustration of institutional dependency"):
+        t=re.sub(r'A junior resident replied:.*?It was used as a tool to silence my dissent\.', 'A junior resident replied: \u201c'+ML+'\u201d In English: \u201c'+EN+'\u201d It was used as a tool to silence my dissent.', t, flags=re.S)
+    t=t.replace("During my anatomy posting, I wrote a reflection in my CBME logbook","In my first year, during my anatomy posting, I wrote a reflection in my CBME logbook")
+    return t
+body_items=[(st,edit(t)) for st,t in body_items]
 def link_refs(s):
     def r(m):
         nums=[n.strip() for n in m.group(1).split(',')]
@@ -46,7 +55,7 @@ head=head.replace('keep-the-lights-on',SL)
 head=re.sub(r'(og:title" content=")[^"]*',r'\g<1>'+e(T),head); head=re.sub(r'(og:description" content=")[^"]*',r'\g<1>'+e(D),head)
 head=head.replace('bilmc-002-og.jpg','bilmc-003-og.jpg').replace('Article 002','Article 003').replace('</head>','')
 page=f'''{head}
-<style>.prose .ref{{font-family:var(--mono);font-size:.7em;color:var(--blue);text-decoration:none;vertical-align:super;margin-left:2px}}.abs{{border:3px solid var(--black);padding:18px 22px;margin:30px 0 0;font-size:.95em;line-height:1.55}}.abs b{{font-family:var(--mono);font-size:.7em;letter-spacing:.1em;text-transform:uppercase;color:var(--red);display:block;margin-bottom:6px}}.abs .kw{{font-family:var(--mono);font-size:.75em;margin-top:10px;color:var(--grey)}}.decl{{font-family:var(--mono);font-size:13px;line-height:1.6;color:var(--grey);margin-top:34px;border-top:1px solid var(--line);padding-top:14px}}</style></head><body>
+<style>@font-face{{font-family:'Noto Sans Malayalam';src:url(/essays/fonts/noto-sans-malayalam.ttf);unicode-range:U+0D00-0D7F,U+200C-200D}}.prose p{{font-family:var(--serif),'Noto Sans Malayalam',serif}}.prose .ref{{font-family:var(--mono);font-size:.7em;color:var(--blue);text-decoration:none;vertical-align:super;margin-left:2px}}.abs{{border:3px solid var(--black);padding:18px 22px;margin:30px 0 0;font-size:.95em;line-height:1.55}}.abs b{{font-family:var(--mono);font-size:.7em;letter-spacing:.1em;text-transform:uppercase;color:var(--red);display:block;margin-bottom:6px}}.abs .kw{{font-family:var(--mono);font-size:.75em;margin-top:10px;color:var(--grey)}}.decl{{font-family:var(--mono);font-size:13px;line-height:1.6;color:var(--grey);margin-top:34px;border-top:1px solid var(--line);padding-top:14px}}</style></head><body>
 <div class="wrap">
  <div class="run"><a href="/before-i-leave-medical-college">&larr; Before I Leave Medical College</a><span class="tag insight">Article 003</span></div>
  <header class="head">
