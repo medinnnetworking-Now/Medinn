@@ -53,4 +53,4 @@ Lines marked **[ML]** include the Malayalam sentence: say it exactly as it was s
 | 45 | Save | A profession that insists on evidence and questioning in clinical practice should be able to ask the same of its own culture. |
 | 46 | Save | I'm still standing. Maybe, one day, somebody pulls up a chair. |
 
-Check before recording: line 17 (appearance remarks) and line 15 (FMG) are told as you wrote them, unnamed. Cut or soften any line you don't want in public; the film adapts.
+Check before recording: the appearance remarks (17 to 19) and the FMG question (15) are shown in full this time, but never with a name or a real face. Cut any line you do not want public; the film adapts.

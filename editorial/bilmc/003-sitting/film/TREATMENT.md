@@ -3,7 +3,7 @@
 Style: **16-bit Pixel RPG** (original sprites, UI, font and chip music; no existing game's names, characters, frames or melodies). Source: Article 003, final draft (`source-article-003.txt`). Voice: the author's own, first person, recorded line by line.
 
 ## The idea
-A ward round is already a game screen: everyone in formation, one person speaks, the rest stand and wait for a prompt. The film takes that literally. The hero walks an overworld from town to town; each town is one place in medical college where hierarchy was *felt in the body*. In each, the camera closes in: the room, the posture, the portrait's face, the dialog box. Nothing is scored by a villain. The "enemy" is a convention nobody wrote down.
+A ward round is already a game screen: everyone in formation, one person speaks, the rest stand and wait for a prompt. The film takes that literally. The hero walks an overworld from town to town; each town is one place in medical college where hierarchy was *felt in the body*. In each, the camera closes in: the room, the posture, the portrait's face, the dialog box. The "enemy" is a convention nobody wrote down, and in this film it gets a health bar, a battle theme and a name.
 
 **One mechanic carries the argument: the STAND meter.** A status bar (HP-style) shows how long the party has been on its feet and how much it costs to ask a question. It never refills by effort; it only refills when a chair appears. Pixel language for the article's central claim: *behaviour follows design.*
 
@@ -32,14 +32,31 @@ A ward round is already a game screen: everyone in formation, one person speaks,
 | 10 | **Induction Hall** (the proposal) | name tags with *the person's own* preferred form; the question *Why can't we simply ask?* | "What if we changed the way we address each other?" | full colour, full band returns |
 | 11 | **Save screen** | SAVE? with the open question; hero stands at the door and, for the first time, sits | closing | last slot written, menu closes, silence |
 
-## What the film must stay true to (from the article and the series' tone guide)
-- First person, reflective, no invented statistics: every number on screen is one the article cites (14 studies and 10/3/1; 51 hospitalists, 38 of 60 vs 5 of 65; 240 students, 87%; 410 junior doctors, 43% and 71%) and each carries its source card in blue.
-- No faces for real people: professors, residents and seniors are tall silhouettes with a text icon, never named, never caricatured. "I do not suggest every professor behaves this way" is spoken once, early.
-- The tears scene is shown with restraint: the hero's portrait, the silence, nothing mocking.
-- Both halves of the argument: the hierarchy medicine *needs* (emergency roles, supervision) gets its own short town-free beat, then the entangled hierarchy of deference.
-- Ends on the proposal and the limit of the proposal ("changing address will not change dependency alone"), not on a victory.
+## Direction change (7 Dec): not restrained
+The film questions hierarchy out loud and uses the game's own systems to do it. Loud, funny, then suddenly not funny. Pokemon-GBA-era grammar (overworld, encounters, battles, name entry, item get, save), all original art and music.
+
+- **The system is the antagonist, drawn big.** Rank is visible in-game: every NPC wears a rank badge, a floating **"SIR?"** prompt hangs over every senior, and walking past one without bowing triggers an **encounter swirl**. Seniors are full sprites with exaggerated silhouettes (tall, rank stripes, a speech-bubble "!"). They are drawn as *roles*, never as portraits of real people: no names, no real faces, so nobody is identifiable, but the behaviour is shown plainly and caricatured hard.
+- **The boss is "THE UNWRITTEN RULE".** Moves: *Stand!* (hero's STAND meter drops), *Sir?* (forces a response), *Why make an issue out of nothing?* (silences the party), *Signature Withheld* (blocks the path). Hero commands: Comply, Stay silent, **Ask**. Asking is costly (STAND drops) and is the only command that damages the boss. It is chip-music loud, with screen shake and a boss HP bar.
+- **Compulsory name entry bookends the film.** Opening: a NAME ENTRY screen where the keyboard only accepts "SIR" after your name, and the cursor refuses to move on without it. Ending (Induction Hall): the same screen, but the first box reads **"HOW WOULD YOU LIKE TO BE ADDRESSED?"** and every answer is accepted. That is the article's proposal as a game screen.
+- **The tears scene is shown fully.** The remarks appear as text in the box, the crowd laughs as a rising noise tick, the DIGNITY bar drains, the palette collapses to 4 colours and the music cuts to true silence. Then nothing but the hero's face. Not softened; not played for laughs. This is the film's hinge, from funny to not funny.
+- **Evidence is a different game.** When a study speaks, the screen cuts to a blue "TRAINER CARD" style evidence card with the real numbers, so the argument has receipts. Only numbers the article cites.
+- **Questions to the viewer.** Between towns, the box asks the article's questions straight at the screen ("Do not mistake our fear for respect." / "Why can't we simply ask?") with a cursor that hovers on options and refuses to pick.
+- **Balance, kept as story, not as softening:** early on a short beat shows the hierarchy medicine *needs* (emergency roles, supervision) as a sensible party formation that works. The target is deference, not seniority. One spoken line says it is not every professor and not every ward.
+
+## Your video, infused
+Your footage is not a separate reel; it lives inside the game three ways:
+1. **Memory cutscenes.** A door or save-file thumbnail expands, a mosaic dissolves, and your real video plays *as the game screen*, converted live to the current palette (4-colour in the harsh scenes, full 16-bit when it is hopeful) at 320x180 with ordered dither. The footage feels like a flashback inside the cartridge.
+2. **TVs and mirrors in the world.** A ward-room monitor or hostel window inside the pixel world shows your footage at small size, unconverted at moments where real life breaks the game.
+3. **Final colour flood.** In the Induction Hall the last clip of real video floods through a dither wave to full colour and the game falls away for a few seconds.
+
+See `FOOTAGE-SHOTLIST.md` for what to film. Real faces of patients, staff or students are pixelated by the palette conversion by default; still, film without identifiable patients, and do not film people who have not agreed.
+
+## Truth rules that stay
+- First person; no invented statistics. Every number on screen is one the article cites (14 studies, 10/3/1; 51 hospitalists, 38 of 60 vs 5 of 65; 240 students, 87%; 410 junior doctors, 43% and 71%), each with its source on a blue card.
+- Real people are never named or shown as themselves. The system, the behaviour and the words are shown; individuals are not.
+- Both halves of the argument: the hierarchy that is needed, then the entangled hierarchy of deference.
+- Ends on the proposal and its limit ("changing address will not change dependency on its own"), not on a victory.
 
 ## Delivery
-1. **HTML journey** (`index.html` in the project folder): playable with arrow keys or tap, typed dialog, STAND meter, chip music in WebAudio. Each dialog line plays the author's recording when `voice/NN.mp3` exists and falls back to typed text only, so it works before the recording is done.
-2. **Film**: the same page rendered frame by frame to 1080p/24 fps with the voice and score mixed (the library's `core/` renderer), `.srt` exported from the same line list.
-3. Original content only, so no LemoLab credit or watermark (films outside `styles/` are the user's).
+1. **MP4 film** (the chosen deliverable): the HTML game rendered frame by frame to 1080p/24 fps with your voice and the chip score mixed, subtitles as the dialog boxes, `.srt` exported from the same line list. Your footage is composited as above.
+2. The playable HTML page is a by-product of the same build and can sit beside the article on medinn.in later, private until the IJME question is settled.
