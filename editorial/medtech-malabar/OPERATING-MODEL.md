@@ -28,7 +28,8 @@ Rules: changing lane needs written agreement; patient data never leaves the host
 - **Health tech hackathons** with IEDC CMC, KMCT Medical College, IIM Kozhikode and IIT Palakkad.
 - **College-wide hackathons** with other colleges and projects, to widen student interest.
 - Tracks follow the four disease domains and Open Diagnostics. Teams mix biomedical engineers, medical students or clinicians, computer engineers and management students.
-- **Samagada Foundation** (Kailasha Siroda) and TinkerHub as the delivery partners.
+- **Samagada Foundation** (Kailasha Siroda) and **TinkerHub Foundation** as the delivery partners.
+- **Zerodha** as a candidate funding and ecosystem partner for hackathons, the teardown lab and the facilitator role, approached through the TinkerHub Foundation connection.
 
 ## 5. The owner's role
 - **Ecosystem facilitator and spearhead:** conducts sensitization, convenes partners, runs hackathons and the Validation Cell, keeps the pipeline moving. Not the maker of every project.
@@ -41,7 +42,7 @@ Rules: changing lane needs written agreement; patient data never leaves the host
 ## 6. Funding the facilitator role
 - Owner's figure: about **Rs 50,000 a month** (Rs 6 lakh a year) to facilitate, run hackathons and spearhead, while continuing his other work.
 - Tie it to the quarterly deliverables in `ROADMAP.md` so each funder sees outputs for the money.
-- Candidate sources: partner grants through the foundation, CSR from hospitals and device companies, hackathon sponsorships, programme fees for the foundation course, KSUM and IEDC programmes, institutional partners.
+- Candidate sources: Zerodha, partner grants through the foundation, CSR from hospitals and device companies, hackathon sponsorships, programme fees for the foundation course, KSUM and IEDC programmes, institutional partners.
 - A payer needs a legal recipient. Medinn is not registered, so the role is paid through a host (a foundation, IEDC, or a registered partner) until a vehicle exists. Decide this first.
 - Target: agree the arrangement with one anchor partner within the first quarter.
 

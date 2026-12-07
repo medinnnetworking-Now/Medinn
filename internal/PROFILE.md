@@ -222,5 +222,5 @@ Cytokine Lectures, MEDPG Calicut, Doctor Bhatia's, DOPA, Doc Tutorials, Maya Edu
 - New initiative: a **nutrition-backed preventive tool for doctors with AI**, aimed at pre-diabetes, diabetes and metabolic illness.
 - Core interest is MedTech; focus moving to preventive diagnostics and preventive health for Malabar.
 - Wants to act as a **facilitator and spearhead** for MedTech Malabar. Target arrangement about Rs 50,000 a month, alongside his own ventures. Says he has no conflict of interest with medtech or health tech projects (a disclosure note is proposed in `editorial/medtech-malabar/OPERATING-MODEL.md`).
-- Partners named: Samagada Foundation (Kailasha Siroda), TinkerHub, KMCT Medical College, IEDC CMC, IIM Kozhikode, IIT Palakkad.
+- Partners named: Samagada Foundation (Kailasha Siroda), TinkerHub Foundation, Zerodha (candidate funder), KMCT Medical College, IEDC CMC, IIM Kozhikode, IIT Palakkad.
 - Medinn identity: unregistered, "medical innovation networking".
