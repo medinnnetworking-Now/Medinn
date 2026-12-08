@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Project SAHAYA: policy proposal</title>
+<style>
+@font-face{font-family:'Bricolage';src:url(../../bricolage.woff2) format('woff2');font-weight:200 800}
+@font-face{font-family:'Geist';src:url(../../geist.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:'Geist Mono';src:url(../../geist-mono.woff2) format('woff2');font-weight:100 900}
+@page{size:A4;margin:0}
+:root{--bg:#05070D;--surf:#0D1220;--surf2:#141B2C;--line:rgba(190,210,255,.14);--tx:#EDF1FA;--mut:#8E9AB3;--acc:#6E95FF;--acc2:#B4C8FF;--hd:'Bricolage',Arial,sans-serif;--bd:'Geist',Arial,sans-serif;--mono:'Geist Mono',monospace}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--tx);font-family:var(--bd);font-size:10.4pt;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;padding:15mm 15mm 17mm;position:relative;overflow:hidden;page-break-after:always;background:var(--bg)}
+.page:last-child{page-break-after:auto}
+h1,h2,h3{font-family:var(--hd);font-weight:600;letter-spacing:-.03em;line-height:1.02;margin:0}
+h2{font-size:27pt;margin:2mm 0 4mm}
+h3{font-size:13pt;letter-spacing:-.02em;line-height:1.15;margin:0 0 1.5mm}
+p{margin:0 0 2.6mm}
+.k{font-family:var(--mono);font-size:7.6pt;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.mut{color:var(--mut)}
+.lead{font-size:12pt;color:rgba(237,241,250,.88);max-width:150mm}
+.foot{position:absolute;left:15mm;right:15mm;bottom:7mm;display:flex;justify-content:space-between;font-family:var(--mono);font-size:6.8pt;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:5mm;padding:4.5mm 5mm}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm}
+.card p{font-size:9.4pt;color:rgba(237,241,250,.82);margin:0}
+.card h3{color:var(--tx)}
+ul{margin:0;padding-left:4.2mm}li{margin:0 0 1.4mm;font-size:9.6pt;color:rgba(237,241,250,.86)}
+.big{font-family:var(--hd);font-size:25pt;font-weight:600;color:var(--acc);letter-spacing:-.03em;line-height:1}
+.tl{display:grid;grid-template-columns:27mm 1fr 34mm;gap:4mm;padding:3mm 0;border-top:1px solid var(--line);align-items:start}
+.tl:first-of-type{border-top:0}
+.tl .d{font-family:var(--mono);font-size:7.6pt;color:var(--acc);letter-spacing:.06em;text-transform:uppercase;padding-top:1mm}
+.tl h3{font-size:11pt;margin-bottom:.8mm}
+.tl p{font-size:8.9pt;color:rgba(237,241,250,.78);margin:0}
+.tl img{width:34mm;height:21mm;object-fit:cover;border-radius:2.5mm}
+.pill{display:inline-block;font-family:var(--mono);font-size:7pt;letter-spacing:.08em;text-transform:uppercase;padding:1mm 2.6mm;border:1px solid var(--line);border-radius:99px;color:var(--acc2);margin:0 1.5mm 1.5mm 0}
+table{width:100%;border-collapse:collapse;font-size:9pt}
+th{font-family:var(--mono);font-size:7pt;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);text-align:left;padding:2mm 2.5mm;border-bottom:1px solid var(--line2,rgba(190,210,255,.25))}
+td{padding:2.2mm 2.5mm;border-bottom:1px solid var(--line);vertical-align:top;color:rgba(237,241,250,.86)}
+td:first-child{font-family:var(--mono);font-size:8pt;color:var(--acc2);white-space:nowrap}
+.glow{position:absolute;right:-40mm;top:-40mm;width:120mm;height:120mm;border-radius:50%;background:radial-gradient(circle,rgba(110,149,255,.22),rgba(110,149,255,0) 65%)}
+.z>*:not(.foot):not(.glow){zoom:var(--z,1.12)}
+
+.tag{display:inline-block;font-family:var(--mono);font-size:6.6pt;letter-spacing:.08em;text-transform:uppercase;padding:.7mm 2mm;border-radius:99px;background:var(--acc);color:#05070D;margin-left:2mm;vertical-align:middle;font-weight:600}
+.ph{border-radius:3mm;object-fit:cover;width:100%;display:block}
+.cap{font-size:7.8pt;color:var(--mut);margin-top:1mm}
+.sm td{font-size:8.6pt;padding:1.7mm 2.2mm}
+
+.step{display:grid;grid-template-columns:9mm 1fr;gap:3mm;padding:2.4mm 0;border-top:1px solid var(--line)}
+.step .n{font-family:var(--hd);font-size:15pt;color:var(--acc);font-weight:600}
+.flow{display:flex;flex-direction:column;gap:2.5mm}
+.fb{border:1px solid var(--line);border-radius:4mm;padding:3.5mm 5mm;background:var(--surf)}
+.fb.a{border-color:var(--acc);background:var(--surf2)}
+th.w,td.w{width:34%}
+</style></head><body>
+<section class="page" style="padding:0">
+ <img src="../medtech-malabar/proposal/img/p209.jpg" style="position:absolute;right:0;top:0;width:112mm;height:297mm;object-fit:cover;object-position:60% 50%">
+ <div style="position:absolute;right:0;top:0;width:112mm;height:297mm;background:linear-gradient(90deg,#05070D 0%,rgba(5,7,13,.6) 40%,rgba(5,7,13,.1) 80%),linear-gradient(0deg,#05070D 0%,rgba(5,7,13,0) 40%)"></div>
+ <div style="position:absolute;left:15mm;top:15mm;display:flex;align-items:center;gap:3mm"><img src="../../medinn-logo.png" style="height:9mm;background:#fff;border-radius:99px;padding:1mm 3mm"><span class="k" style="color:var(--acc2)">Medinn · Medical Innovation Networking</span></div>
+ <div style="position:absolute;left:15mm;bottom:30mm;width:135mm">
+  <div class="k">Policy proposal · Kozhikode District · Kerala</div>
+  <h1 style="font-size:58pt;letter-spacing:-.055em;line-height:.9;margin:5mm 0 5mm">Project SAHAYA</h1>
+  <p class="lead" style="margin-bottom:3mm">District Civic Healthcare Service, Socio-Clinical Observership and Innovation Fellowship</p>
+  <p><span class="pill">Working title: Health Innovation Fellowship</span></p>
+  <p style="margin-top:6mm;font-size:10pt;color:rgba(237,241,250,.85)">Proposed collaboration: District Administration, Kozhikode × TinkerHub Foundation × Government Medical College Kozhikode and participating government educational institutions.</p>
+  <p style="margin-top:6mm;font-size:12pt;font-family:var(--hd)"><i>Observe the system. Understand the people. Serve the community. Build for the public good.</i></p>
+  <p style="margin-top:7mm;font-size:10.5pt"><b>Dr. Sidharth Narayanan</b><br><span class="mut">Medinn · Founding member and lead, IEDC CMC</span></p>
+ </div>
+ <div class="foot" style="right:auto;width:90mm"><span>Draft 1 · December 2026</span></div>
+</section>
+<section class="page z" style="--z:1.06"><div class="glow"></div>
+ <div class="k">The SAHAYA model</div>
+ <h2>Two tracks, one foundation</h2>
+ <p class="lead">A common institutional foundation, two tracks that can run independently, and a progression pathway into a healthcare innovation fellowship.</p>
+ <div class="flow" style="margin-top:5mm">
+  <div class="fb"><div class="k">Common foundation</div><h3 style="margin-top:1mm">Healthcare literacy and institutional orientation</h3><p class="mut" style="margin:0;font-size:9.4pt">Public health · Patient journeys · Healthcare financing · Ethics · Hospital systems</p></div>
+  <div class="grid2">
+   <div class="fb a"><div class="k">Track A</div><h3 style="margin-top:1mm">Civic Service and Socio-Clinical Observership</h3><p class="mut" style="margin:0;font-size:9.4pt">Understand, participate and contribute.<br>Outcome: informed civic participation.</p></div>
+   <div class="fb a"><div class="k">Track B</div><h3 style="margin-top:1mm">Healthcare Innovation Fellowship</h3><p class="mut" style="margin:0;font-size:9.4pt">Discover, design and build.<br>Outcome: validated solutions.</p></div>
+  </div>
+  <div class="fb"><div class="k">Implementation and institutional adoption</div><h3 style="margin-top:1mm">Hospital-approved pilots · Evaluation · Scale-up</h3></div>
+ </div>
+ <div class="card" style="margin-top:5mm"><p>Civic service and institutional observership are valuable in their own right. Innovation is an opportunity that emerges from understanding the system, not an obligatory output of every volunteer. The two tracks can operate independently, but Track A becomes a talent and problem-discovery pipeline for Track B.</p></div>
+ <div class="card" style="margin-top:4mm;background:var(--acc)"><p style="color:#05070D;font-weight:500;font-size:10.5pt">SAHAYA is not about sending students into hospitals to help hospitals cope. It is about bringing society closer to public healthcare, and bringing new perspectives into the effort to improve it.</p></div>
+ <div class="foot"><span>Project SAHAYA · Proposal</span><span>2</span></div>
+</section>
+<section class="page z" style="--z:1.08">
+ <div class="k">1 · Vision, mission and objectives</div>
+ <h2>Why SAHAYA</h2>
+ <div class="grid2" style="margin-top:3mm">
+  <div class="card"><h3>Vision</h3><p>To create a generation of socially conscious, institutionally informed and innovation-oriented citizens who understand public healthcare and actively contribute to strengthening it.</p></div>
+  <div class="card"><h3>Mission</h3><p>To connect higher educational institutions with public healthcare facilities through structured civic service, supervised socio-clinical observership and interdisciplinary innovation.</p></div>
+ </div>
+ <div class="k" style="margin-top:7mm">Five programme objectives</div>
+ <div style="margin-top:2mm">
+  <div class="step"><div class="n">1</div><div>Develop healthcare literacy among young citizens, particularly around the practical realities of accessing public healthcare.</div></div>
+  <div class="step"><div class="n">2</div><div>Create opportunities for meaningful, supervised community service in public healthcare institutions.</div></div>
+  <div class="step"><div class="n">3</div><div>Expose students to the operational, legal, technological, financial and sociocultural dimensions of tertiary healthcare.</div></div>
+  <div class="step"><div class="n">4</div><div>Enable interdisciplinary problem discovery and the development of contextually appropriate healthcare solutions.</div></div>
+  <div class="step"><div class="n">5</div><div>Establish an institutional pathway through which promising innovations can be evaluated, piloted and implemented within public healthcare.</div></div>
+ </div>
+ <div class="foot"><span>Project SAHAYA · Proposal</span><span>3</span></div>
+</section>
+<section class="page z" style="--z:1.03">
+ <div class="k">2 · Track A: Civic service and socio-clinical observership</div>
+ <h2>A1. Healthcare literacy</h2>
+ <p class="lead" style="font-size:11pt">Track A makes healthcare less unfamiliar and public institutions more understandable. Participants first complete a common learning programme.</p>
+ <table class="sm" style="margin-top:3mm">
+  <tr><th>Module</th><th>What participants should understand</th></tr>
+  <tr><td>Healthcare financing</td><td>Out-of-pocket expenditure, insurance, coverage and exclusions</td></tr>
+  <tr><td>Government schemes</td><td>PM-JAY, KASP and other relevant state schemes</td></tr>
+  <tr><td>Diagnostics</td><td>Common laboratory investigations, their purpose and patient-facing processes</td></tr>
+  <tr><td>Medicines</td><td>Essential medicines, generic drugs, procurement and availability</td></tr>
+  <tr><td>Surgical care</td><td>Patient journey from diagnosis to surgery and recovery</td></tr>
+  <tr><td>Hospital administration</td><td>Registration, admission, referrals, discharge and billing</td></tr>
+  <tr><td>Patient rights</td><td>Informed consent, privacy, grievance redressal and entitlements</td></tr>
+  <tr><td>Social determinants</td><td>Poverty, disability, transport, health literacy and access</td></tr>
+ </table>
+ <div class="card" style="margin-top:5mm;border-color:var(--acc)"><div class="k">An important distinction</div><p style="margin-top:1.5mm">Participants learn to explain healthcare processes and direct patients to authorised personnel. They do not interpret individual laboratory reports, recommend medicines or provide medical advice.</p></div>
+ <div class="foot"><span>Project SAHAYA · Proposal</span><span>4</span></div>
+</section>
+<section class="page z" style="--z:1.0">
+ <div class="k">2 · Track A, continued</div>
+ <h2>A2. Structured observership and service</h2>
+ <p class="lead" style="font-size:11pt">The experiential component: participants are attached to designated hospital units under institutional supervision.</p>
+ <table class="sm" style="margin-top:3mm">
+  <tr><th>Hospital area</th><th>Exposure and contribution</th></tr>
+  <tr><td>OPD</td><td>Registration, navigation and patient orientation</td></tr>
+  <tr><td>Casualty</td><td>Understanding emergency pathways and crowd management</td></tr>
+  <tr><td>Wards</td><td>Understanding inpatient journeys and discharge processes</td></tr>
+  <tr><td>Pharmacy</td><td>Medicine availability and procurement workflows</td></tr>
+  <tr><td>Laboratory</td><td>Test registration, sample collection workflows and report delivery</td></tr>
+  <tr><td>Radiology</td><td>Investigation scheduling and patient movement</td></tr>
+  <tr><td>Insurance desk</td><td>Scheme enrolment and documentation pathways</td></tr>
+  <tr><td>Hospital administration</td><td>Human resources, infrastructure and operational management</td></tr>
+  <tr><td>Patient relations</td><td>Grievances, accessibility and communication</td></tr>
+ </table>
+ <p class="mut" style="margin-top:2.5mm;font-size:9pt">Casualty, wards and operating theatres need tighter access restrictions. Observation must never interfere with clinical care or compromise patient privacy.</p>
+ <div class="grid2" style="margin-top:4mm">
+  <div class="card"><h3>Service-hour model</h3><p class="mut" style="font-size:8.8pt;margin-bottom:2mm">Illustrative: 40 hours per participant over 8 to 10 weeks. A proposed educational standard.</p>
+   <table class="sm"><tr><td class="w">Orientation and literacy</td><td>8</td></tr><tr><td>Hospital observership</td><td>12</td></tr><tr><td>Supervised civic service</td><td>16</td></tr><tr><td>Reflection and reporting</td><td>4</td></tr><tr><td><b>Total</b></td><td><b>40</b></td></tr></table></div>
+  <div class="card"><h3>Track A deliverables</h3><ul><li>Verified service and observership record</li><li>Healthcare literacy completion certificate</li><li>Reflective learning report</li><li>One documented institutional or patient-experience observation</li><li>Optional problem statement for the innovation fellowship</li></ul></div>
+ </div>
+ <div class="foot"><span>Project SAHAYA · Proposal</span><span>5</span></div>
+</section>
+<section class="page z" style="--z:1.0">
+ <div class="k">3 · Track B: Healthcare Innovation Fellowship</div>
+ <h2>Discover, design and build</h2>
+ <p class="lead" style="font-size:11pt">Where SAHAYA differs from conventional NSS, internships and volunteering. A selective, mentored programme: participants enter through Track A or through a separate application route for people with relevant technical or design skills, subject to orientation and hospital permissions.</p>
+ <div style="margin-top:3mm">
+  <div class="step"><div class="n">1</div><div><h3 style="font-size:11pt">Problem discovery</h3><p style="margin:0;font-size:9.2pt">Observe operations, interview authorised stakeholders, identify recurring problems. <b>Deliverable:</b> a validated problem statement.</p></div></div>
+  <div class="step"><div class="n">2</div><div><h3 style="font-size:11pt">Problem definition</h3><p style="margin:0;font-size:9.2pt">Map the workflow, stakeholders, bottlenecks and constraints. <b>Deliverable:</b> current-state process map and problem brief.</p></div></div>
+  <div class="step"><div class="n">3</div><div><h3 style="font-size:11pt">Solution development</h3><p style="margin:0;font-size:9.2pt">Interdisciplinary teams develop technology, process or policy interventions. <b>Deliverable:</b> prototype or workflow redesign.</p></div></div>
+  <div class="step"><div class="n">4</div><div><h3 style="font-size:11pt">Validation</h3><p style="margin:0;font-size:9.2pt">Feedback from clinicians, administrators, patients where appropriate, and technical mentors. <b>Deliverable:</b> validation report and implementation proposal.</p></div></div>
+  <div class="step"><div class="n">5</div><div><h3 style="font-size:11pt">Pilot and implementation</h3><p style="margin:0;font-size:9.2pt">Submission to the institutional review committee; selected projects proceed to approved pilot deployment. <b>Deliverable:</b> pilot results, outcome measurements and scale-up recommendation.</p></div></div>
+ </div>
+ <div class="k" style="margin-top:5mm">Six fellowship themes</div>
+ <div class="grid3" style="margin-top:2mm">
+  <div class="card"><h3 style="font-size:10.5pt">Hospital workflow intelligence</h3><p style="font-size:8.6pt">OPD flow, appointments, admission and discharge, referrals, resource use.</p></div>
+  <div class="card"><h3 style="font-size:10.5pt">Financing and access</h3><p style="font-size:8.6pt">Insurance literacy, scheme eligibility, claims, reducing out-of-pocket cost.</p></div>
+  <div class="card"><h3 style="font-size:10.5pt">Medicine and diagnostic systems</h3><p style="font-size:8.6pt">Stock visibility, procurement, laboratory workflow, turnaround.</p></div>
+  <div class="card"><h3 style="font-size:10.5pt">Patient experience and accessibility</h3><p style="font-size:8.6pt">Navigation, multilingual communication, disability access, elderly care.</p></div>
+  <div class="card"><h3 style="font-size:10.5pt">Infrastructure and biomedical systems</h3><p style="font-size:8.6pt">Equipment use, maintenance, energy, safety.</p></div>
+  <div class="card"><h3 style="font-size:10.5pt">Digital health and intelligence</h3><p style="font-size:8.6pt">Interoperability, dashboards, patient communication, responsible AI.</p></div>
+ </div>
+ <div class="foot"><span>Project SAHAYA · Proposal</span><span>6</span></div>
+</section>
+<section class="page z" style="--z:1.04">
+ <div class="k">3 · Track B, continued</div>
+ <h2>Interdisciplinary teams</h2>
+ <p class="lead" style="font-size:11pt">Each innovation team mixes perspectives, rather than each college working alone. This is where TinkerHub's peer-learning and maker-community approach is most useful.</p>
+ <table style="margin-top:4mm">
+  <tr><th>Discipline</th><th>Contribution</th></tr>
+  <tr><td>Medicine</td><td>Clinical context and patient safety</td></tr>
+  <tr><td>Engineering</td><td>Technical development and systems design</td></tr>
+  <tr><td>Law</td><td>Regulatory compliance, rights and governance</td></tr>
+  <tr><td>Design</td><td>User experience and accessibility</td></tr>
+  <tr><td>Management</td><td>Operations, implementation and resource planning</td></tr>
+  <tr><td>Social sciences</td><td>Patient behaviour and sociocultural context</td></tr>
+ </table>
+ <div class="k" style="margin-top:8mm">Building on what is already running at GMC Kozhikode</div>
+ <div class="grid2" style="margin-top:2mm">
+  <div style="grid-column:1 / span 1"><img class="ph" src="../medtech-malabar/proposal/img/p209.jpg" style="height:48mm;object-position:50% 30%"><div class="cap">Makers and clinicians on one bench, Medical Repair Café, 18 Oct 2026</div></div>
+  <div class="card"><p>IEDC CMC has already run department sensitizations (MEDFLOW in Medicine, PEDITALK in Paediatrics) that open a problem shelf in each department, and hackathons at TinkerSpace Calicut that produced working prototypes, from clinical calculators to an IV drop counter. SAHAYA gives that work an administrative home and a civic dimension.</p></div>
+ </div>
+ <div class="foot"><span>Project SAHAYA · Proposal</span><span>7</span></div>
+</section>
+<section class="page z" style="--z:1.02"><div class="glow"></div>
+ <div class="k">4 · Institutional partnership architecture</div>
+ <h2>Clearly separated responsibilities</h2>
+ <div class="flow" style="margin-top:3mm">
+  <div class="fb a"><div class="k">District Administration, Kozhikode</div><p style="margin:1mm 0 0;font-size:9.4pt">Administrative facilitation and interdepartmental coordination</p></div>
+  <div class="grid2">
+   <div class="fb"><div class="k">Health Department and anchor hospital</div><p style="margin:1mm 0 0;font-size:9.2pt">Institutional access, supervision, problem identification, clinical governance and implementation permissions</p></div>
+   <div class="fb"><div class="k">TinkerHub Foundation</div><p style="margin:1mm 0 0;font-size:9.2pt">Cohort development, innovation methodology, mentoring, technical ecosystem and fellowship facilitation</p></div>
+  </div>
+  <div class="fb"><div class="k">Participating educational institutions</div><p style="margin:1mm 0 0;font-size:9.2pt">Medical · Engineering · Law · Other disciplines</p></div>
+  <div class="fb"><div class="k">SAHAYA participants and innovation fellows</div><p style="margin:1mm 0 0;font-size:9.2pt">Civic service · Observership · Problem discovery · Innovation · Implementation</p></div>
+ </div>
+ <table class="sm" style="margin-top:4mm">
+  <tr><th>Partner</th><th>Principal role</th></tr>
+  <tr><td>District Collector</td><td>Convening, administrative sponsorship and coordination</td></tr>
+  <tr><td>District Medical Officer</td><td>Health-system coordination and district hospital participation</td></tr>
+  <tr><td>GMC Kozhikode</td><td>Anchor hospital, observership and clinical governance</td></tr>
+  <tr><td>Government engineering colleges</td><td>Engineering and technology participation</td></tr>
+  <tr><td>Government law colleges</td><td>Healthcare law and patient-rights participation</td></tr>
+  <tr><td>TinkerHub Foundation</td><td>Programme design support, maker ecosystem and innovation fellowship</td></tr>
+  <tr><td>NSS and student bodies</td><td>Volunteer mobilisation and institutional coordination</td></tr>
+  <tr><td>Hospital nodal officers</td><td>Daily deployment, supervision and attendance</td></tr>
+  <tr><td>Technical and academic mentors</td><td>Project evaluation and implementation support</td></tr>
+ </table>
+ <p class="mut" style="margin-top:2.5mm;font-size:9pt">A formal memorandum of understanding or tripartite framework follows once the pilot is approved.</p>
+ <div class="foot"><span>Project SAHAYA · Proposal</span><span>8</span></div>
+</section>
+<section class="page z" style="--z:1.03">
+ <div class="k">5 · Pilot design: Kozhikode District</div>
+ <h2>Pilot 01: a six-month demonstration</h2>
+ <p class="lead" style="font-size:11pt">Begin with one tertiary-care anchor institution and a small number of participating colleges, rather than spreading across the district at once.</p>
+ <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin:4mm 0">
+  <div class="card"><div class="big">60</div><p>Track A participants</p></div>
+  <div class="card"><div class="big">15-20</div><p>Innovation fellows</p></div>
+  <div class="card"><div class="big">3+</div><p>Academic institutions</p></div>
+  <div class="card"><div class="big">1</div><p>Anchor tertiary hospital</p></div>
+ </div>
+ <p class="mut" style="font-size:9pt;margin-bottom:3mm">Planning assumptions, not commitments from the institutions. Initial institutions: Government Medical College Kozhikode (anchor), one government engineering college, one government law college. Implementation partner: TinkerHub Foundation.</p>
+ <table class="sm">
+  <tr><th>Period</th><th>Activity</th></tr>
+  <tr><td>Month 1</td><td>Administrative approvals, institutional onboarding, programme development</td></tr>
+  <tr><td>Month 2</td><td>Recruitment, orientation and healthcare literacy</td></tr>
+  <tr><td>Months 3 to 4</td><td>Track A observership and civic service</td></tr>
+  <tr><td>Month 4</td><td>Innovation fellowship selection and problem discovery</td></tr>
+  <tr><td>Month 5</td><td>Prototyping, mentorship and validation</td></tr>
+  <tr><td>Month 6</td><td>Project showcase, pilot approvals and evaluation</td></tr>
+ </table>
+ <p class="mut" style="margin-top:2.5mm;font-size:9pt">The fellowship overlaps the later part of Track A, so promising participants can progress without waiting for the whole cohort.</p>
+ <div class="card" style="margin-top:4mm"><h3>Suggested output targets</h3><ul><li>60 participants onboarded; 60 completed observership and service records, subject to participation</li><li>At least 15 documented hospital problem statements; 5 to 8 interdisciplinary project teams</li><li>3 to 5 implementation-ready proposals; at least 1 to 2 institutionally approved pilot interventions, subject to feasibility</li></ul><p class="mut" style="font-size:8.6pt;margin-top:2mm">Targets to be reviewed with the hospital before the programme begins.</p></div>
+ <div class="foot"><span>Project SAHAYA · Proposal</span><span>9</span></div>
+</section>
+<section class="page z" style="--z:1.0">
+ <div class="k">6 · Safety, ethics and institutional safeguards</div>
+ <h2>The Socio-Clinical Observership Code</h2>
+ <p class="lead" style="font-size:11pt">Access to a tertiary-care hospital is a privilege, not an unrestricted right. Students can observe how a hospital functions without gaining access to identifiable patient information.</p>
+ <table class="sm" style="margin-top:3mm">
+  <tr><th>Area</th><th>Safeguard</th></tr>
+  <tr><td>Patient privacy</td><td>No unauthorised access, photography, recording or disclosure</td></tr>
+  <tr><td>Consent</td><td>Appropriate patient consent for any direct interaction or research</td></tr>
+  <tr><td>Clinical activity</td><td>No independent diagnosis, counselling or clinical procedures</td></tr>
+  <tr><td>Staff responsibilities</td><td>No substitution for sanctioned personnel</td></tr>
+  <tr><td>Digital systems</td><td>No unauthorised access to hospital software or patient records</td></tr>
+  <tr><td>Innovation pilots</td><td>Written approval from the competent hospital authority</td></tr>
+  <tr><td>Research</td><td>Institutional Ethics Committee approval where applicable</td></tr>
+  <tr><td>Cybersecurity</td><td>Data minimisation, access controls and approved environments</td></tr>
+  <tr><td>Volunteer welfare</td><td>Orientation, supervision, identification and incident reporting</td></tr>
+ </table>
+ <div class="card" style="margin-top:5mm"><p>Service, quality-improvement work, product development and human-participant research are kept distinct. Each has its own governance requirements.</p></div>
+ <div class="foot"><span>Project SAHAYA · Proposal</span><span>10</span></div>
+</section>
+<section class="page z" style="--z:1.03">
+ <div class="k">7 · Programme evaluation and measurable impact</div>
+ <h2>Measured at three levels</h2>
+ <div class="grid3" style="margin-top:3mm">
+  <div class="card"><h3>A. Individual</h3><ul><li>Healthcare literacy gain</li><li>Understanding of insurance and public health schemes</li><li>Understanding of patient rights</li><li>Awareness of public healthcare operations</li><li>Civic participation and social sensitivity</li></ul></div>
+  <div class="card"><h3>B. Institutional</h3><ul><li>Patient-navigation difficulties identified and addressed</li><li>Operational bottlenecks documented</li><li>Workflow improvement opportunities identified</li><li>Staff feedback on volunteer contribution</li><li>Feasibility and adoption of approved interventions</li></ul></div>
+  <div class="card"><h3>C. Innovation</h3><ul><li>Validated problem statements</li><li>Prototypes developed</li><li>Solutions reviewed by hospital administration</li><li>Approved pilot deployments</li><li>Measurable changes in workflow indicators</li></ul></div>
+ </div>
+ <p class="mut" style="margin-top:4mm;font-size:9.4pt">Track A has a baseline and post-programme assessment built in. Track B has project-specific outcome measurements.</p>
+ <div class="k" style="margin-top:8mm">8 · Policy foundation</div>
+ <h3 style="font-size:15pt;margin:2mm 0 3mm">Community service as an institutional model</h3>
+ <p>The Bharatiya Nyaya Sanhita recognises community service as a form of punishment, and the Bharatiya Nagarik Suraksha Sanhita describes it as work for the benefit of the community without remuneration. Administrative frameworks are emerging around it: a Delhi 2025 guideline on community service is cited as a precedent (source to be confirmed before the Collector's version), and Puducherry's June 2025 notification, drawing on Madras High Court guidelines, is a verified analogue. Such frameworks name host institutions, authorising officers and monitoring officers.</p>
+ <p>SAHAYA is a separate, <b>voluntary</b> civic programme. It draws on the constructive architecture of that model: defined service activities, identified host institutions, authorising and monitoring officers, verifiable service records and institutional accountability. It repurposes them towards civic education, experiential learning and healthcare innovation.</p>
+ <div class="card" style="border-color:var(--acc)"><p>It does not extend any other state's notification to Kerala, alter any sentencing provision or create a compulsory service obligation. A Kerala-specific administrative framework and the necessary institutional permissions would be required.</p></div>
+ <div class="foot"><span>Project SAHAYA · Proposal</span><span>11</span></div>
+</section>
+<section class="page z" style="--z:1.03">
+ <div class="k">9 · Resources and funding</div>
+ <h2>A resource-sharing start</h2>
+ <p class="lead" style="font-size:11pt">No inflated budget before the institutions agree on scope. An initial resource-sharing arrangement instead.</p>
+ <table class="sm" style="margin-top:3mm">
+  <tr><th>Requirement</th><th>Proposed source</th></tr>
+  <tr><td>Hospital access and supervision</td><td>Health Department / GMC Kozhikode</td></tr>
+  <tr><td>Training and programme facilitation</td><td>TinkerHub Foundation</td></tr>
+  <tr><td>Student participation</td><td>Participating colleges</td></tr>
+  <tr><td>Learning material</td><td>Joint programme team</td></tr>
+  <tr><td>Innovation mentoring</td><td>TinkerHub and invited experts</td></tr>
+  <tr><td>Prototyping</td><td>Institutional resources, grants and sponsorship</td></tr>
+  <tr><td>Pilot deployment</td><td>Hospital-approved funding or innovation grants</td></tr>
+  <tr><td>Programme evaluation</td><td>Academic partners</td></tr>
+ </table>
+ <p style="margin-top:3mm;font-size:9.6pt">Potential pathways include CSR support, eligible innovation grants, institutional contributions and public-sector innovation funding. Any funding must preserve the hospital's independence and patient interests. Sponsors must not gain access to patient data or privileged procurement opportunities through the programme.</p>
+ <div class="k" style="margin-top:6mm">10 · What we ask of the District Collector</div>
+ <p class="mut" style="font-size:9.4pt;margin:1.5mm 0 2mm">The first meeting seeks an administrative decision to explore and facilitate the pilot, not approval of every operational detail.</p>
+ <ul>
+  <li>In-principle recognition of Project SAHAYA as a district-level civic healthcare and innovation initiative</li>
+  <li>Nomination of a district-level coordinating officer</li>
+  <li>A joint consultation with the District Medical Officer and GMC Kozhikode administration</li>
+  <li>Permission to develop a hospital-based observership framework with designated nodal departments</li>
+  <li>Facilitation of participation from government engineering and law colleges</li>
+  <li>Recognition of TinkerHub Foundation as the proposed innovation ecosystem partner, subject to institutional agreement</li>
+  <li>Permission to develop a six-month pilot and submit a detailed implementation and resource plan</li>
+ </ul>
+ <p class="mut" style="font-size:9.2pt;margin-top:2mm">First deliverable: a district-approved pilot framework, not necessarily an immediately operational programme.</p>
+ <div class="foot"><span>Project SAHAYA · Proposal</span><span>12</span></div>
+</section>
+<section class="page z" style="--z:1.0"><div class="glow"></div>
+ <div class="k">11 · Long-term expansion</div>
+ <h2>From Kozhikode to a Kerala network</h2>
+ <div style="margin-top:2mm">
+  <div class="step"><div class="n">1</div><div><h3 style="font-size:11pt">Kozhikode</h3><p style="margin:0;font-size:9.2pt">Establish the programme at GMC Kozhikode with selected government colleges and TinkerHub.</p></div></div>
+  <div class="step"><div class="n">2</div><div><h3 style="font-size:11pt">District expansion</h3><p style="margin:0;font-size:9.2pt">Add other government hospitals, Family Health Centres and Community Health Centres.</p></div></div>
+  <div class="step"><div class="n">3</div><div><h3 style="font-size:11pt">Kerala network</h3><p style="margin:0;font-size:9.2pt">Replicate through other government medical colleges and multidisciplinary institutions.</p></div></div>
+  <div class="step"><div class="n">4</div><div><h3 style="font-size:11pt">State-level civic healthcare innovation network</h3><p style="margin:0;font-size:9.2pt">A network of socio-clinical observatories, student fellows and public healthcare innovation projects.</p></div></div>
+ </div>
+ <p style="margin-top:3mm;font-size:9.6pt">Each participating hospital could keep its own continuously updated <b>Hospital Challenge Bank</b>, with student cohorts working on different problems every year. Over time this becomes a decentralised public healthcare innovation ecosystem.</p>
+ <div class="k" style="margin-top:6mm">12 · The underlying idea</div>
+ <div class="card" style="margin-top:2mm;background:var(--surf2)">
+  <p>Public healthcare is often experienced by citizens only when illness, emergencies or financial distress force them into contact with the system. Its institutional workings, operational constraints, legal frameworks and everyday challenges remain largely unfamiliar to the wider population.</p>
+  <p>Project SAHAYA bridges this divide by creating structured opportunities for young people to engage with public healthcare institutions through civic service and socio-clinical observership.</p>
+  <p>By bringing together students from medicine, engineering, law and other disciplines, it aims to develop a generation that understands the human and institutional realities of healthcare, contributes meaningfully to society and identifies opportunities to improve public healthcare delivery.</p>
+  <p>Through a subsequent Healthcare Innovation Fellowship, participants are supported in translating their observations into practical, interdisciplinary solutions, developed with healthcare institutions and, where approved, implemented within them.</p>
+  <p style="margin:0"><b>The programme seeks not merely to familiarise young people with public healthcare, but to make them informed participants in its improvement.</b></p>
+ </div>
+ <div class="foot"><span>Project SAHAYA · Proposal</span><span>13</span></div>
+</section>
+<section class="page z" style="--z:1.06"><div class="glow"></div>
+ <div class="k">13 · Next steps</div>
+ <h2>Four workstreams, three documents</h2>
+ <table style="margin-top:3mm">
+  <tr><th>Workstream</th><th>Deliverable</th></tr>
+  <tr><td>Policy</td><td>Collector-facing concept and administrative proposal</td></tr>
+  <tr><td>Academic</td><td>Curriculum, observership modules and assessment</td></tr>
+  <tr><td>Institutional</td><td>Hospital access, governance and safety framework</td></tr>
+  <tr><td>Innovation</td><td>TinkerHub partnership proposal and fellowship design</td></tr>
+ </table>
+ <div class="grid3" style="margin-top:5mm">
+  <div class="card"><h3>Collector's Policy Proposal</h3><p>5 to 7 pages, formal government-facing language. First priority.</p></div>
+  <div class="card"><h3>Programme Blueprint</h3><p>Detailed Track A and Track B curriculum, operations, governance and timeline.</p></div>
+  <div class="card"><h3>TinkerHub Partnership Note</h3><p>Fellowship, mentor network, project pipeline and implementation responsibilities.</p></div>
+ </div>
+ <p style="margin-top:4mm;font-size:9.8pt">The TinkerHub proposal stays a separate document, so the District Administration sees the public-policy rationale, while TinkerHub sees the opportunity to build a sustained healthcare innovation ecosystem.</p>
+ <p style="font-size:9.8pt">Before the proposal goes out: the exact participating-college list, and the hospital departments willing to host the first cohort.</p>
+ <div class="card" style="margin-top:6mm;background:var(--acc)"><p style="color:#05070D;font-weight:600;font-size:11.5pt;font-family:var(--hd)">SAHAYA is not about sending students into hospitals to help hospitals cope. It is about bringing society closer to public healthcare, and bringing new perspectives into the effort to improve it.</p></div>
+ <div style="margin-top:12mm;display:flex;align-items:center;gap:6mm"><img src="../../sidharth-face.jpg" style="width:24mm;height:24mm;border-radius:50%;object-fit:cover;border:1.5mm solid rgba(255,255,255,.7)"><div><b style="font-size:12pt">Dr. Sidharth Narayanan</b><br><span class="mut">Medinn · medinn.in<br>medinnnetworking@gmail.com</span></div></div>
+ <div class="foot"><span>Project SAHAYA · Proposal</span><span>14</span></div>
+</section>
+</body></html>
