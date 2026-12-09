@@ -48,7 +48,7 @@ slide(9, 'ink', f"""
 <div class="abs a fade" style="--d:5.1s;left:60px;top:1040px;color:{CR};font:800 24px Inter;width:300px">1835<br><span style="font-weight:500;font-size:21px">Calcutta &amp; Madras medical colleges</span></div>
 <div class="abs a fade" style="--d:5.9s;left:420px;top:1040px;color:{CR};font:800 24px Inter;width:240px;text-align:center">1947<br><span style="font-weight:500;font-size:21px">Independence</span></div>
 <div class="abs a fade" style="--d:6.6s;right:60px;top:1040px;color:{CR};font:800 24px Inter;width:300px;text-align:right">2021<br><span style="font-weight:500;font-size:21px">Mathur panchayat drops “Sir” and “Madam”</span></div>
-<div class="abs a rise" style="--d:7.2s;left:60px;right:60px;top:1150px;color:{CR};font:700 31px/1.25 Inter">Its president called them “a colonial habit”. But what did we choose to keep?</div>
+<div class="abs a rise" style="--d:7.2s;left:60px;right:60px;top:1132px;color:{CR};font:700 29px/1.25 Inter">Pravitha Muraleedharan, president of Kerala’s Mathur panchayat, called them “a colonial habit”. But what did we choose to keep?</div>
 """, 'M')
 
 # 2  standing
