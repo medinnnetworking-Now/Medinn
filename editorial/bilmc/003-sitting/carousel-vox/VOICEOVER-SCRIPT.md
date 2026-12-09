@@ -8,8 +8,8 @@ Written in your voice, from your own article wording. Read it the way you'd tell
 
 ---
 
-**1. Cold open: a colonial remnant?** *[illustration, no clip]*
-Sir. Madam. A colonial remnant? In 2021, Pravitha Muraleedharan, president of Mathur panchayat in Kerala, called them "a colonial habit", and her panchayat banned both words in its office. But what did we choose to keep?
+**1. Cold open: how much colonial past do we keep?** *[illustration, no clip]*
+Sir. Madam. How much of a colonial past do we keep, even in a medical clinical system built on evidence?
 
 **2. Standing**
 I remember standing for over two and a half hours on a ward round. Nobody seemed inclined to sit down. I don't say every ward round is like this.

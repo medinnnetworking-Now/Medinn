@@ -33,8 +33,8 @@ slide(9, 'ink', f"""
 <div class="top"><span>BEFORE I LEAVE MEDICAL COLLEGE · 003</span><span>@@N@@</span></div>
 <div class="abs" style="left:60px;top:105px;right:60px;color:{CR}">
  <div class="h a slam" style="--d:.2s;font-size:122px">SIR. MADAM.</div>
- <div class="h" style="font-size:92px;margin-top:6px"><span class="hl" style="--d:.9s;--t:.7s">A colonial remnant?</span></div></div>
-<svg class="abs" style="left:60px;top:410px" width="960" height="520" viewBox="60 20 960 520" fill="none" stroke="{CR}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+ <div class="h a rise" style="--d:.9s;font-size:54px;margin-top:14px;line-height:1.08;letter-spacing:-.025em">How much of a <span class="hl" style="--d:1.4s;--t:.6s">colonial past</span> do we keep, even in a medical clinical system <span class="hl" style="--d:2.2s;--t:.6s">built on evidence?</span></div></div>
+<svg class="abs" style="left:120px;top:490px" width="840" height="455" viewBox="60 20 960 520" fill="none" stroke="{CR}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
  <path pathLength="1" class="a draw" style="--d:.5s;--t:.6s" d="M120,500 L920,500 M150,478 L890,478 M180,455 L860,455"/>
  {cols}
  <path pathLength="1" class="a draw" style="--d:2.2s;--t:.7s" d="M180,215 L900,215 L900,185 L180,185 Z"/>
@@ -42,13 +42,13 @@ slide(9, 'ink', f"""
  <circle class="a pop" style="--d:3.2s" cx="540" cy="135" r="22"/>
  {figs1}
 </svg>
-<div class="abs a fade" style="--d:1.2s;left:60px;top:935px;font:700 17px 'JetBrains Mono';letter-spacing:.08em;color:{CR};opacity:.7">ILLUSTRATION · A COLONIAL-ERA MEDICAL COLLEGE, IMAGINED</div>
-<svg class="abs" style="left:60px;top:985px" width="960" height="120" viewBox="0 0 960 120" stroke="{CR}" stroke-width="5" fill="none"><path pathLength="1" class="a draw" style="--d:4.8s;--t:1.6s" d="M20,30 L940,30"/>
+<div class="abs a fade" style="--d:1.2s;left:60px;top:955px;font:700 17px 'JetBrains Mono';letter-spacing:.08em;color:{CR};opacity:.7">ILLUSTRATION · A COLONIAL-ERA MEDICAL COLLEGE, IMAGINED</div>
+<svg class="abs" style="left:60px;top:1000px" width="960" height="120" viewBox="0 0 960 120" stroke="{CR}" stroke-width="5" fill="none"><path pathLength="1" class="a draw" style="--d:4.8s;--t:1.6s" d="M20,30 L940,30"/>
  <g class="a pop" style="--d:5s"><circle cx="40" cy="30" r="13" fill="{CR}"/></g><g class="a pop" style="--d:5.8s"><circle cx="500" cy="30" r="13" fill="{CR}"/></g><g class="a pop" style="--d:6.5s"><circle cx="920" cy="30" r="13" fill="#FF4A3D" stroke="#FF4A3D"/></g></svg>
-<div class="abs a fade" style="--d:5.1s;left:60px;top:1040px;color:{CR};font:800 24px Inter;width:300px">1835<br><span style="font-weight:500;font-size:21px">Calcutta &amp; Madras medical colleges</span></div>
-<div class="abs a fade" style="--d:5.9s;left:420px;top:1040px;color:{CR};font:800 24px Inter;width:240px;text-align:center">1947<br><span style="font-weight:500;font-size:21px">Independence</span></div>
-<div class="abs a fade" style="--d:6.6s;right:60px;top:1040px;color:{CR};font:800 24px Inter;width:300px;text-align:right">2021<br><span style="font-weight:500;font-size:21px">Mathur panchayat drops “Sir” and “Madam”</span></div>
-<div class="abs a rise" style="--d:7.2s;left:60px;right:60px;top:1132px;color:{CR};font:700 29px/1.25 Inter">Pravitha Muraleedharan, president of Kerala’s Mathur panchayat, called them “a colonial habit”. But what did we choose to keep?</div>
+<div class="abs a fade" style="--d:5.1s;left:60px;top:1055px;color:{CR};font:800 24px Inter;width:300px">1835<br><span style="font-weight:500;font-size:21px">Calcutta &amp; Madras medical colleges</span></div>
+<div class="abs a fade" style="--d:5.9s;left:420px;top:1055px;color:{CR};font:800 24px Inter;width:240px;text-align:center">1947<br><span style="font-weight:500;font-size:21px">Independence</span></div>
+<div class="abs a fade" style="--d:6.6s;right:60px;top:1055px;color:{CR};font:800 24px Inter;width:300px;text-align:right">2021<br><span style="font-weight:500;font-size:21px">Mathur panchayat drops “Sir” and “Madam”</span></div>
+<div class="abs a rise" style="--d:7.2s;left:60px;right:60px;top:1175px;color:{CR};font:700 27px/1.25 Inter">The article’s question: what did we retain, what did we reinforce, and what did we never question?</div>
 """, 'M')
 
 # 2  standing
