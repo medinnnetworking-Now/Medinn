@@ -173,6 +173,8 @@ CSS = '''
 .three{display:flex;gap:14px;margin-top:34px}.three>div{flex:1;border-top:8px solid var(--blue);padding-top:14px;font-size:26px;line-height:1.32}.three b{display:block;font-family:var(--mono);font-size:34px;color:var(--blue)}.three>div b b{display:inline;font-size:inherit}
 .tags{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}.tags span{border:4px solid var(--black);padding:14px 24px;font-size:34px;font-weight:600;font-family:var(--serif)}
 '''
+import os
+if os.environ.get('FINAL'): CSS += '.kind,.clip .play{display:none!important}'
 body = '\n'.join(S); parts = body.split('@@N@@'); total = len(parts) - 1
 body = ''.join(p + (f'{i + 1:02d} / {total:02d}' if i < total else '') for i, p in enumerate(parts))
 FONT = '@font-face{font-family:"Noto Sans Malayalam";src:url(../../../../essays/fonts/noto-sans-malayalam.ttf)}'

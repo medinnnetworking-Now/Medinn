@@ -1,0 +1,34 @@
+[
+ {
+  "slide": 1,
+  "src": "stills/doctor-in-the-house.png",
+  "x": 94,
+  "y": 499,
+  "w": 892,
+  "h": 520
+ },
+ {
+  "slide": 5,
+  "src": "stills/doctor-in-the-house-2.png",
+  "x": 94,
+  "y": 368,
+  "w": 892,
+  "h": 560
+ },
+ {
+  "slide": 14,
+  "src": "stills/er-carter-benton.png",
+  "x": 92,
+  "y": 374,
+  "w": 437,
+  "h": 400
+ },
+ {
+  "slide": 14,
+  "src": "stills/this-is-going-to-hurt.png",
+  "x": 551,
+  "y": 374,
+  "w": 437,
+  "h": 400
+ }
+]
