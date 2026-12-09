@@ -113,7 +113,7 @@ slide(9, 'paper', '''
   <div class="a pop cut" style="--d:3.2s;--r:3deg;flex:1;text-align:center;padding:26px 10px;background:#0B0B0B;color:#fff"><div class="h" style="font-size:130px">Mr</div><div class="mono" style="font-size:19px;margin-top:6px">SURGEON · GUILD CRAFT</div></div>
  </div>
  <div class="t a rise" style="--d:4.2s;margin-top:34px;font-size:34px">A badge of guild pride, not a rule of respect. Surgeons still keep “Mr” today.</div>
- <div class="a rise" style="--d:5.8s;margin-top:34px;border-top:6px solid #000;padding-top:22px"><div class="mono" style="font-size:22px;color:#0A47C2">1952 NOVEL · 1954 FILM</div><div class="h" style="font-size:54px;margin-top:8px">Sir Lancelot Spratt’s ward round: <span class="hl" style="--d:6.6s">“Yes, sir.” “No, sir.”</span></div></div>
+ <div class="a rise" style="--d:5.8s;margin-top:34px;border-top:6px solid #000;padding-top:22px"><div class="mono" style="font-size:22px;color:#0A47C2">1952 NOVEL · 1954 FILM</div><div class="h" style="font-size:50px;margin-top:8px">In <i>Doctor in the House</i>, Sir Lancelot Spratt’s ward round: <span class="hl" style="--d:6.6s">“Yes, sir.” “No, sir.”</span></div></div>
  <div class="src abs a fade" style="--d:7s;left:0;bottom:-6px;color:#0A47C2">Loudon, BMJ 2000. RCS England: Mr, Miss, Mrs, Ms or Mx (not Dr).</div>
 </div>''')
 
@@ -158,8 +158,8 @@ slide(9, 'paper', '''
 <div class="in">
  <div class="mono a fade" style="font-size:21px;color:#E10600">WHAT HAPPENED TO ME · 1 & 2</div>
  <div class="cut a rise" style="--d:.3s;margin-top:20px;padding:22px 30px;font:700 40px/1.7 'JetBrains Mono',monospace;transform:rotate(-1deg)">
-  <div>Dr. Rao <span class="a fade blink" style="--d:2.6s;color:#E10600;border-bottom:5px dashed #E10600;display:inline-block;min-width:150px;height:44px;vertical-align:middle"></span></div>
-  <div>Dr. Menon <span style="display:inline-block;min-width:150px"></span></div></div>
+  <div>Dr. ______ <span class="a fade blink" style="--d:2.6s;color:#E10600;border-bottom:5px dashed #E10600;display:inline-block;min-width:150px;height:44px;vertical-align:middle"></span></div>
+  <div>Dr. ______ <span style="display:inline-block;min-width:150px"></span></div></div>
  <h2 class="a rise" style="--d:1.4s;font-size:60px;margin-top:30px">I wrote “Dr.” before each name. I did not write “Sir” after it.</h2>
  <div class="t a rise" style="--d:2.6s;margin-top:16px;font-size:32px">A professor called me back from my hostel and asked what was wrong with it. <b>I was reprimanded for not showing enough respect <span class="r">on paper.</span></b></div>
  <div style="margin-top:34px;display:flex;flex-direction:column;gap:14px">
@@ -183,7 +183,7 @@ slide(9, 'paper', '''
  <div class="mono a fade" style="font-size:21px;color:#E10600">THE SIGNATURE</div>
  <h1 class="a rise" style="--d:.2s;font-size:70px;margin-top:16px">A junior resident, when I questioned a house surgeon’s undocumented duties:</h1>
  <div class="a wipe" style="--d:1.3s;--t:2s;margin-top:34px;font:700 60px/1.4 'Noto Sans Malayalam',Inter;color:#E10600;border-left:10px solid #E10600;padding-left:26px">എടാ സർ അല്ലേ logbook sign ചെയ്ത് തരേണ്ട? വെറുതെ ഒരു പ്രശ്നമാക്കണോ?</div>
- <div class="t a fade" style="--d:3.6s;margin-top:20px;font-size:30px;opacity:.8">“Isn’t it the sir who signs your logbook? Why make it a problem?” <span class="mono" style="font-size:17px">(English: author to confirm)</span></div>
+ <div class="t a fade" style="--d:3.6s;margin-top:20px;font-size:30px;opacity:.8">“Isn’t it the sir who signs your logbook? Why make it a problem?”</div>
  <div class="t a rise" style="--d:4.6s;margin-top:36px;font-size:44px;font-weight:800;line-height:1.1;letter-spacing:-.02em"><span class="hl" style="--d:4.9s">It was used as a tool to silence my dissent.</span></div>
  <div class="a stamp" style="--d:6.2s;--r:-4deg;position:absolute;bottom:62px;left:0"><span class="tag" style="font-size:40px">THE POSSIBILITY IS ENOUGH</span></div>
  <div class="t a fade" style="--d:7s;position:absolute;bottom:-12px;left:0;font-size:26px;opacity:.85">Nobody needs to say, “Do not question me, or I will refuse to sign.”</div>
@@ -289,6 +289,7 @@ slide(4, 'yel', f'''
 </div>''')
 
 total = len(S)
+S = [((12 if i == total else d + (0 if t == 'clip' else 2)), t, b, k) for i, (d, t, b, k) in enumerate(S, 1)]
 for i, (dur, theme, body, kind) in enumerate(S, 1):
     n = f'{i:02d} / {total}'
     body = body.replace('@@N@@', n)
