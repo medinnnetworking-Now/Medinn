@@ -10,7 +10,7 @@ def clip(img, title, meta, kind='V', secs='', cls='', tag=True):
     t = '<span class="ill">ILLUSTRATION · NOT EVIDENCE</span>' if tag else ''
     return f'<div class="clip {cls}"><img src="stills/{img}.png" alt="{title}"><span class="play">&#9654; {secs}</span>{t}<div class="lt"><b>{title}</b> <span>{meta}</span></div></div>'
 S = []
-ZOOM = {2:1.12,3:1.18,4:1.35,5:1.3,7:1.1,8:1.03,9:1.15,10:1.15,11:1.15,12:1.3,13:1.05,14:1.3,15:1.3,16:1.15,17:1.3,18:1.12,19:1.2}
+ZOOM = {2:1.12,3:1.18,4:1.3,6:1.1,7:1.03,8:1.15,9:1.15,10:1.15,11:1.3,12:1.05,13:1.12,14:1.3,15:1.03,16:1.2,17:1.3,18:1.12,19:1.2}
 def slide(tag, label, kind, body, cls='', ktxt=''):
     z = ZOOM.get(len(S) + 1, 1)
     if z != 1: body = f'<div style="zoom:{z}">{body}</div>'
@@ -36,12 +36,6 @@ slide('critique', 'The unwritten rules', 'M',
  P('Nobody announces that a professor’s arrival requires everyone to stand. It is learnt through', 38, 400, 24) +
  '<div class="four"><b>observation</b><b>correction</b><b>reprimand</b><b>repetition</b></div>' +
  P('until the behaviour becomes automatic and we stop asking why.', 38, 400, 10), ktxt='four words land one by one')
-# 4 chair (S, evidence)
-slide('evidence', 'Behaviour follows design', 'S',
- H('A chair within three feet of the bed.', 74) +
- '<div class="bars"><div><span class="lab">With a chair</span><i style="width:63%"></i><b>38 of 60</b></div><div><span class="lab">Without</span><i class="lo" style="width:8%"></i><b>5 of 65</b></div></div>' +
- P('Doctors sat at the bedside in 38 of 60 encounters. Without it, 5 of 65. No increase in time spent.', 36, 400, 10) +
- P('If a chair can change how a clinician behaves, what else have we normalised?', 38, 600, 24) + '<p class="src">Iyer et al., BMJ 2023.</p>')
 # 5 hierarchy (S)
 slide('insight', 'The hierarchy we need', 'S',
  H('Medicine needs hierarchy. <span class="r">But something else has become entangled with it.</span>', 62) +
@@ -63,7 +57,7 @@ slide('evidence', 'Where it came from · 2', 'M',
  '<p class="src">Anshu &amp; Supe; Hofstede. Dates: add citation before posting.</p>', ktxt='timeline draws, then the index counts up')
 # 8 politeness + Saar (S)
 slide('critique', 'The honorific', 'S',
- H('Sir. Madam. Doctor Sir. Doctor Ma’am.', 74) +
+ H('Courtesy matters. <span class="r">Compulsion is the problem.</span>', 70) +
  P('Courtesy matters. But there is a difference between <b>choosing</b> to address someone respectfully and <b>feeling compelled</b> to because the consequences of not doing so may be unpleasant.', 36, 400, 24) +
  P('People who depend on a superior’s goodwill use more elaborate politeness. Students depend on faculty for <b>assessment, progression and recommendations.</b>', 34, 400, 22) +
  P('We may replace Sir with <b>Saar</b>, yet the power relationship may stay the same. <span class="r">The vocabulary can change while the hierarchy survives.</span>', 36, 500, 26) +
@@ -97,14 +91,14 @@ slide('critique', 'Fear is not respect', 'M',
  H('Do not mistake our <u>fear</u> for respect.', 72) +
  '<div class="split"><div><span class="lab">Respect</span>allows disagreement</div><div class="x"><span class="lab">Fear</span>makes you calculate the cost of speaking</div></div>' +
  P('Silence is not evidence of respect, and obedience is not evidence of professional maturity.', 34, 400, 28) +
- '<div class="card red"><b>87%</b> of seniors expected juniors to say “Sir” or “Madam” (240 students, a South Indian medical college). <small>It does not show honorifics cause ragging. It shows how the habit reproduces.</small></div><p class="src">Nallapu, SE Asian J Med Educ 2013.</p>', ktxt='split card opens, 87 counts up')
+ '<div class="card red"><b>87%</b> of seniors expected juniors to say “Sir” or “Madam” (240 students, a South Indian medical college). <small>It does not show that honorifics cause ragging. The article’s worry: a habit learnt as a student can be repeated as a senior.</small></div><p class="src">Nallapu, SE Asian J Med Educ 2013.</p>', ktxt='split card opens, 87 counts up')
 # 14 offices
 slide('evidence', 'Not only medicine', 'M',
  H('It is bigger than a hospital.', 76) +
  '<div class="pin"><b>Mathur, Palakkad · 31 Aug 2021</b>First panchayat in Kerala to drop “Sir” and “Madam” in its office. Unanimous. Three more followed.</div>' +
  '<div class="pull"><div><b>2023</b>Child-rights order: drop Sir/Madam in schools</div><div class="c"><b>2025</b>Circular: say “Honourable” for ministers</div><span class="stamp">CONTESTED</span></div>' +
  '' +
- P('Administrative offices keep the habit. Some have started asking why. It is not a medical problem alone.', 34, 400, 30) +
+ P('In offices too, the habit is common, and a few have started asking why. This is not a medical problem alone. Medicine keeps it while guarding evidence-based practice.', 34, 400, 30) +
  '<p class="src">The News Minute; Onmanorama 2021, 2023, 2025.</p>', ktxt='map pin, headlines slide in')
 # 15 other rooms (V)
 slide('evidence', 'Other rooms', 'V',
@@ -112,20 +106,26 @@ slide('evidence', 'Other rooms', 'V',
  '<div class="trio">' + clip('this-is-going-to-hurt', 'This Is Going to Hurt', 'BBC · UK · “Hi, I’m Adam”', secs='5 s', tag=False) +
  clip('house-hi-dr-house', 'House M.D.', 'US · “Hi, Dr. House.”', secs='7 s', tag=False) +
  clip('er-carter-benton', 'ER', 'US · “Yes, sir.”', secs='5 s', tag=False) + '</div>' +
- P('First names to a patient. A title for the senior, a first name for the junior. A “sir” to a surgeon. <b>Even on screen it is not one rule.</b>', 34, 400, 34) +
+ P('First names to a patient. A title for the senior and no name at all for the junior. A “sir” to a senior. <b>Even on screen it is not one rule.</b>', 34, 400, 34) +
  '<p class="cap">Fiction, shown as illustration, not as evidence of real practice.</p>', ktxt='three clips, 4 s each, cut on the line')
 # 16 NHS
 slide('evidence', 'What changed in the NHS', 'S',
- H('In the UK, respect and first names <span class="b">coexist.</span>', 66) +
+ H('One UK hospital: first names and <span class="b">approachability</span> went together.', 66) +
  '<div class="three"><div><b>2001</b>Bristol inquiry: a “club culture”; the environment did not make speaking out safe.</div><div><b>2013</b>#hellomynameis: a patient-doctor, Dr Kate Granger, asks staff to introduce themselves by name.</div><div><b>2020</b>One hospital survey: first names for <b>43%</b> of consultants; <b>71%</b> found those consultants more approachable.</div></div>' +
- P('One site, an association, not a cause. The NHS shows first names, formal titles and different conventions.', 34, 400, 28) +
+ P('One site, an association, not a cause. Bristol showed speaking up was unsafe; #hellomynameis asked staff to say their names. The NHS still shows first names, formal titles and different conventions.', 34, 400, 28) +
  '<p class="src">Learning from Bristol (2001); Granger #hellomynameis (BMJ 2015); Clin Med 2020, PMID 32675156.</p>')
+# 4 chair (S, evidence)
+slide('evidence', 'Behaviour follows design', 'S',
+ H('A chair within three feet of the bed.', 74) +
+ '<div class="bars"><div><span class="lab">With a chair</span><i style="width:63%"></i><b>38 of 60</b></div><div><span class="lab">Without</span><i class="lo" style="width:8%"></i><b>5 of 65</b></div></div>' +
+ P('Doctors sat at the bedside in 38 of 60 encounters. Without it, 5 of 65. No increase in time spent.', 36, 400, 10) +
+ P('If a chair can change how a clinician behaves, what else have we normalised, and what small design could change it back?', 38, 600, 24) + '<p class="src">Iyer et al., BMJ 2023.</p>')
 # 17 level field + ask
 slide('insight', 'A level field', 'S',
  H('What if everyone stated how they would like to be addressed?', 60) +
  '<div class="tags"><span>Dr Surname</span><span>Professor Surname</span><span>Mr / Ms</span><span>First name</span></div>' +
- P('Not to eliminate courtesy, but to <b>remove the apprehension of getting it wrong.</b> When a junior can say a name, asking “why?” costs less: more questions, more accountability, easier conversation.', 34, 400, 26) +
- '<p class="cap" style="color:var(--black)">One lever, not a cure. The evidence is association, and a form of address examines only one layer.</p>')
+ P('Not to eliminate courtesy, but to <b>remove the apprehension of getting it wrong.</b> <b>My argument:</b> when a junior can say a name, asking “why?” costs less, so questions, accountability and conversation come easier.', 34, 400, 26) +
+ '<p class="cap" style="color:var(--black)">One lever, not a cure for ragging or harassment. The evidence is association, and a form of address examines only one layer.</p>')
 # 18 beyond words + my experience
 slide('question', 'A note', 'S',
  H('This is my experience. <span class="r">Not everyone’s.</span>', 74) +
