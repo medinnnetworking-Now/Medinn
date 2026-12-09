@@ -27,7 +27,7 @@ def slide(dur, theme, body, kind='M'): S.append((dur, theme, body, kind))
 slide(6.2, 'clip', '''
 <div class="abs" style="left:60px;top:105px;right:60px;text-shadow:0 4px 22px rgba(0,0,0,.65)">
  <div class="h a slam" style="--d:.2s;font-size:122px">SIR. MADAM.</div>
- <div class="h" style="font-size:122px;margin-top:4px"><span class="hl a rise" style="--d:.9s;--t:.6s">DOCTOR SIR.</span></div></div>
+ <div class="h" style="font-size:122px;margin-top:4px"><span class="hl" style="--d:.9s;--t:.6s">DOCTOR SIR.</span></div></div>
 <div class="lower a fade" style="--d:.8s;left:0;bottom:355px">DOCTOR IN THE HOUSE · UK · 1954 · ILLUSTRATION, NOT EVIDENCE</div>
 <div class="abs h a rise" style="--d:1.8s;left:60px;right:60px;bottom:150px;font-size:70px;text-shadow:0 4px 22px rgba(0,0,0,.7)">What are we really saying?</div>
 ''', 'V')
@@ -112,10 +112,10 @@ slide(10, 'paper', f'''
   <g class="a pop" style="--d:.6s"><circle cx="110" cy="70" r="16" fill="#0B0B0B"/></g>
   <g class="a pop" style="--d:2.7s"><circle cx="870" cy="150" r="16" fill="#E10600"/></g>
  </svg>
- <div class="abs a fade" style="--d:.7s;left:0;top:380px;font:800 28px Inter">LONDON</div>
- <div class="abs a rise" style="--d:2.9s;right:0;top:350px;font:800 26px Inter;text-align:right;line-height:1.25">Calcutta 1835<br>Madras 1835<br>Grant, Bombay 1845</div>
- <div class="t a rise" style="--d:3.6s;position:absolute;top:560px;font-size:34px">Indian societies already honoured teachers and elders. Colonial hospitals brought a ward ladder. <b>The question is what we kept.</b></div>
- <div class="abs a fade" style="--d:5s;left:0;right:0;top:790px"><div class="mono" style="font-size:20px;color:#0A47C2">HOFSTEDE · POWER DISTANCE INDEX</div>
+ <div class="abs a fade" style="--d:.7s;left:0;top:395px;font:800 28px Inter">LONDON</div>
+ <div class="abs a rise" style="--d:2.9s;right:20px;top:475px;font:800 26px Inter;text-align:right;line-height:1.25">Calcutta 1835<br>Madras 1835<br>Grant, Bombay 1845</div>
+ <div class="t a rise" style="--d:3.6s;position:absolute;top:640px;font-size:34px">Indian societies already honoured teachers and elders. Colonial hospitals brought a ward ladder. <b>The question is what we kept.</b></div>
+ <div class="abs a fade" style="--d:5s;left:0;right:0;top:840px"><div class="mono" style="font-size:20px;color:#0A47C2">HOFSTEDE · POWER DISTANCE INDEX</div>
   {bar('INDIA', 77, '#E10600', 5.2)}{bar('USA', 40, '#0A47C2', 5.5)}{bar('UK', 35, '#0A47C2', 5.8)}
   <div class="src" style="margin-top:16px;color:#0A47C2">IBM surveys, 1960s-70s. Relative scores: a direction, not a verdict.</div></div>
 </div>''')
@@ -124,7 +124,7 @@ slide(10, 'paper', f'''
 slide(10, 'paper', '''
 <div class="abs a wipe" style="--d:.2s;--t:.9s;left:0;top:0;width:540px;height:760px;background:#fff"></div>
 <div class="abs a wipe" style="--d:.6s;--t:.9s;left:540px;top:0;width:540px;height:760px;background:#E10600"></div>
-<div class="top" style="z-index:9"><span>BEFORE I LEAVE MEDICAL COLLEGE · 003</span><span>@@N@@</span></div>
+<div class="top" style="z-index:9"><span>BEFORE I LEAVE MEDICAL COLLEGE · 003</span><span style="color:#fff">@@N@@</span></div>
 <div class="abs a rise" style="--d:1s;left:60px;top:190px;width:440px"><div class="mono" style="font-size:20px">A CHOICE</div><div class="h" style="font-size:66px;margin-top:10px">Choosing to address someone respectfully.</div></div>
 <div class="abs a rise" style="--d:1.5s;left:600px;top:190px;width:430px;color:#fff"><div class="mono" style="font-size:20px">A COMPULSION</div><div class="h" style="font-size:60px;margin-top:10px">Feeling compelled to, because the consequences may be unpleasant.</div></div>
 <div class="abs a fade" style="--d:2.4s;left:70px;top:800px;right:70px"><div class="t" style="font-size:34px">Students depend on faculty for <b>assessment, progression and recommendations.</b> The question is not whether we should say Sir or Madam, but <span class="hl" style="--d:3s">whether the choice is voluntary.</span></div></div>
@@ -206,6 +206,7 @@ slide(12, 'clip', '''
  <div class="mono a fade" style="font-size:21px;--d:.1s">BREAKING THE ICE</div>
  <div class="h a rise" style="--d:.3s;font-size:96px;margin-top:10px">The junior says <span class="hl">“sir.”</span></div>
  <div class="h a rise" style="--d:1.6s;font-size:96px;margin-top:4px">The senior <span class="hl" style="--d:2.2s">gives his name.</span></div></div>
+<div class="abs a rise" style="--d:4s;left:60px;right:60px;bottom:140px;text-shadow:0 4px 22px rgba(0,0,0,.75)"><div class="h" style="font-size:58px">That is how the ice breaks.</div></div>
 <div class="lower a fade" style="--d:.8s;left:0;bottom:355px">ER · US · “YES, SIR.” … “PETER BENTON.” · ILLUSTRATION, NOT EVIDENCE</div>
 ''', 'V')
 
