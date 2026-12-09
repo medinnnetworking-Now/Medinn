@@ -135,11 +135,11 @@ slide('insight', 'The measure', 'S',
  H('Medicine requires authority. It does not require <u>unquestionability.</u>', 66) +
  P('The aim is not to make everyone equal in experience, designation or responsibility. It is to make everyone <b>equal in dignity.</b>', 38, 400, 30) +
  P('Perhaps the real measure of a healthy hierarchy is not how readily juniors stand when seniors enter, but how comfortably they can <b>sit, speak and question</b> in their presence.', 34, 400, 30), cls='t-black')
-# 20 CTA
+# 20 article link
 slide('insight', 'Read the full article', 'S',
- '<p style="font-family:var(--serif);font-weight:600;font-size:84px;line-height:1.0;margin-top:80px">Want the full article, with every reference?</p>' +
- '<div style="margin:44px 0 0;background:#fff;color:var(--black);padding:26px 36px"><p class="lab" style="color:var(--grey)">Comment</p><p style="font-family:var(--mono);font-size:84px;font-weight:700;margin-top:4px">SIR</p></div>' +
- f'<p class="cap" style="margin-top:26px;font-size:26px;color:#fff;opacity:.8">and I will send the link. Or read it at {URL}</p>', cls='t-black')
+ '<p style="font-family:var(--serif);font-weight:600;font-size:84px;line-height:1.0;margin-top:80px">Read the full article, with every reference.</p>' +
+ '<p class="sub" style="margin-top:40px;font-size:40px">“The embodied language of hierarchy”: reflections from 300+ days as a house surgeon.</p>' +
+ f'<div style="margin:44px 0 0;background:#fff;color:var(--black);padding:26px 36px"><p class="lab" style="color:var(--grey)">Link in bio</p><p style="font-family:var(--mono);font-size:38px;font-weight:700;margin-top:8px">{URL}</p></div>', cls='t-black')
 
 CSS = '''
 .kind{position:absolute;left:var(--m);top:104px;font-family:var(--mono);font-size:17px;font-weight:700;letter-spacing:.08em;padding:3px 10px;background:var(--black);color:#fff;z-index:3}
