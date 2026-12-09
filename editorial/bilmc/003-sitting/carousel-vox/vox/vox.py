@@ -88,10 +88,11 @@ slide(7, 'red', f'''
 
 # 5  hierarchy entangled
 def braid():
-    a = 'M40,120 ' + ' '.join(f'C{40+i*120+40},{120-60} {40+i*120+80},{120+60} {40+i*120+120},120' for i in range(8))
-    b = 'M40,120 ' + ' '.join(f'C{40+i*120+40},{120+60} {40+i*120+80},{120-60} {40+i*120+120},120' for i in range(8))
-    return (f'<path pathLength="1" class="a draw" style="--d:.8s;--t:2.4s" d="{a}" stroke="#0B0B0B" stroke-width="14" fill="none" stroke-linecap="round"/>'
-            f'<path pathLength="1" class="a draw" style="--d:.8s;--t:2.4s" d="{b}" stroke="#E10600" stroke-width="14" fill="none" stroke-linecap="round"/>')
+    xs = range(-200, 1300, 120)
+    a = 'M-200,120 ' + ' '.join(f'C{x+40},60 {x+80},180 {x+120},120' for x in xs)
+    b2 = 'M-200,120 ' + ' '.join(f'C{x+40},180 {x+80},60 {x+120},120' for x in xs)
+    return (f'<g class="braidg"><path d="{a}" stroke="#0B0B0B" stroke-width="14" fill="none" stroke-linecap="round"/>'
+            f'<path d="{b2}" stroke="#E10600" stroke-width="14" fill="none" stroke-linecap="round"/></g>')
 slide(8, 'paper', f'''
 <div class="in">
  <h1 class="a rise" style="font-size:96px">Medicine <span class="hl" style="--d:.5s">needs</span> hierarchy.</h1>
@@ -128,8 +129,8 @@ slide(10, 'paper', f'''
  <h1 class="a rise" style="font-size:72px;margin-top:14px">What did we <span class="b">retain,</span> reinforce, and never question?</h1>
  <svg class="abs" style="left:-10px;top:300px" width="1000" height="250" viewBox="0 0 1000 250">
   <path pathLength="1" class="a draw" style="--d:.9s;--t:2s" d="M110,70 C400,-30 700,0 870,150" fill="none" stroke="#0A47C2" stroke-width="7" stroke-dasharray="1" stroke-linecap="round"/>
-  <g class="a pop" style="--d:.6s"><circle cx="110" cy="70" r="16" fill="#0B0B0B"/></g>
-  <g class="a pop" style="--d:2.7s"><circle cx="870" cy="150" r="16" fill="#E10600"/></g>
+  <circle cx="110" cy="70" r="16" fill="#0B0B0B"/><circle class="trav" r="11" fill="#E10600"/>
+  <circle cx="870" cy="150" r="16" fill="#E10600"/>
  </svg>
  <div class="abs a fade" style="--d:.7s;left:0;top:395px;font:800 28px Inter">LONDON</div>
  <div class="abs a rise" style="--d:2.9s;right:20px;top:475px;font:800 26px Inter;text-align:right;line-height:1.25">Calcutta 1835<br>Madras 1835<br>Grant, Bombay 1845</div>
@@ -207,7 +208,7 @@ slide(9.5, 'paper', '''
  <div class="mono a fade" style="font-size:21px;color:#0A47C2">NOT ONLY MEDICINE</div>
  <h1 class="a rise" style="--d:.2s;font-size:84px;margin-top:14px">It is bigger than a hospital.</h1>
  <svg class="abs" style="left:0;top:260px" width="300" height="300" viewBox="0 0 300 300">
-  <circle class="a fade" style="--d:1.6s" cx="150" cy="215" r="14" fill="none" stroke="#E10600" stroke-width="5"/>
+  <circle class="ripple" cx="150" cy="215" r="14" fill="none" stroke="#E10600" stroke-width="5"/>
   <g class="a drop" style="--d:.9s;--t:.7s"><path d="M150,60 C100,60 80,110 105,150 L150,215 L195,150 C220,110 200,60 150,60 Z" fill="#E10600" stroke="#000" stroke-width="6"/><circle cx="150" cy="112" r="20" fill="#fff"/></g></svg>
  <div class="abs a rise" style="--d:1.8s;left:330px;top:300px;right:0"><div class="mono" style="font-size:24px;color:#0A47C2">MATHUR · PALAKKAD · 31 AUG 2021</div><div class="h" style="font-size:54px;margin-top:10px">First panchayat in Kerala to drop <span class="hl" style="--d:2.6s">“Sir” and “Madam”</span>. Unanimous.</div></div>
  <div class="abs a rise" style="--d:3.6s;left:0;right:0;top:620px;display:flex;flex-direction:column;gap:14px">
@@ -297,7 +298,7 @@ for i, (dur, theme, body, kind) in enumerate(S, 1):
     sw = 'SWIPE →' if i < total else ''
     html = (f'<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../../../../essays/fonts/fonts.css"><link rel="stylesheet" href="vox.css">'
             f'<style>@font-face{{font-family:"Noto Sans Malayalam";src:url(../../../../../essays/fonts/noto-sans-malayalam.ttf)}}</style></head>'
-            f'<body class="{theme}"><div class="s">{chrome}{body}<div class="bot"><b>Dr. Sidharth Narayanan</b><span>House Surgeon, GMC Kozhikode</span><span class="sw">{sw}</span></div></div><script src="vox.js"></script></body></html>')
+            f'<body class="{theme} live"><div class="s">{chrome}{body}<div class="bot"><b>Dr. Sidharth Narayanan</b><span>House Surgeon, GMC Kozhikode</span><span class="sw">{sw}</span></div></div><script src="vox.js"></script></body></html>')
     open(f'{here}/s{i:02d}.html', 'w').write(html)
 import json
 json.dump([{'n': i + 1, 'dur': d, 'theme': t, 'kind': k} for i, (d, t, b, k) in enumerate(S)], open(f'{here}/meta.json', 'w'))
