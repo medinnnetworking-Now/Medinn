@@ -238,25 +238,6 @@ slide(10, 'ink', f'''
  <div class="src abs a fade" style="--d:7.6s;left:0;bottom:-10px;color:#7FA6FF">Learning from Bristol (2001); Granger, BMJ 2015; Clin Med 2020, PMID 32675156.</div>
 </div>''')
 
-# 17 chair
-chair = ('<g fill="none" stroke="#0B0B0B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">'
-         '<path pathLength="1" class="a draw" style="--d:.3s;--t:1.6s" d="M60,40 L60,200 L200,200 L200,260 M60,200 L40,260 M200,200 L230,260 M60,40 L60,200"/>'
-         '<path pathLength="1" class="a draw" style="--d:1.2s;--t:1.2s" d="M60,110 L200,110"/></g>')
-slide(8, 'paper', f'''
-<div class="in">
- <div class="mono a fade" style="font-size:21px;color:#0A47C2">BEHAVIOUR FOLLOWS DESIGN</div>
- <h1 class="a rise" style="--d:.1s;font-size:80px;margin-top:14px">A chair within three feet of the bed.</h1>
- <svg class="abs" style="right:0;top:300px" width="280" height="290" viewBox="0 0 280 290">{chair}</svg>
- <div class="abs" style="left:0;top:330px;width:620px">
-  <div class="mono" style="font-size:22px">WITH A CHAIR</div>
-  <div style="display:flex;align-items:center;gap:16px;margin-top:8px"><div style="flex:1;height:60px;background:rgba(0,0,0,.08)"><div class="a grow" style="--d:1.5s;--t:1.4s;width:63%;height:100%;background:#0A47C2"></div></div><div class="h" style="font-size:46px;width:210px"><span data-to="38" data-d="1.5" data-t="1.4">0</span> of 60</div></div>
-  <div class="mono" style="font-size:22px;margin-top:30px">WITHOUT</div>
-  <div style="display:flex;align-items:center;gap:16px;margin-top:8px"><div style="flex:1;height:60px;background:rgba(0,0,0,.08)"><div class="a grow" style="--d:2.4s;--t:.5s;width:8%;height:100%;background:#E10600"></div></div><div class="h" style="font-size:46px;width:210px"><span data-to="5" data-d="2.4" data-t=".6">0</span> of 65</div></div></div>
- <div class="t abs a rise" style="--d:3.6s;left:0;right:0;top:700px;font-size:34px">Doctors sat at the bedside in 38 of 60 encounters. Without it, 5 of 65. No increase in time spent.</div>
- <h2 class="abs a rise" style="--d:4.8s;left:0;right:0;top:880px;font-size:56px">If a chair can change how a clinician behaves, <span class="hl" style="--d:5.6s">what else have we normalised?</span></h2>
- <div class="src abs a fade" style="--d:6.4s;left:0;bottom:-8px;color:#0A47C2">Iyer et al., BMJ 2023.</div>
-</div>''')
-
 # 18 level field
 names = ['Dr Surname', 'Professor Surname', 'Mr / Ms', 'First name']
 nt = ''.join(f'<div class="a pop cut" style="--d:{1.2 + i*.35:.2f}s;--r:{(-3,2,-2,3)[i]}deg;display:inline-block;margin:0 16px 16px 0;padding:12px 24px;font:800 40px Inter">{n}</div>' for i, n in enumerate(names))
