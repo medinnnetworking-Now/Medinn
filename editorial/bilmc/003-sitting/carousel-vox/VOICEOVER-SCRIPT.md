@@ -2,14 +2,14 @@
 
 Written in your voice, from your own article wording. Read it the way you'd tell a friend: calm, a little slower than usual, a beat of silence between slides. Change any phrase that doesn't sound like you.
 
-**Recording.** One continuous take is fine. Leave about 1.5 seconds of silence between slides so I can find the cuts. I will then time each slide's animation to your voice and join all 19 slides into one video. Where it says *[clip]*, the film clip plays under you at low volume.
+**Recording.** One continuous take is fine. Leave about 1.5 seconds of silence between slides so I can find the cuts. I will then time each slide's animation to your voice and join all 19 slides into one video. Where it says *[clip]*, the film clip plays under you at low volume (slides 14 and 15).
 
 **Length:** about 600 words, roughly 4 minutes at a relaxed pace.
 
 ---
 
-**1. Cold open** *[clip: Doctor in the House, 1954]*
-In 1954, a British comedy made a joke of how a student answers a senior doctor. Every answer ends in "sir". So what are we really saying?
+**1. Cold open: a colonial remnant?** *[illustration, no clip]*
+Sir. Madam. A colonial remnant? In 2021, the president of one Kerala panchayat called them "a colonial habit", and her panchayat banned both words in its office. But what did we choose to keep?
 
 **2. Standing**
 I remember standing for over two and a half hours on a ward round. Nobody seemed inclined to sit down. I don't say every ward round is like this.
@@ -24,7 +24,7 @@ Nobody gives us a written instruction. We learn it through observation, correcti
 Medicine does need hierarchy. But something else has become entangled with it. A person may carry greater clinical responsibility without possessing greater human worth.
 
 **6. Where it came from, part one**
-Where did the titles come from? In Britain, physicians were "Doctor". Surgeons, guild craftsmen, became "Mister", from 1800. A badge of guild pride, not a rule of respect. Then a 1954 film made the ward round a joke: "Yes, sir." "No, sir."
+Where did the titles come from? In Britain, physicians were "Doctor". Surgeons, guild craftsmen, became "Mister", from 1800. A badge of guild pride, not a rule of respect. Then the 1954 film Doctor in the House made the ward round a joke: "Yes, sir." "No, sir."
 
 **7. Where it came from, part two**
 India already honoured teachers and elders. Colonial hospitals, from 1835, brought a ward ladder. I can't blame everything on colonial rule. The question is what we retained, what we reinforced, and what we never questioned. Hofstede's index: India 77, UK 35. A direction, not a verdict.

@@ -23,14 +23,33 @@ def circle_path(cx, cy, rx, ry, turns=1.1):
 S = []  # (dur, theme, body, kind)
 def slide(dur, theme, body, kind='M'): S.append((dur, theme, body, kind))
 
-# 1  cold open (clip overlay)
-slide(6.2, 'clip', '''
-<div class="abs" style="left:60px;top:105px;right:60px;text-shadow:0 4px 22px rgba(0,0,0,.65)">
+# 1  cold open: a colonial remnant? (own illustration)
+CR = '#F4E8CE'
+cols = ''.join(f'<path pathLength="1" class="a draw" style="--d:{1.1 + i*.18:.2f}s;--t:.7s" d="M{210 + i*108},430 L{210 + i*108},215 M{244 + i*108},430 L{244 + i*108},215 M{204 + i*108},215 L{250 + i*108},215 M{204 + i*108},430 L{250 + i*108},430"/>' for i in range(6))
+figs1 = ''.join(f'<g class="a rise" style="--d:{3.2 + i*.2:.2f}s">{person(300 + i*80, 478, 120, CR, '#17110C')}</g>' for i in range(5))
+figs1 += '<g class="a rise" style="--d:4.4s">' + person(760, 478, 170, '#FF4A3D', '#17110C') + '</g>'
+slide(9, 'ink', f"""
+<div class="abs" style="left:0;right:0;top:0;bottom:0;background:#17110C"></div>
+<div class="top"><span>BEFORE I LEAVE MEDICAL COLLEGE · 003</span><span>@@N@@</span></div>
+<div class="abs" style="left:60px;top:105px;right:60px;color:{CR}">
  <div class="h a slam" style="--d:.2s;font-size:122px">SIR. MADAM.</div>
- <div class="h" style="font-size:122px;margin-top:4px"><span class="hl" style="--d:.9s;--t:.6s">DOCTOR SIR.</span></div></div>
-<div class="lower a fade" style="--d:.8s;left:0;bottom:355px">DOCTOR IN THE HOUSE · UK · 1954 · ILLUSTRATION, NOT EVIDENCE</div>
-<div class="abs h a rise" style="--d:1.8s;left:60px;right:60px;bottom:150px;font-size:70px;text-shadow:0 4px 22px rgba(0,0,0,.7)">What are we really saying?</div>
-''', 'V')
+ <div class="h" style="font-size:92px;margin-top:6px"><span class="hl" style="--d:.9s;--t:.7s">A colonial remnant?</span></div></div>
+<svg class="abs" style="left:60px;top:410px" width="960" height="520" viewBox="60 20 960 520" fill="none" stroke="{CR}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+ <path pathLength="1" class="a draw" style="--d:.5s;--t:.6s" d="M120,500 L920,500 M150,478 L890,478 M180,455 L860,455"/>
+ {cols}
+ <path pathLength="1" class="a draw" style="--d:2.2s;--t:.7s" d="M180,215 L900,215 L900,185 L180,185 Z"/>
+ <path pathLength="1" class="a draw" style="--d:2.7s;--t:.8s" d="M165,185 L540,62 L915,185 Z"/>
+ <circle class="a pop" style="--d:3.2s" cx="540" cy="135" r="22"/>
+ {figs1}
+</svg>
+<div class="abs a fade" style="--d:1.2s;left:60px;top:935px;font:700 17px 'JetBrains Mono';letter-spacing:.08em;color:{CR};opacity:.7">ILLUSTRATION · A COLONIAL-ERA MEDICAL COLLEGE, IMAGINED</div>
+<svg class="abs" style="left:60px;top:985px" width="960" height="120" viewBox="0 0 960 120" stroke="{CR}" stroke-width="5" fill="none"><path pathLength="1" class="a draw" style="--d:4.8s;--t:1.6s" d="M20,30 L940,30"/>
+ <g class="a pop" style="--d:5s"><circle cx="40" cy="30" r="13" fill="{CR}"/></g><g class="a pop" style="--d:5.8s"><circle cx="500" cy="30" r="13" fill="{CR}"/></g><g class="a pop" style="--d:6.5s"><circle cx="920" cy="30" r="13" fill="#FF4A3D" stroke="#FF4A3D"/></g></svg>
+<div class="abs a fade" style="--d:5.1s;left:60px;top:1040px;color:{CR};font:800 24px Inter;width:300px">1835<br><span style="font-weight:500;font-size:21px">Calcutta &amp; Madras medical colleges</span></div>
+<div class="abs a fade" style="--d:5.9s;left:420px;top:1040px;color:{CR};font:800 24px Inter;width:240px;text-align:center">1947<br><span style="font-weight:500;font-size:21px">Independence</span></div>
+<div class="abs a fade" style="--d:6.6s;right:60px;top:1040px;color:{CR};font:800 24px Inter;width:300px;text-align:right">2021<br><span style="font-weight:500;font-size:21px">Mathur panchayat drops “Sir” and “Madam”</span></div>
+<div class="abs a rise" style="--d:7.2s;left:60px;right:60px;top:1150px;color:{CR};font:700 31px/1.25 Inter">Its president called them “a colonial habit”. But what did we choose to keep?</div>
+""", 'M')
 
 # 2  standing
 figs = ''.join(f'<g class="a rise" style="--d:{.5 + i*.28:.2f}s">{person(120 + i*150, 330, 250, "#fff")}</g>' for i in range(6))
