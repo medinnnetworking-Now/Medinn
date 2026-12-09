@@ -10,7 +10,7 @@ def clip(img, title, meta, kind='V', secs='', cls='', tag=True):
     t = '<span class="ill">ILLUSTRATION · NOT EVIDENCE</span>' if tag else ''
     return f'<div class="clip {cls}"><img src="stills/{img}.png" alt="{title}"><span class="play">&#9654; {secs}</span>{t}<div class="lt"><b>{title}</b> <span>{meta}</span></div></div>'
 S = []
-ZOOM = {2:1.12,3:1.18,4:1.3,6:1.1,7:1.03,8:1.15,9:1.15,10:1.15,11:1.3,12:1.05,13:1.12,14:1.3,15:1.03,16:1.2,17:1.3,18:1.12,19:1.2}
+ZOOM = {2:1.12,3:1.18,4:1.3,6:1.1,7:1.03,8:1.15,9:1.15,10:1.15,11:1.3,12:1.05,13:1.12,14:1,15:1.03,16:1.2,17:1.3,18:1.12,19:1.2}
 def slide(tag, label, kind, body, cls='', ktxt=''):
     z = ZOOM.get(len(S) + 1, 1)
     if z != 1: body = f'<div style="zoom:{z}">{body}</div>'
@@ -101,13 +101,12 @@ slide('evidence', 'Not only medicine', 'M',
  P('In offices too, the habit is common, and a few have started asking why. This is not a medical problem alone. Medicine keeps it while guarding evidence-based practice.', 34, 400, 30) +
  '<p class="src">The News Minute; Onmanorama 2021, 2023, 2025.</p>', ktxt='map pin, headlines slide in')
 # 15 other rooms (V)
-slide('evidence', 'Other rooms', 'V',
- H('Elsewhere, address is <span class="b">negotiable.</span>', 68) +
- '<div class="trio">' + clip('this-is-going-to-hurt', 'This Is Going to Hurt', 'BBC · UK · “Hi, I’m Adam”', secs='5 s', tag=False) +
- clip('house-hi-dr-house', 'House M.D.', 'US · “Hi, Dr. House.”', secs='7 s', tag=False) +
- clip('er-carter-benton', 'ER', 'US · “Yes, sir.”', secs='5 s', tag=False) + '</div>' +
- P('First names to a patient. A title for the senior and no name at all for the junior. A “sir” to a senior. <b>Even on screen it is not one rule.</b>', 34, 400, 34) +
- '<p class="cap">Fiction, shown as illustration, not as evidence of real practice.</p>', ktxt='three clips, 4 s each, cut on the line')
+slide('evidence', 'Breaking the ice', 'V',
+ H('The junior says “sir.” The senior <span class="b">gives his name.</span>', 62) +
+ '<div class="trio duo">' + clip('er-carter-benton', 'ER', 'US · “Yes, sir.” … “Peter Benton.”', secs='12 s', tag=False) +
+ clip('this-is-going-to-hurt', 'This Is Going to Hurt', 'BBC · UK · “Hi, I’m Adam.”', secs='5 s', tag=False) + '</div>' +
+ P('In 1954 the student ends every answer with “sir” and nothing comes back. Here the junior may still say it, but <b>the senior goes first: a name, a handshake, “I’m Adam”.</b> That is how the ice breaks.', 33, 400, 34) +
+ '<p class="cap">Fiction, shown as illustration, not as evidence of real practice.</p>', ktxt='two clips, cut on the introduction')
 # 16 NHS
 slide('evidence', 'What changed in the NHS', 'S',
  H('One UK hospital: first names and <span class="b">approachability</span> went together.', 66) +
@@ -151,7 +150,7 @@ CSS = '''
 .clip .play{position:absolute;right:12px;top:12px;font-family:var(--mono);font-size:18px;font-weight:700;color:#fff;background:var(--red);padding:4px 10px;line-height:1.2}
 .clip .ill{position:absolute;left:12px;top:12px;font-family:var(--mono);font-size:15px;font-weight:700;color:#fff;background:rgba(0,0,0,.7);padding:4px 8px;line-height:1.2}
 .clip .lt{position:absolute;left:0;bottom:0;background:var(--black);color:#fff;font-size:20px;line-height:1.3;padding:8px 14px;max-width:100%}.clip .lt b{font-family:var(--mono)}.clip .lt span{opacity:.75}
-.trio{display:flex;gap:14px;margin-top:24px}.trio .clip{flex:1;border-width:4px;box-shadow:6px 6px 0 var(--black)}.trio .clip img{height:330px;max-height:none}
+.trio{display:flex;gap:14px;margin-top:24px}.trio .clip{flex:1;border-width:4px;box-shadow:6px 6px 0 var(--black)}.trio .clip img{height:330px;max-height:none}.trio.duo .clip img{height:400px}.trio.duo .clip .lt{font-size:17px}
 .trio .clip .lt{font-size:14px;padding:5px 8px}.trio .clip .play{font-size:13px;right:6px;top:6px}
 .clock{display:flex;align-items:center;gap:18px;margin-top:34px;font-family:var(--mono);font-size:30px;font-weight:700}.clock i{flex:1;height:26px;border:4px solid var(--black);display:block}.clock u{display:block;width:92%;height:100%;background:var(--red)}
 .four{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.four b{font-family:var(--serif);font-size:56px;font-weight:700;color:var(--red);padding:4px 18px;border:4px solid var(--red)}
