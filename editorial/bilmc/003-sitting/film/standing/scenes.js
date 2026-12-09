@@ -6,6 +6,8 @@ import { win, card, hand, portrait } from './ui.js';
 import { drawFootage, RAMPS } from './footage.js';
 
 const Y0 = 118;
+const RM = () => !!(typeof window !== 'undefined' && window.__REMIX);   // remix mode: the same rooms, run on Dr. Surname / first names instead of Sir
+const ETY = () => !!(typeof window !== 'undefined' && window.__ETY);
 const mk = fn => { const L = new Uint32Array(256); for (let i = 0; i < NPAL; i++) { const c = i >= 32 ? RGB[i] : fn(RGB[i]); L[i] = (255 << 24) | (c[2] << 16) | (c[1] << 8) | c[0]; } return L; };
 const cl = v => Math.max(0, Math.min(255, v | 0));
 export const LUTX = {
@@ -99,7 +101,8 @@ function sWard(fb, st) {
   fb.rect(250, 22, 44, 28, C.ink); drawFootage(fb, 'F2', t, 252, 24, 40, 24, RAMPS.c8, false); fb.rect(268, 50, 8, 3, C.slate);
   ceilLight(fb, 150); ceilLight(fb, 262); curtain(fb, 0, 40, 30, 74, C.teal, C.green); plant(fb, 304, Y0 + 14, 1); monitor(fb, 108, 34, t);
   bed(fb, 118, Y0 + 8, { patient: 'lie' }); drip(fb, 100, Y0 + 8, t);
-  const ache = p > .15;
+  const ache = RM() ? false : p > .15;
+  if (RM()) { chair(fb, 84, Y0 + 16, 1.25); crowd(fb, [{ kind: 'hero', x: 84, y: Y0 + 16, pose: 'sit', t, mood: 'hope' }, { kind: 'intern', x: 60, y: Y0 + 14, t, mood: 'hope' }, { kind: 'sr', x: 190, y: Y0 + 12, f: -1, t }, { kind: 'jr', x: 208, y: Y0 + 16, f: -1, t }, { kind: 'student', x: 226, y: Y0 + 12, f: -1, t }, { kind: 'prof', x: 176, y: Y0 + 10, f: -1, t }]); tag(fb, 176, Y0 - 62, 'DR. X', C.amber); bubble(fb, 190, Y0 - 78, 'WHAT\'S YOUR READ?', { col: C.navy }); bubble(fb, 100, Y0 - 52, 'MY READ, DR. X...', { fill: C.cyan, col: C.ink }); win(fb, 4, 4, 140, 20, 'ev'); text(fb, 'WARD ROUND · REMIX', 12, 11, C.yellow, C.ink); return { lut: LUT.full }; }
   crowd(fb, [
     { kind: 'hero', x: 84, y: Y0 + 10, ache, t, seed: 1, mood: p > .6 ? 'sad' : 'neutral' }, { kind: 'intern', x: 66, y: Y0 + 14, ache, t, seed: 2 },
     { kind: 'sr', x: 190, y: Y0 + 12, ache, t, f: -1, seed: 3 }, { kind: 'jr', x: 208, y: Y0 + 16, ache, t, f: -1, seed: 4 },
@@ -116,7 +119,7 @@ function sWard(fb, st) {
 
 // ———————— 2 CORRIDOR ————————
 function sCorridor(fb, st) {
-  const t = st.t, dp = ph(st, '07'), up = dp > 1.2, open = clamp((dp - .5) / .5, 0, 1);
+  const t = st.t, dp = ph(st, '07'), up = RM() ? false : dp > 1.2, open = clamp((dp - .5) / .5, 0, 1);
   wallFill(fb, Y0, C.slate, C.steel); floorTiles(fb, Y0, C.steel, C.slate);
   for (let i = 0; i < 5; i++) { fb.rect(20 + i * 62, 30, 20, 40, C.ink); fb.rect(22 + i * 62, 32, 16, 36, C.dslate); }
   for (let i = 0; i < 5; i++) ceilLight(fb, 24 + i * 62, 3, 30);
@@ -127,6 +130,7 @@ function sCorridor(fb, st) {
   const sx = 262 - 40 * ss(1, 3.5, dp);
   if (open > .6) cs.push({ kind: 'prof', x: Math.round(sx), y: Y0 + 8, f: -1, t, pose: 'walk' + (Math.floor(t * 8) % 4) });
   crowd(fb, cs);
+  if (RM()) { if (open > .6) { tag(fb, Math.round(sx), Y0 - 62, 'DR. Y', C.amber); bubble(fb, Math.round(sx), Y0 - 70, 'MORNING!', { col: C.navy }); } if (dp > 1.8) bubble(fb, 66, Y0 - 38, 'MORNING, DR. Y', { fill: C.cyan }); win(fb, 4, 4, 150, 20, 'ev'); text(fb, 'CORRIDOR · REMIX', 12, 11, C.yellow, C.ink); return { lut: LUT.full }; }
   if (open > .6) { tag(fb, Math.round(sx), Y0 - 62, 'PROFESSOR'); bubble(fb, Math.round(sx), Y0 - 70, '!', {}); }
   if (up && dp < 6) bubble(fb, 54, Y0 - 38, Math.floor(dp * 3) % 2 ? 'SIR?' : 'STAND!', { col: C.crimson });
   if (dp > 2.2 && dp < 9) { win(fb, 106, 34, 64, 34, 'author'); text(fb, 'SIT', 128, 42, C.white, C.night); text(fb, 'STAND', 128, 55, C.white, C.night); const hy = dp < 4.5 ? 44 + Math.round(Math.sin(dp * 3)) : dp < 6 ? 44 : 57; hand(fb, 113, hy - 2 + (hy > 50 ? 1 : 0) + 0, t, dp > 5 || dp < 3.5); }
@@ -147,14 +151,15 @@ function sLogbook(fb, st) {
   logbook(fb, 150, 14, 160, 86);
   text(fb, 'ANATOMY POSTING', 158, 20, C.dbrown, null); text(fb, 'REFLECTION', 158, 30, C.dbrown, null);
   ['Dr. ------- took us', 'through the plexus.', 'Dr. ------- showed', 'the dissection.', 'Dr. ------- and group', 'were kind to teach.'].forEach((s, i) => text(fb, s, 158, 44 + i * 9, C.umber, null)); 
-  const pa = ph(st, '11'); if (pa > 4) { const k = Math.floor((pa - 4) * 2) % 2; fb.hline(158, 240, 52, k ? C.red : C.hot); text(fb, 'SIR?', 246, 44, k ? C.red : C.hot, null); }
-  const cs = [{ kind: 'hero', x: 128, y: Y0 + 6, f: 1, t, pose: p12 > 0 ? 'stand' : 'hold', mood: p12 > 1 ? 'sad' : 'neutral' }];
+  const pa = ph(st, '11'); if (pa > 4 && !RM()) { const k = Math.floor((pa - 4) * 2) % 2; fb.hline(158, 240, 52, k ? C.red : C.hot); text(fb, 'SIR?', 246, 44, k ? C.red : C.hot, null); }
+  const cs = [{ kind: 'hero', x: 128, y: Y0 + 6, f: 1, t, pose: p12 > 0 ? 'stand' : 'hold', mood: p12 > 1 ? (RM() ? 'hope' : 'sad') : 'neutral' }];
   const sx = 300 - Math.round(70 * ss(0, 1.2, p12));
   if (p12 > 0) cs.push({ kind: 'prof', x: sx, y: Y0 + 6, f: -1, t, pose: p12 > 2 ? 'point' : 'stand' });
   crowd(fb, cs);
-  if (p12 > 0) { bubble(fb, sx, Y0 - 78, 'COME HERE', { fill: C.pink, col: C.crimson }); tag(fb, sx, Y0 - 66, 'PROFESSOR'); }
-  if (p12 > 1.6) bubble(fb, 128, Y0 - 42, '!', {});
-  const regions = []; const mos = FLASH(fb, st, 'F5', st.L['11'].a + .2, 2.0, regions) || FLASH(fb, st, 'F4', st.L['11'].a + 3.2, 2.2, regions);
+  if (p12 > 0 && RM()) { bubble(fb, sx, Y0 - 78, 'NICE NOTES.', { col: C.navy }); tag(fb, sx, Y0 - 66, 'DR. Z', C.amber); win(fb, 4, 4, 150, 20, 'ev'); text(fb, 'LOGBOOK · REMIX', 12, 11, C.yellow, C.ink); }
+  else if (p12 > 0) { bubble(fb, sx, Y0 - 78, 'COME HERE', { fill: C.pink, col: C.crimson }); tag(fb, sx, Y0 - 66, 'PROFESSOR'); }
+  if (p12 > 1.6) bubble(fb, 128, Y0 - 42, RM() ? 'THANK YOU, DR. Z' : '!', RM() ? { fill: C.cyan } : {});
+  const regions = []; const mos = RM() ? null : (FLASH(fb, st, 'F5', st.L['11'].a + .2, 2.0, regions) || FLASH(fb, st, 'F4', st.L['11'].a + 3.2, 2.2, regions));
   return { lut: LUTX.warm, regions, mos };
 }
 
@@ -163,9 +168,10 @@ function sRoster(fb, st) {
   const t = st.t, a14 = ph(st, '14'), a15 = ph(st, '15'), a16 = ph(st, '16');
   wallFill(fb, Y0, C.dslate, C.slate); floorTiles(fb, Y0, C.steel, C.slate);
   win(fb, 40, 16, 150, 76, 'ink'); ctext(fb, 'OBSTETRICS · DUTY ROSTER', 115, 22, C.ink, null); fb.hline(46, 184, 32, C.ink);
-  for (let r = 0; r < 5; r++) { text(fb, ['MON', 'TUE', 'WED', 'THU', 'FRI'][r], 48, 38 + r * 10, C.ink, null); text(fb, r < 2 ? 'NIGHT ??' : r === 3 ? '???' : 'DAY ?', 90, 38 + r * 10, C.crimson, null); fb.hline(88, 180, 46 + r * 10, C.steel); }
+  for (let r = 0; r < 5; r++) { text(fb, ['MON', 'TUE', 'WED', 'THU', 'FRI'][r], 48, 38 + r * 10, C.ink, null); text(fb, RM() ? (r < 2 ? 'NIGHT · WARD 4' : r === 3 ? 'OFF' : 'DAY · OPD') : (r < 2 ? 'NIGHT ??' : r === 3 ? '???' : 'DAY ?'), 90, 38 + r * 10, RM() ? C.green : C.crimson, null); fb.hline(88, 180, 46 + r * 10, C.steel); }
   clock(fb, 214, 18, t * 2); board(fb, 238, 8, 66, 34); plant(fb, 18, Y0 + 14, 1); ceilLight(fb, 90); ceilLight(fb, 250);
-  crowd(fb, [{ kind: 'hero', x: 70, y: Y0 + 8, f: 1, t, mood: a15 > 0 ? 'sad' : 'neutral' }, { kind: 'sr', x: 238, y: Y0 + 8, f: -1, t, pose: a15 > 0 ? 'point' : 'stand' }]); tag(fb, 238, Y0 - 52, 'PROFESSOR');
+  crowd(fb, [{ kind: 'hero', x: 70, y: Y0 + 8, f: 1, t, mood: a15 > 0 ? 'sad' : 'neutral' }, { kind: 'sr', x: 238, y: Y0 + 8, f: -1, t, pose: a15 > 0 ? 'point' : 'stand' }]); if (!RM()) tag(fb, 238, Y0 - 52, 'PROFESSOR');
+  if (RM()) { tag(fb, 238, Y0 - 52, 'DR. W', C.amber); if (a14 > .6) bubble(fb, 76, Y0 - 38, 'DUTY LIST, DR. W?', { fill: C.cyan }); if (a15 > 0) bubble(fb, 214, Y0 - 56, 'SURE. HERE YOU GO.', { col: C.navy }); win(fb, 4, 4, 150, 20, 'ev'); text(fb, 'ROSTER · REMIX', 12, 11, C.yellow, C.ink); return { lut: LUT.full }; }
   if (a14 > .6 && a15 < 0) bubble(fb, 76, Y0 - 38, 'DUTY?', {});
   if (a15 > 0) { const bs = ['WHICH COLLEGE?', 'ARE YOU AN FMG?']; for (let i = 0; i <= Math.min(1, Math.floor(a15 / 1.6)); i++) bubble(fb, 214 - 24 * i, Y0 - 56 - 16 * i, bs[i], { fill: C.pink, col: C.crimson }); }
   if (a16 > 0.2) { win(fb, 96, 4, 128, 17, 'crit'); ctext(fb, 'A QUESTION  >  A VERDICT', 160, 9, C.white, C.ink); }
@@ -202,10 +208,11 @@ function sGate(fb, st) {
   const bx = 190, by = 96, flinch = a26 > 4 && a26 < 4.7 ? Math.round(Math.sin(a26 * 50) * 2) : 0, X = bx + flinch;
   fb.rect(X - 36, by - 66, 72, 66, C.ink); fb.rect(X - 34, by - 64, 68, 64, C.dslate); fb.rect(X - 30, by - 60, 28, 60, C.slate); fb.rect(X + 2, by - 60, 28, 60, C.slate); fb.rect(X - 1, by - 60, 2, 60, C.ink);
   fb.rect(X - 38, by - 72, 76, 8, C.ink); fb.rect(X - 36, by - 70, 72, 4, C.steel);
-  fb.disc(X - 12, by - 40, 5, C.red); fb.disc(X + 12, by - 40, 5, C.red); fb.disc(X - 12, by - 40, 2, C.white); fb.disc(X + 12, by - 40, 2, C.white);
-  fb.rect(X - 14, by - 24, 28, 10, C.ink); text(fb, 'SIR', X - 8, by - 22, C.red, null);
+  fb.disc(X - 12, by - 40, 5, RM() ? C.lime : C.red); fb.disc(X + 12, by - 40, 5, RM() ? C.lime : C.red); fb.disc(X - 12, by - 40, 2, C.white); fb.disc(X + 12, by - 40, 2, C.white);
+  fb.rect(X - 14, by - 24, 28, 10, C.ink); text(fb, RM() ? 'OK' : 'SIR', X - (RM() ? 4 : 8), by - 22, RM() ? C.lime : C.red, null);
   fb.rect(X + 40, by - 30, 4, 26, C.amber); fb.rect(X + 40, by - 8, 4, 8, C.ink); fb.rect(X + 38, by - 34, 8, 4, C.red);
   const l = layer(); person(l, 266, by + 18, { kind: 'jr', f: -1, t, pose: a22 > 0 ? 'point' : 'stand' }); person(l, 44, 130, { kind: 'hero', f: 1, t, u: 1.9, mood: a26 > 0 ? 'flat' : 'neutral' }); outline(l); fb.blit(l, 0, 0);
+  if (RM()) { tag(fb, 276, by - 42, 'DR. V', C.amber); win(fb, 4, 4, 160, 28, 'ev'); text(fb, 'THE DOOR · OPEN', 10, 9, C.yellow, C.ink); meter(fb, 10, 21, 148, 'DOOR', 1, C.lime, C.green); win(fb, 70, 36, 244, 30, 'ink'); text(fb, 'FAIR POINT. LET\'S LOOK AT THE', 78, 41, C.ink, null); text(fb, 'DUTY LIST TOGETHER.', 78, 53, C.ink, null); win(fb, 84, 98, 130, 30, 'author'); text(fb, 'YOU', 90, 103, C.white, C.night); meter(fb, 90, 114, 118, 'ASK', 1, C.lime, C.green); return { lut: LUT.full }; }
   tag(fb, 276, by - 42, 'JR RESIDENT');
   win(fb, 4, 4, 160, 28, 'crit'); text(fb, 'THE UNWRITTEN RULE', 10, 9, C.white, C.ink); text(fb, 'LV ??', 136, 9, C.silver, C.ink);
   const hp = a26 > 4 ? lerp(1, .58, ss(4, 4.5, a26)) : 1; meter(fb, 10, 21, 148, 'HP', hp, C.lime, C.green);
@@ -234,6 +241,8 @@ function sCave(fb, st) {
   fb.rect(166, 30, 8, 92, C.steel); fb.rect(162, 26, 16, 6, C.silver); ctext(fb, 'YEARS', 170, 18, C.silver, C.ink);
   const a30 = ph(st, '30'), a31 = ph(st, '31');
   if (a30 > 0 && a31 < 0) { card(fb, 40, 6, 240, 84, 'SURVEY CARD · SOUTH INDIAN COLLEGE'); text(fb, '240 STUDENTS ASKED', 52, 28, C.white, C.ink); text(fb, 'SENIORS EXPECTING "SIR / MADAM":', 52, 42, C.silver, C.ink); const f = ss(0, 2, a30) * .87; fb.rect(52, 56, 216, 10, C.ink); fb.rect(53, 57, Math.round(214 * f), 8, C.orange); text(fb, Math.round(f * 100) + '%', 56, 70, C.yellow, C.ink); }
+  if (ETY()) { card(fb, 24, 4, 272, 112, 'WORD ORIGINS'); [['SIR', '< SIRE < LATIN SENIOR: "OLDER"'], ['DOCTOR', '< LATIN DOCERE: "TO TEACH"'], ['MR', '< MISTER < MASTER'], ['MADAM', '< OLD FRENCH MA DAME: "MY LADY"'], ['RESIDENT', '< LATIN RESIDERE: "TO SIT BACK"']].forEach(([a, b], i) => { text(fb, a, 34, 26 + i * 15, C.yellow, C.ink); text(fb, b, 34 + 58, 26 + i * 15, C.white, C.ink); }); text(fb, 'NONE OF THEM MEANS "HIGHER".', 34, 100, C.cyan, C.ink); return { lut: LUT.full }; }
+  if (a31 > 0 && RM()) { const l = layer(); person(l, 90, Y0 + 12, { kind: 'student', t, f: 1, mood: 'hope' }); person(l, 230, Y0 + 12, { kind: 'sr', t, f: -1 }); outline(l); fb.blit(l, 0, 0); win(fb, 96, 30, 128, 56, 'author'); ['SIR?', 'MADAM?', 'DOCTOR?', 'JUST THEIR NAME'].forEach((s2, i) => text(fb, s2, 114, 37 + i * 11, i === 3 ? C.lime : C.steel, C.night)); hand(fb, 102, 36 + 3 * 11, t, false); return { lut: LUT.full }; }
   if (a31 > 0) { const l = layer(); person(l, 90, Y0 + 12, { kind: 'student', t, f: 1, mood: 'flat' }); person(l, 230, Y0 + 12, { kind: 'sr', t, f: -1 }); outline(l); fb.blit(l, 0, 0); win(fb, 106, 30, 112, 52, 'author'); ['SIR?', 'MADAM?', 'DOCTOR?', 'JUST THEIR NAME?'].forEach((s, i) => text(fb, s, 124, 37 + i * 11, C.white, C.night)); hand(fb, 112, 36 + (Math.floor(a31 * 1.2) % 4) * 11, t, a31 % 1 > .5); }
   const regions = []; const mos = FLASH(fb, st, 'F8', st.L['28'].a + 1.2, 2.2, regions);
   return { lut: LUTX.g1, regions, mos };

@@ -8,6 +8,7 @@ const segs = await page.evaluate(() => window.SEGS);
 for (const p of PLATES) {
   const sc = segs.find(s => s.id === p.scene); const L = sc.L[p.line];
   const t = sc.t0 + (L ? L.a : 0) + (p.off || 0);
+  await page.evaluate(f => { window.__REMIX = f === 'remix'; window.__ETY = f === 'ety'; }, p.flag || '');
   await page.evaluate(t => window.render(t), t);
   const el = await page.$('#c'); await el.screenshot({ path: path.join(demo, 'plates', p.name + '.raw.png') });
   console.log(p.name, t.toFixed(2));

@@ -124,5 +124,54 @@
   "scene": "induct",
   "line": "39",
   "off": 0.1
+ },
+ {
+  "name": "r01-ward",
+  "scene": "ward",
+  "line": "06",
+  "off": 3.0,
+  "flag": "remix"
+ },
+ {
+  "name": "r02-corridor",
+  "scene": "corridor",
+  "line": "07",
+  "off": 3.4,
+  "flag": "remix"
+ },
+ {
+  "name": "r03-logbook",
+  "scene": "logbook",
+  "line": "12",
+  "off": 2.4,
+  "flag": "remix"
+ },
+ {
+  "name": "r04-roster",
+  "scene": "roster",
+  "line": "15",
+  "off": 3.4,
+  "flag": "remix"
+ },
+ {
+  "name": "r05-gate",
+  "scene": "gate",
+  "line": "22",
+  "off": 0.8,
+  "flag": "remix"
+ },
+ {
+  "name": "r06-names",
+  "scene": "cave",
+  "line": "31",
+  "off": 2.2,
+  "flag": "remix"
+ },
+ {
+  "name": "r07-origins",
+  "scene": "cave",
+  "line": "30",
+  "off": 2.6,
+  "flag": "ety"
  }
 ]
