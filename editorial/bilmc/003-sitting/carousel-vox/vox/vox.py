@@ -48,7 +48,7 @@ slide(9, 'ink', f"""
 <div class="abs a fade" style="--d:5.1s;left:60px;top:1055px;color:{CR};font:800 24px Inter;width:300px">1835<br><span style="font-weight:500;font-size:21px">Calcutta &amp; Madras medical colleges</span></div>
 <div class="abs a fade" style="--d:5.9s;left:420px;top:1055px;color:{CR};font:800 24px Inter;width:240px;text-align:center">1947<br><span style="font-weight:500;font-size:21px">Independence</span></div>
 <div class="abs a fade" style="--d:6.6s;right:60px;top:1055px;color:{CR};font:800 24px Inter;width:300px;text-align:right">2021<br><span style="font-weight:500;font-size:21px">Mathur panchayat drops “Sir” and “Madam”</span></div>
-<div class="abs a rise" style="--d:7.2s;left:60px;right:60px;top:1175px;color:{CR};font:700 27px/1.25 Inter">The article’s question: what did we retain, what did we reinforce, and what did we never question?</div>
+<div class="abs a rise" style="--d:7.2s;left:60px;right:60px;top:1175px;color:{CR};font:700 27px/1.25 Inter">Swipe: where it came from, what it did to me, and one small change.</div>
 """, 'M')
 
 # 2  standing
@@ -126,7 +126,7 @@ def bar(label, v, col, d):
 slide(10, 'paper', f'''
 <div class="in">
  <div class="mono a fade" style="font-size:21px">WHERE IT CAME FROM · 2</div>
- <h1 class="a rise" style="font-size:72px;margin-top:14px">What did we <span class="b">retain,</span> reinforce, and never question?</h1>
+ <h1 class="a rise" style="font-size:72px;margin-top:14px">The ward ladder <span class="b">travelled</span> with the colleges.</h1>
  <svg class="abs" style="left:-10px;top:300px" width="1000" height="250" viewBox="0 0 1000 250">
   <path pathLength="1" class="a draw" style="--d:.9s;--t:2s" d="M110,70 C400,-30 700,0 870,150" fill="none" stroke="#0A47C2" stroke-width="7" stroke-dasharray="1" stroke-linecap="round"/>
   <circle cx="110" cy="70" r="16" fill="#0B0B0B"/><circle class="trav" r="11" fill="#E10600"/>
@@ -175,7 +175,7 @@ slide(9, 'ink', '''
  <div class="mono a fade" style="font-size:21px;color:#FF4A3D">WHAT HAPPENED TO ME · 3</div>
  <div class="t a rise" style="--d:.5s;margin-top:60px;font-size:44px">A final-year ward class. A professor repeatedly joked about my appearance. The comments continued despite my visible discomfort, in front of the group.</div>
  <h1 class="a rise" style="--d:3s;--t:1.2s;margin-top:60px;font-size:96px">I remember sitting there with <span style="color:#FF4A3D">tears rolling down my face.</span></h1>
- <div class="a rise cut" style="--d:5.8s;position:absolute;bottom:20px;left:0;right:0;background:#fff;color:#000;padding:24px 30px;font:500 31px/1.3 Fraunces,serif"><b>Not all of them.</b> I recount these not to suggest that every professor behaves this way, nor to diminish the many teachers who invest in their students. There is a difference between <b>correcting someone and diminishing them.</b></div>
+ <div class="a rise cut" style="--d:5.8s;position:absolute;bottom:20px;left:0;right:0;background:#fff;color:#000;padding:24px 30px;font:500 31px/1.3 Fraunces,serif"><b>Not every teacher is like this.</b> I recount these not to suggest that every professor behaves this way, nor to diminish the many teachers who invest in their students. There is a difference between <b>correcting someone and diminishing them.</b></div>
 </div>''')
 
 # 11 signature
@@ -198,7 +198,7 @@ slide(8.5, 'blue', '''
  <svg class="abs" style="left:0;top:430px" width="420" height="420" viewBox="0 0 420 420"><circle cx="210" cy="210" r="170" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="44"/>
   <circle pathLength="1" class="a ring" style="--d:2s;--t:2.2s;--off:.13" cx="210" cy="210" r="170" fill="none" stroke="#FFE14D" stroke-width="44" stroke-linecap="butt"/></svg>
  <div class="abs h" style="left:0;top:560px;width:420px;text-align:center;font-size:130px;color:#FFE14D"><span data-to="87" data-d="2" data-t="2.2" data-suf="%">0%</span></div>
- <div class="abs a rise" style="--d:2.6s;left:470px;top:490px;right:0"><div class="h" style="font-size:52px">of seniors expected juniors to say “Sir” or “Madam”.</div><div class="src" style="margin-top:18px;color:#fff">240 students, a South Indian medical college. Nallapu 2013.</div></div>
+ <div class="abs a rise" style="--d:2.6s;left:470px;top:490px;right:0"><div class="h" style="font-size:52px">of surveyed students said seniors expected juniors to say “Sir” or “Madam”.</div><div class="src" style="margin-top:18px;color:#fff">240 students, a South Indian medical college. Nallapu 2013.</div></div>
  <div class="t abs a rise" style="--d:5.2s;left:0;right:0;top:920px;font-size:30px;color:#fff">It does not show that honorifics cause ragging. The article’s worry: <b>a habit learnt as a student can be repeated as a senior.</b></div>
 </div>''')
 
@@ -216,7 +216,7 @@ slide(9.5, 'paper', '''
   <div class="cut a rise" style="--d:4.3s;padding:16px 22px;font:700 30px Inter"><span class="mono" style="color:#0A47C2">2023</span> Order to drop Sir/Madam in schools.</div>
   <div class="cut a rise" style="--d:5s;padding:16px 22px;font:700 30px Inter;border-style:dashed"><span class="mono" style="color:#0A47C2">2025</span> Circular: say “Honourable” for ministers.</div></div>
  <div class="a stamp" style="--d:5.9s;--r:-7deg;position:absolute;right:0;top:545px"><span class="tag" style="color:#E10600;font-size:40px">CONTESTED</span></div>
- <div class="t abs a rise" style="--d:6.6s;left:0;right:0;top:930px;font-size:29px">In offices too, the habit is common, and a few have started asking why. Not a medical problem alone: <b>medicine keeps it while guarding evidence-based practice.</b></div>
+ <div class="t abs a rise" style="--d:6.6s;left:0;right:0;top:930px;font-size:29px">In offices too, the habit is common, and a few have started asking why. Medicine is not alone. But it is the field that says it runs on evidence.</div>
  <div class="src abs a fade" style="--d:7.5s;left:0;bottom:-8px;color:#0A47C2">The News Minute; Onmanorama 2021, 2023, 2025.</div>
 </div>''')
 
