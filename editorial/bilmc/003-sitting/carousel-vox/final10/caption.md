@@ -1,17 +1,19 @@
-The British left in 1947. “Sir” and “Madam” never did.
+The British left in 1947. "Sir" and "Madam" never did.
 
-Recent headlines, from Bihar to Lucknow, show what unchecked medical hierarchy looks like when it boils over. But it doesn’t start with a shaved head in a hostel. It starts with everyday rituals: standing on cue, senior UGs and PGs expecting “Sir” and “Madam” from juniors just a year behind them, and hyper-humility disguised as good manners.
+This week alone, headlines from AIIMS Delhi to SKMCH Bihar and KGMU reminded us what unchecked medical hierarchy looks like when it boils over. But it doesn't start with a slap in an ICU or a shaved head in a hostel.
 
-We talk endlessly about moving medicine from paternalism to patient-centered care. Yet inside our own wards, who will speak up against unfair duties, ragging or harassment when speaking up can cost you your logbook or your exam?
+It starts with the normalized everyday rituals: standing on cue, senior UGs and PGs demanding "Sir" and "Madam" from juniors just a year behind them, and hyper-humility disguised as "good manners."
 
-Some seniors already get it. When I addressed a senior physician in his 60s–70s, a renowned researcher and public health activist, as “Sir”, his immediate reply was: “Call me by my name, Sidharth.” One sentence broke years of conditioning.
+We talk endlessly about shifting medicine away from paternalism toward patient-centered care—yet inside our own wards, who is going to speak up against unfair duties, ragging, or harassment when speaking up costs you your logbook or your exam?
 
-This isn’t the medical fraternity’s burden alone. But as people who believe in evidence and modern science, we should question inherited colonial habits and deferential rituals instead of defending them unexamined. We share pronouns to avoid misgendering. The NHS embraced #hellomynameis. Stating how you want to be addressed removes the fear of getting it wrong.
+And yet, some seniors already get it. When I addressed a 60–70-year-old physician—a renowned researcher and public health activist—as "Sir," his immediate reply was: "Call me by my name, Sidharth." One sentence broke years of conditioning.
 
-We struggled for years to earn Dr. and Professor. We didn’t earn “Sir” and “Madam.” Burn the hierarchical ladder, and bring people closer.
+Yes, this isn't solely the medical fraternity's responsibility. But as proponents of evidence and modern science, illogical colonial etymology and deferential habits need to be questioned and diffused out. Just as we share pronouns to avoid misgendering—and just as the NHS normalized #hellomynameis—stating how you want to be addressed removes the fear of getting it wrong.
 
-If you’re a senior, resident or consultant: go first. Tell your juniors your name.
+We struggled for years to earn Dr. and Professor. We didn't earn "Sir" and "Madam." It's time to burn the hierarchical ladder and bring people closer.
 
-Share this to your story if you’ve lived it, send it to your batch group, and comment SIR for the full essay with every citation, or read it at medinn.in/bilmc/language-of-hierarchy.
+If you're a senior, resident, or consultant—go first. Tell your juniors your name.
+
+Share this to your story if you've lived it, send it to your batch group, and comment SIR for the full essay with every citation—or read it at medinn.in/bilmc/language-of-hierarchy.
 
 #MedicalEducation #IndianDoctors #DropTheSuffix #HouseSurgeon #MedicalHierarchy #AntiRagging #MBBSLife #JuniorDoctors #HospitalCulture #PowerDistance
