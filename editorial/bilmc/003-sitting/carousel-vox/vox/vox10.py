@@ -64,12 +64,18 @@ rows = ['I wrote “Dr.” before each name and skipped “Sir” after it. A pr
         'I asked about a duty schedule. The reply: “Which college did you study at? Are you an FMG?”',
         'In final year, a professor kept joking about my appearance in front of the group until tears rolled down my face.',
         'When I questioned undocumented duties, a junior resident warned me: “Isn’t it Sir who signs your logbook? Why make it a problem?”']
-rr = ''.join(f'<div style="display:flex;gap:20px;margin-top:24px"><div class="h" style="font-size:56px;color:#FF4A3D;width:46px">{i+1}</div><div class="t" style="font-size:36px;line-height:1.28">{t}</div></div>' for i, t in enumerate(rows))
+mal = ['എടാ സർ അല്ലേ logbook sign ചെയ്യണേ, അപ്പൊ ഒന്നും പറയാൻ നിക്കണ്ടാ',
+       'എക്സാമിന് internal അല്ലേ വെറുതെ പ്രശ്നം ആക്കണോ?',
+       'എടാ surgery okke ചെയ്യാൻ കിട്ടാൻ seniors സമ്മതിക്കണം, അപ്പൊ ഫസ്റ്റ് year ingane എല്ലാം പറയണ പോലെ ചെയ്യേണ്ടി വരും']
+mq = ''.join(f'<div style="margin-top:8px;line-height:1.6"><span style="background:#FFE14D;color:#000;padding:4px 12px;font:700 28px/1.6 \'Noto Sans Malayalam\',Inter;-webkit-box-decoration-break:clone;box-decoration-break:clone">{m}</span></div>' for m in mal)
+rr = ''.join(f'<div style="display:flex;gap:20px;margin-top:14px"><div class="h" style="font-size:46px;color:#FF4A3D;width:46px">{i+1}</div><div class="t" style="font-size:29px;line-height:1.24">{t}</div></div>' for i, t in enumerate(rows))
 slide('ink', f'''
 <div class="in">
- <h1 style="font-size:90px;line-height:1">What happens when you <span style="color:#FF4A3D">step out of line.</span></h1>
+ <h1 style="font-size:80px;line-height:1">What happens when you <span style="color:#FF4A3D">step out of line.</span></h1>
  <div class="mono" style="font-size:22px;margin-top:22px;color:#FF4A3D">FROM 300+ DAYS AS A HOUSE SURGEON:</div>
  {rr}
+ <div class="mono" style="font-size:19px;margin-top:20px;color:#FF4A3D">IN THEIR WORDS:</div>
+ {mq}
 </div>''')
 
 # 6
@@ -119,7 +125,7 @@ slide('ink', f'''
  <div class="t" style="margin-top:30px;font-size:35px;line-height:1.28">Drop the “Sirs” and “Madams.” Go by the prefixes we actually struggled to earn—Dr., Professor—and even first names.</div>
  <div class="t" style="margin-top:22px;font-size:32px;line-height:1.28;opacity:.92">Titles shouldn’t build walls between colleagues. They should clarify roles—and bring people closer.</div>
  <div class="h" style="margin-top:30px;font-size:46px;line-height:1.2"><span {HL}>If you’re a senior, resident, or consultant—go first.</span> Tell your juniors your name. Drop the suffix.</div>
- <div class="cut" style="margin-top:34px;padding:20px 26px;background:#FFE14D;color:#000"><div class="mono" style="font-size:19px">SHARE THIS WITH YOUR BATCH · COMMENT “SIR” FOR THE FULL ESSAY &amp; REFERENCES →</div><div class="mono" style="font-size:33px;margin-top:10px">{URL}</div></div>
+ <div class="cut" style="margin-top:34px;padding:20px 26px;background:#FFE14D;color:#000"><div class="mono" style="font-size:19px">SAY HI · DM ME</div><div class="h" style="font-size:50px;line-height:1.05;margin-top:8px">“Tell me where I am wrong.”</div><div class="mono" style="font-size:19px;margin-top:16px">FULL ESSAY &amp; REFERENCES · {URL}</div></div>
 </div>''')
 
 total = len(S)

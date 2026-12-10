@@ -14,6 +14,8 @@ We struggled for years to earn Dr. and Professor. We didn't earn "Sir" and "Mada
 
 If you're a senior, resident, or consultant—go first. Tell your juniors your name.
 
-Share this to your story if you've lived it, send it to your batch group, and comment SIR for the full essay with every citation—or read it at medinn.in/bilmc/language-of-hierarchy.
+Share this to your story if you've lived it, send it to your batch group, and say hi or DM me: tell me where I am wrong.
+
+The full essay, with every citation: medinn.in/bilmc/language-of-hierarchy
 
 #MedicalEducation #IndianDoctors #DropTheSuffix #HouseSurgeon #MedicalHierarchy #AntiRagging #MBBSLife #JuniorDoctors #HospitalCulture #PowerDistance
