@@ -60,7 +60,7 @@ slide('blue', '''
 </div>''')
 
 # 5
-rows = ['I wrote “Dr.” before each name and skipped “Sir” after it. A professor called me back from my hostel that afternoon to reprimand me for not showing enough respect on paper.',
+rows = ['While writing a reflection on a first-year subject, I accidentally didn’t write the suffix “Ma’am” after a professor’s name. A professor called me back from my hostel that afternoon to reprimand me for not showing enough respect on paper.',
         'I asked about a duty schedule. The reply: “Which college did you study at? Are you an FMG?”',
         'In final year, a professor kept joking about my appearance in front of the group until tears rolled down my face.',
         'When I questioned undocumented duties, a junior resident warned me: “Isn’t it Sir who signs your logbook? Why make it a problem?”']
