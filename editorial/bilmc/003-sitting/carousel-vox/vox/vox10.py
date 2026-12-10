@@ -9,11 +9,11 @@ HL = 'class="hl" style="color:#000;background:#FFE14D;padding:0 10px;animation:n
 # 1
 slide('ink', f'''
 <div class="in">
- <div class="mono" style="font-size:22px;color:#FF4A3D">BEFORE I LEAVE MEDICAL COLLEGE · 003</div>
+ <div class="mono" style="font-size:25px;color:#FF4A3D;letter-spacing:.06em">DECEMBER 10 · HUMAN RIGHTS DAY</div>
  <h1 style="font-size:124px;margin-top:34px;line-height:.98;letter-spacing:-.04em">The British left in <span style="color:#FF4A3D">1947.</span></h1>
  <h1 style="font-size:96px;margin-top:24px;line-height:1.14;letter-spacing:-.035em"><span {HL}>“Sir” and “Madam”</span> never did.</h1>
- <div class="t" style="margin-top:50px;font-size:34px;line-height:1.3">Ask yourself: why are British knighthoods and colonial titles still used to address doctors, professors, and administrators in India—people with zero connection to that culture?</div>
- <div class="t" style="margin-top:28px;font-size:32px;line-height:1.3;opacity:.92">Beneath the “politeness” sit fear, unwritten rules, and the undertones of hierarchy that still rule our colleges.</div>
+ <div class="h" style="margin-top:50px;font-size:46px;line-height:1.1;color:#FFE14D">Clinical authority is earned. Equal human dignity is a right.</div>
+ <div class="t" style="margin-top:34px;font-size:33px;line-height:1.3">Why do British knighthoods, fear, and unwritten rules of hierarchy still rule Indian colleges and hospitals?</div>
  <div class="mono" style="position:absolute;bottom:30px;right:0;font-size:24px;color:#FF4A3D">SWIPE →</div>
 </div>''')
 
@@ -125,7 +125,8 @@ slide('ink', f'''
  <div class="t" style="margin-top:30px;font-size:35px;line-height:1.28">Drop the “Sirs” and “Madams.” Go by the prefixes we actually struggled to earn—Dr., Professor—and even first names.</div>
  <div class="t" style="margin-top:22px;font-size:32px;line-height:1.28;opacity:.92">Titles shouldn’t build walls between colleagues. They should clarify roles—and bring people closer.</div>
  <div class="h" style="margin-top:30px;font-size:46px;line-height:1.2"><span {HL}>If you’re a senior, resident, or consultant—go first.</span> Tell your juniors your name. Drop the suffix.</div>
- <div class="cut" style="margin-top:34px;padding:20px 26px;background:#FFE14D;color:#000"><div class="mono" style="font-size:19px">SAY HI · DM ME</div><div class="h" style="font-size:50px;line-height:1.05;margin-top:8px">“Tell me where I am wrong.”</div><div class="mono" style="font-size:19px;margin-top:16px">FULL ESSAY &amp; REFERENCES · {URL}</div></div>
+ <div class="mono" style="margin-top:30px;font-size:20px;color:#FF4A3D;letter-spacing:.06em">HUMAN RIGHTS DAY · EQUAL HUMAN DIGNITY IS A RIGHT</div>
+ <div class="cut" style="margin-top:12px;padding:20px 26px;background:#FFE14D;color:#000"><div class="mono" style="font-size:19px">SAY HI · DM ME</div><div class="h" style="font-size:50px;line-height:1.05;margin-top:8px">“Tell me where I am wrong.”</div><div class="mono" style="font-size:19px;margin-top:16px">FULL ESSAY &amp; REFERENCES · {URL}</div></div>
 </div>''')
 
 total = len(S)
@@ -134,6 +135,6 @@ for i, (theme, body) in enumerate(S, 1):
     chrome = '' if i == 1 else f'<div class="top"><span>BEFORE I LEAVE MEDICAL COLLEGE · 003</span><span>{n}</span></div>'
     html = (f'<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../../../../../essays/fonts/fonts.css"><link rel="stylesheet" href="vox.css">'
             f'<style>@font-face{{font-family:"Noto Sans Malayalam";src:url(../../../../../essays/fonts/noto-sans-malayalam.ttf)}}</style></head>'
-            f'<body class="{theme} live"><div class="s">{chrome}{body}<div class="bot"><b>Dr. Sidharth Narayanan</b><span>House Surgeon, GMC Kozhikode</span><span class="sw"></span></div></div><script src="vox.js"></script></body></html>')
+            f'<body class="{theme} live"><div class="s">{chrome}{body}<div class="bot"><b>Dr. Sidharth Narayanan</b><span>GMC Kozhikode · Human Rights Day, 10 Dec</span><span class="sw"></span></div></div><script src="vox.js"></script></body></html>')
     open(f'{here}/x{i:02d}.html', 'w').write(html)
 print(total, 'slides')
