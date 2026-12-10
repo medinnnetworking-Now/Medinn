@@ -204,7 +204,6 @@ slide(11, 'paper', f'''
  <div class="a fade" style="--d:5.4s;margin-top:34px"><div class="mono" style="font-size:20px;color:#0A47C2">HOFSTEDE · POWER DISTANCE INDEX</div>
   {bar('INDIA', 77, '#E10600', 5.6)}{bar('USA', 40, '#0A47C2', 5.9)}{bar('UK', 35, '#0A47C2', 6.2)}
   <div class="src" style="margin-top:12px;color:#0A47C2">IBM surveys, 1960s-70s: a direction, not a verdict. Loudon, BMJ 2000; RCS England.</div></div>
- <div class="a rise" style="--d:7s;margin-top:26px;border-top:6px solid #000;padding-top:18px"><div class="mono" style="font-size:20px;color:#0A47C2">1952 NOVEL · 1954 FILM</div><div class="h" style="font-size:40px;margin-top:8px">In <i>Doctor in the House</i>, the ward round runs on <span class="hl" style="--d:7.6s">“Yes, sir.” “No, sir.”</span></div></div>
 </div>''')
 
 # 14 Mathur
@@ -225,24 +224,30 @@ slide(9.5, 'paper', '''
  <div class="src abs a fade" style="--d:7.5s;left:0;bottom:-8px;color:#0A47C2">The News Minute; Onmanorama 2021, 2023, 2025.</div>
 </div>''')
 
-# 15 ER clip (overlay)
-slide(12, 'clip', '''
-<div class="abs" style="left:60px;top:100px;right:60px;text-shadow:0 4px 22px rgba(0,0,0,.7)">
- <div class="mono a fade" style="font-size:21px;--d:.1s">ON SCREEN · US · BREAKING THE ICE</div>
- <div class="h a rise" style="--d:.3s;font-size:96px;margin-top:10px">The junior says <span class="hl">“sir.”</span></div>
- <div class="h a rise" style="--d:1.6s;font-size:96px;margin-top:4px">The senior <span class="hl" style="--d:2.2s">gives his name.</span></div></div>
-<div class="abs a rise" style="--d:4s;left:60px;right:60px;bottom:140px;text-shadow:0 4px 22px rgba(0,0,0,.75)"><div class="h" style="font-size:58px">That is how the ice breaks.</div></div>
-<div class="lower a fade" style="--d:.8s;left:0;bottom:355px">ER · US · “YES, SIR.” … “PETER BENTON.” · SCREEN DEPICTION, NOT EVIDENCE</div>
-''', 'V')
+# 15 #hellomynameis (hero)
+slide(11, 'red', '''
+<div class="in">
+ <div class="mono a fade" style="font-size:21px;color:#fff">NHS · 2013</div>
+ <h1 class="a slam" style="--d:.2s;font-size:112px;margin-top:10px;color:#fff;letter-spacing:-.04em">#hellomynameis</h1>
+ <div class="abs a pop" style="--d:1s;--r:-4deg;left:90px;top:360px;width:600px;background:#fff;color:#000;box-shadow:12px 12px 0 #000">
+  <div style="background:#0A47C2;color:#fff;text-align:center;padding:16px 10px 8px;font:800 74px/1 Inter;letter-spacing:-.03em">HELLO</div>
+  <div style="background:#0A47C2;color:#fff;text-align:center;padding:0 10px 16px;font:600 30px Inter">my name is</div>
+  <div style="padding:34px 20px 30px;text-align:center;font:italic 700 96px/1 Fraunces,serif">Kate</div></div>
+ <div class="abs a rise" style="--d:2.4s;left:0;right:0;top:740px;color:#fff;font:600 35px/1.3 Inter">Dr Kate Granger, a doctor who was also a patient, noticed that many staff <b>never introduced themselves.</b> She asked every clinician to begin with their name.</div>
+ <div class="abs a rise" style="--d:4.4s;left:0;right:0;top:950px"><span class="hl" style="--d:4.8s;font:800 50px/1.2 Inter;color:#000">The one who holds the power goes first.</span></div>
+ <div class="src abs a fade" style="--d:5.4s;left:0;bottom:-10px;color:#fff">Granger, BMJ 2015; NHS. Illustration of a name badge.</div>
+</div>''')
 
-# 16 BBC clip (overlay)
-slide(7, 'clip', '''
-<div class="abs" style="left:60px;top:105px;right:60px;text-shadow:0 4px 22px rgba(0,0,0,.7)">
- <div class="mono a fade" style="font-size:21px;--d:.1s">ON SCREEN · UK</div>
- <div class="h a slam" style="--d:.3s;font-size:128px;margin-top:6px">“Hi, I’m <span class="hl" style="--d:.9s">Adam.</span>”</div></div>
-<div class="lower a fade" style="--d:.8s;left:0;bottom:355px">THIS IS GOING TO HURT · BBC · UK · SCREEN DEPICTION, NOT EVIDENCE</div>
-<div class="abs a rise" style="--d:1.6s;left:60px;right:60px;bottom:140px;text-shadow:0 4px 22px rgba(0,0,0,.75)"><div class="h" style="font-size:58px">The one who holds the power goes first.</div><div class="mono" style="font-size:21px;margin-top:14px;opacity:.9">#HELLOMYNAMEIS · DR KATE GRANGER · NHS · 2013</div></div>
-''', 'V')
+# 16 what if juniors heard it too
+slide(10, 'ink', '''
+<div class="in">
+ <div class="mono a fade" style="font-size:21px;color:#7FA6FF">FROM PATIENTS TO JUNIORS</div>
+ <h1 class="a rise" style="--d:.2s;font-size:84px;margin-top:14px">What if juniors heard it too?</h1>
+ <div class="a pop cut" style="--d:1.4s;--r:-1.5deg;margin-top:50px;background:#fff;color:#000;padding:26px 32px"><div class="mono" style="font-size:20px;color:#0A47C2">TO A PATIENT</div><div class="h" style="font-size:54px;margin-top:6px">“Hello, my name is…”</div></div>
+ <div class="a pop cut" style="--d:2.6s;--r:1.5deg;margin:26px 0 0 60px;background:#E10600;color:#fff;padding:26px 32px"><div class="mono" style="font-size:20px">TO A JUNIOR</div><div class="h" style="font-size:54px;margin-top:6px">“Hi, I’m…”</div></div>
+ <div class="t a rise" style="--d:4s;margin-top:44px;font-size:42px;font-weight:800;line-height:1.1;letter-spacing:-.02em">Same sentence. <span class="hl" style="--d:4.4s;color:#000">The senior goes first.</span></div>
+ <div class="t a rise" style="--d:5.8s;margin-top:34px;font-size:34px"><b>My argument:</b> once a name is on the table, asking “why?” costs less, and questions come easier.</div>
+</div>''')
 
 # 17 NHS
 def ringsvg(pct, d, col):
@@ -253,7 +258,7 @@ slide(10, 'ink', f'''
  <div class="mono a fade" style="font-size:21px;color:#7FA6FF">WHAT CHANGED IN THE NHS, AND WHAT DID NOT</div>
  <div style="margin-top:30px;border-left:8px solid #7FA6FF;padding-left:28px">
   <div class="a rise" style="--d:.4s"><div class="mono" style="font-size:32px;color:#7FA6FF">2001</div><div class="t" style="font-size:34px">The Bristol inquiry describes a “club culture” in which speaking up did not feel safe.</div></div>
-  <div class="a rise" style="--d:1.6s;margin-top:26px"><div class="mono" style="font-size:32px;color:#7FA6FF">2013</div><div class="t" style="font-size:34px">Dr Kate Granger, a doctor and patient, starts #hellomynameis: every clinician states their name.</div></div>
+  <div class="a rise" style="--d:1.6s;margin-top:26px"><div class="mono" style="font-size:32px;color:#7FA6FF">2013</div><div class="t" style="font-size:34px">Dr Kate Granger, a doctor and patient, starts <span class="hl" style="--d:2s;font-weight:800;color:#000">#hellomynameis</span>: every clinician states their name.</div></div>
   <div class="a rise" style="--d:2.8s;margin-top:26px"><div class="mono" style="font-size:32px;color:#7FA6FF">2020</div><div class="t" style="font-size:34px">One teaching hospital surveys 410 junior doctors:</div></div></div>
  <div class="abs" style="left:0;top:690px;display:flex;gap:14px;align-items:center">
   <div style="position:relative">{ringsvg(43, 3.4, '#FFE14D')}<div class="abs h" style="inset:0;display:flex;align-items:center;justify-content:center;font-size:66px"><span data-to="43" data-d="3.4" data-t="1.8" data-suf="%">0%</span></div></div>

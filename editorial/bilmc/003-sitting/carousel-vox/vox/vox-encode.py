@@ -3,7 +3,7 @@ here = os.path.dirname(os.path.abspath(__file__))
 OUT = os.environ['VOX_OUT']
 meta = json.load(open(f'{here}/meta.json'))
 post = os.path.join(here, '..', 'post-vox'); os.makedirs(post, exist_ok=True)
-CLIPS = {15: 'er-carter-benton', 16: 'this-is-going-to-hurt'}
+CLIPS = {}
 ENC = ['-c:v', 'libx264', '-crf', '19', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-r', '24', '-movflags', '+faststart']
 def ff(args): subprocess.run(['ffmpeg', '-v', 'error', '-y'] + args, check=True)
 only = [int(x) for x in sys.argv[1:]]
