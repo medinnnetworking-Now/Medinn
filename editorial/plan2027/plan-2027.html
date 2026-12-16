@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>2027: Healthcare scene മാറ്റിപ്പിടിക്കൽ</title>
+<style>
+@font-face{font-family:'Bricolage';src:url(../../bricolage.woff2) format('woff2');font-weight:200 800}
+@font-face{font-family:'Geist';src:url(../../geist.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:'Geist Mono';src:url(../../geist-mono.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:'NotoML';src:url(noto-ml.woff2) format('woff2');font-weight:100 900}
+@page{size:A4;margin:0}
+:root{--blue:#0149AB;--blue2:#2B6FE0;--sky:#EAF1FD;--sky2:#D6E4FB;--ink:#0B1630;--mut:#55627F;--line:#D9E2F2;
+ --hd:'Bricolage','NotoML',Arial,sans-serif;--bd:'Geist','NotoML',Arial,sans-serif;--mono:'Geist Mono',monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#E8ECF3}
+body{font-family:var(--bd);color:var(--ink);font-size:10.2px;line-height:1.48;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;background:#fff;position:relative;overflow:hidden;padding:13mm 14mm 10mm;margin:0 auto 10mm;display:flex;flex-direction:column}
+@media print{html,body{background:#fff}.page{margin:0;page-break-after:always}}
+h1,h2,h3{font-family:var(--hd);letter-spacing:-.03em;line-height:1.04;font-weight:650}
+.ml{font-family:'NotoML',sans-serif;letter-spacing:-.01em}
+.mono{font-family:var(--mono);text-transform:uppercase;letter-spacing:.12em;font-size:8px;font-weight:500}
+.bub{position:absolute;border-radius:50%;pointer-events:none}
+.soft{background:radial-gradient(circle at 35% 30%,#F4F8FF,var(--sky2))}
+.ring{border:1.5px solid var(--sky2)}
+.solid{background:radial-gradient(circle at 32% 30%,#3D82F0,var(--blue) 70%)}
+.z{position:relative;z-index:2}
+.top{display:flex;align-items:center;justify-content:space-between}
+.logos{display:flex;align-items:center;gap:11px}
+.logos .m{height:28px}.logos .p{height:28px;width:28px}
+.logos .x{color:var(--mut);font-family:var(--mono);font-size:10px}
+.tag{background:var(--sky);color:var(--blue);padding:5px 10px;border-radius:99px}
+.tag.int{background:var(--blue);color:#fff}
+h2{font-size:19px;margin-bottom:7px;display:flex;align-items:center;gap:8px}
+h2 .dot{width:9px;height:9px;border-radius:50%;background:var(--blue);flex:none}
+.sec{margin-top:6mm}
+.lead{font-size:10.8px}.lead b{color:var(--blue);font-weight:600}
+.foot{margin-top:auto;padding-top:7px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;color:var(--mut);font-size:9px}
+.foot b{color:var(--ink);font-weight:600}
+
+/* cover */
+.hero{display:grid;grid-template-columns:1fr 240px;gap:10px;margin-top:9mm;align-items:center}
+.kick{color:var(--blue);margin-bottom:10px}
+.hero h1{font-size:60px;font-weight:700;letter-spacing:-.045em;line-height:.98}
+.hero h1 .ml{display:block;color:var(--blue);font-size:56px;font-weight:700;line-height:1.25;margin-top:2px}
+.hero .lede{font-family:var(--hd);font-size:16.5px;line-height:1.28;letter-spacing:-.015em;margin-top:12px;font-weight:500;max-width:440px}
+.hero .lede b{color:var(--blue);font-weight:650}
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.fc{border:1px solid var(--line);border-radius:14px;padding:10px 11px}
+.fc svg{width:32px;height:32px;margin-bottom:5px}
+.fc h3{font-size:12px;margin-bottom:2px}
+.fc p{font-size:8.9px;color:var(--mut);line-height:1.4}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.stat{background:var(--sky);border-radius:14px;padding:9px 12px;position:relative;overflow:hidden}
+.stat b{font-family:var(--hd);font-size:27px;color:var(--blue);letter-spacing:-.04em;display:block;line-height:1}
+.stat span{font-size:9.2px;color:var(--mut)}
+.stat:after{content:"";position:absolute;right:-12px;top:-12px;width:38px;height:38px;border-radius:50%;background:rgba(1,73,171,.08)}
+.pipe{display:flex;background:linear-gradient(100deg,var(--blue),#0A5BD0);border-radius:16px;padding:12px 10px;color:#fff;position:relative;overflow:hidden}
+.pipe .s{flex:1;padding:0 9px;position:relative;z-index:2}
+.pipe .s+.s{border-left:1px solid rgba(255,255,255,.22)}
+.pipe .k{font-family:var(--mono);font-size:7.4px;letter-spacing:.12em;opacity:.7}
+.pipe h3{font-size:12.5px;margin:3px 0 2px;color:#fff}
+.pipe p{font-size:8.6px;opacity:.86;line-height:1.38}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.pc{background:var(--sky);border-radius:14px;padding:10px 12px;display:flex;gap:10px;align-items:flex-start}
+.pc img{width:34px;height:34px;flex:none;object-fit:contain}
+.pc h3{font-size:12px}
+.pc p{font-size:8.9px;color:var(--mut);margin-top:2px;line-height:1.4}
+
+/* tracks */
+.tracks{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.tk{border-radius:15px;padding:11px 12px;background:var(--sky);position:relative;overflow:hidden}
+.tk.wide{grid-column:1/-1;background:var(--blue);color:#fff}
+.tk .hd{display:flex;gap:10px;align-items:center;margin-bottom:5px}
+.tk svg.il{width:46px;height:46px;flex:none}
+.tk .no{font-family:var(--mono);font-size:7.6px;letter-spacing:.12em;color:var(--blue)}
+.tk.wide .no{color:#BFD3FF}
+.tk h3{font-size:14px;line-height:1.08}
+.tk p{font-size:9.2px;line-height:1.42;color:var(--ink)}
+.tk.wide p{color:rgba(255,255,255,.9)}
+.tk .out{margin-top:5px;font-size:8.8px;color:var(--mut)}
+.tk .out b{color:var(--blue);font-family:var(--mono);font-size:7.4px;letter-spacing:.1em;font-weight:500;margin-right:4px}
+.tk.wide .out{color:rgba(255,255,255,.85)}.tk.wide .out b{color:#BFD3FF}
+.tk:after{content:"";position:absolute;width:64px;height:64px;border-radius:50%;right:-22px;bottom:-26px;background:rgba(1,73,171,.07)}
+.tk.wide:after{background:rgba(255,255,255,.08);width:120px;height:120px;right:-30px;top:-50px;bottom:auto}
+.wgrid{display:grid;grid-template-columns:1.3fr 1fr;gap:14px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.chips span{background:rgba(255,255,255,.14);border-radius:99px;padding:3px 9px;font-size:8.8px;font-weight:600}
+
+/* zones */
+.zone{display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:center}
+.zl{display:flex;flex-direction:column;gap:8px}
+.zr{display:grid;grid-template-columns:46px 1fr;gap:10px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:9px 11px}
+.zr .b{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff;font-family:var(--hd);font-weight:700;font-size:15px;background:radial-gradient(circle at 32% 30%,#3D82F0,var(--blue) 70%)}
+.zr h3{font-size:13px}
+.zr p{font-size:9px;color:var(--mut);line-height:1.4}
+.zr.fin{background:var(--blue);border-color:var(--blue);color:#fff}
+.zr.fin p{color:rgba(255,255,255,.85)}
+.zr.fin .b{background:#fff;color:var(--blue)}
+.infra{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.ic{border:1px solid var(--line);border-radius:15px;padding:11px 12px}
+.ic .no{font-family:var(--mono);font-size:7.6px;letter-spacing:.12em;color:var(--blue)}
+.ic h3{font-size:14px;margin:2px 0 4px}
+.ic p{font-size:9.2px;line-height:1.42}
+.ic ol{margin:4px 0 0 13px;font-size:9px;line-height:1.45}
+.steps{display:flex;gap:4px;margin-top:6px;flex-wrap:wrap}
+.steps span{background:var(--sky);color:var(--blue);font-weight:600;font-size:8.6px;padding:3px 8px;border-radius:99px}
+.collab{background:var(--sky);border-radius:15px;padding:11px 13px}
+.cg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.cg div{background:#fff;border-radius:11px;padding:8px 9px}
+.cg h4{font-family:var(--mono);font-size:7.4px;letter-spacing:.1em;color:var(--blue);font-weight:500;text-transform:uppercase;margin-bottom:4px}
+.cg p{font-size:9px;line-height:1.42;font-weight:500}
+
+/* timeline */
+.yr{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.half .hh{font-family:var(--mono);font-size:8px;letter-spacing:.12em;color:var(--blue);margin-bottom:6px;text-transform:uppercase}
+.mo{display:grid;grid-template-columns:44px 1fr;gap:9px;padding:7px 0;border-top:1px solid var(--line);align-items:start}
+.mo .m{font-family:var(--hd);font-weight:700;font-size:16px;color:var(--blue);letter-spacing:-.03em;line-height:1.1}
+.mo .ev{font-size:9.6px;line-height:1.42}
+.mo .ev div+div{margin-top:3px}
+.mo .ev b{font-weight:600}
+.t{display:inline-block;font-family:var(--mono);font-size:7px;letter-spacing:.06em;color:var(--blue);background:var(--sky);border-radius:99px;padding:1px 6px;margin-left:4px;vertical-align:1px}
+.mo.key{background:var(--sky);border-radius:12px;border-top-color:transparent;padding:7px 8px;margin:2px -8px}
+.always{margin-top:6mm;background:linear-gradient(100deg,var(--blue),#0A5BD0);border-radius:16px;padding:12px 14px;color:#fff;position:relative;overflow:hidden}
+.always .k{font-family:var(--mono);font-size:7.6px;letter-spacing:.12em;opacity:.75}
+.bar{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:center;margin-top:7px}
+.bar h3{font-size:11.5px;color:#fff}
+.bar .tr{height:16px;border-radius:99px;background:rgba(255,255,255,.18);position:relative;overflow:hidden}
+.bar .tr i{position:absolute;top:0;bottom:0;border-radius:99px;background:#fff}
+.mlab{display:grid;grid-template-columns:150px repeat(12,1fr);gap:0 0;margin-top:6px;font-family:var(--mono);font-size:7px;opacity:.75;letter-spacing:.08em}
+.mlab span:first-child{grid-column:1}
+
+/* fill overrides */
+.p1 .sec{margin-top:8.5mm}
+.p1 .fc p,.p1 .pc p{font-size:9.8px}.p1 .fc h3,.p1 .pc h3{font-size:13px}
+.p2 .tracks{gap:11px}
+.p2 .tk{padding:15px 15px 14px}
+.p2 .tk h3{font-size:16.5px}
+.p2 .tk p{font-size:11px;line-height:1.45}
+.p2 .tk .out{font-size:10.2px;margin-top:7px}
+.p2 .tk svg.il{width:54px;height:54px}
+.p2 .chips span{font-size:10px;padding:4px 10px}
+.p3 .zl{gap:10px}
+.p3 .zr{padding:12px 14px;grid-template-columns:54px 1fr;gap:14px}
+.p3 .zr .b{width:54px;height:54px;font-size:18px}
+.p3 .zr h3{font-size:16px}.p3 .zr p{font-size:11px}
+.p3 .zchain{position:relative}
+.p3 .zchain:before{display:none;content:"";position:absolute;left:41px;top:30px;bottom:30px;border-left:3px dotted var(--sky2)}
+.p3 .ic{padding:14px 15px}.p3 .ic h3{font-size:16px}.p3 .ic p,.p3 .ic ol{font-size:10.6px}
+.p3 .steps span{font-size:9.6px;padding:4px 10px}
+.p3 .collab{padding:14px 15px}.p3 .cg p{font-size:10.4px}.p3 .cg h4{font-size:8px}.p3 .collab h3{font-size:16px!important}
+.p4 .mo{grid-template-columns:52px 1fr;padding:11px 0}
+.p4 .mo .m{font-size:20px}
+.p4 .mo .ev{font-size:11px}
+.p4 .mo.key{padding:11px 10px;margin:3px -10px}
+.p4 .t{font-size:7.8px}
+.p4 .always{padding:16px 18px}
+.p4 .bar{margin-top:10px}.p4 .bar h3{font-size:13px}.p4 .bar .tr{height:20px}
+.mlab{display:grid;grid-template-columns:150px 1fr;gap:10px}
+.mlab .ms{display:grid;grid-template-columns:repeat(12,1fr);text-align:center}
+.dec{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.dec div{background:var(--sky);border-radius:13px;padding:10px 12px 10px 30px;font-size:10.6px;line-height:1.4;position:relative}
+.dec div:before{content:"";position:absolute;left:11px;top:13px;width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#3D82F0,var(--blue) 70%)}
+.dec b{color:var(--blue);font-weight:650}
+</style>
+</head>
+<body>
+
+<!-- ================= PAGE 1: VISION ================= -->
+<section class="page p1">
+ <div class="bub soft" style="width:330px;height:330px;right:-120px;top:-110px"></div>
+ <div class="bub ring" style="width:120px;height:120px;right:150px;top:-50px"></div>
+ <div class="bub soft" style="width:150px;height:150px;left:-80px;top:470px;opacity:.7"></div>
+
+ <div class="top z">
+  <div class="logos"><img class="m" src="../../medinn-logo.png" alt="Medinn"><span class="x">×</span><img class="p" src="../healthhack/img/tinkerhub.png" alt="TinkerHub"><span class="x">×</span><img class="p" src="../healthhack/img/iedc.png" alt="IEDC CMC"></div>
+  <span class="mono tag int">Internal · 2027 plan</span>
+ </div>
+
+ <div class="hero z">
+  <div>
+   <div class="mono kick">2027 · Medinn × TinkerHub × IEDC CMC</div>
+   <h1>Healthcare scene <span class="ml">മാറ്റിപ്പിടിക്കൽ</span></h1>
+   <p class="lede">A year of building healthcare in Kerala, by Kerala: <b>indigenous medical devices and health tech</b>, made by <b>doctors, engineers, makers</b> and the talent of the state.</p>
+  </div>
+  <svg viewBox="0 0 240 240" width="240" height="240" aria-hidden="true">
+   <defs><radialGradient id="g1" cx="35%" cy="30%"><stop offset="0" stop-color="#3D82F0"/><stop offset=".75" stop-color="#0149AB"/></radialGradient>
+   <radialGradient id="g2" cx="35%" cy="30%"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#D6E4FB"/></radialGradient></defs>
+   <circle cx="120" cy="120" r="96" fill="none" stroke="#D6E4FB" stroke-width="1.5" stroke-dasharray="3 5"/>
+   <g stroke="#B9CEF3" stroke-width="1.5"><line x1="120" y1="120" x2="120" y2="26"/><line x1="120" y1="120" x2="210" y2="135"/><line x1="120" y1="120" x2="48" y2="190"/><line x1="120" y1="120" x2="36" y2="76"/></g>
+   <circle cx="120" cy="120" r="50" fill="url(#g1)"/>
+   <text x="120" y="117" text-anchor="middle" font-family="Bricolage" font-weight="700" font-size="25" fill="#fff" letter-spacing="-1">2027</text>
+   <text x="120" y="135" text-anchor="middle" font-family="Geist Mono" font-size="7.5" fill="#BFD3FF" letter-spacing="1.2">KERALA</text>
+   <!-- hospital -->
+   <circle cx="120" cy="26" r="23" fill="url(#g2)" stroke="#fff" stroke-width="3"/>
+   <g fill="none" stroke="#0149AB" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"><path d="M108 37V19h24v18"/><path d="M104 37h32"/><path d="M120 22v9M115.5 26.5h9"/></g>
+   <!-- device: monitor -->
+   <circle cx="210" cy="135" r="23" fill="url(#g2)" stroke="#fff" stroke-width="3"/>
+   <g fill="none" stroke="#0149AB" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="197" y="124" width="26" height="18" rx="3"/><path d="M200 133h5l2.5-5 3.5 9 2.5-6 1.5 2h4"/><path d="M205 147h10"/></g>
+   <!-- AI chip -->
+   <circle cx="48" cy="190" r="23" fill="url(#g2)" stroke="#fff" stroke-width="3"/>
+   <g fill="none" stroke="#0149AB" stroke-width="2.1" stroke-linecap="round"><rect x="39" y="181" width="18" height="18" rx="3"/><path d="M44 177v4M52 177v4M44 199v4M52 199v4M35 186h4M35 194h4M57 186h4M57 194h4"/></g>
+   <text x="48" y="193" text-anchor="middle" font-family="Geist Mono" font-size="6.5" fill="#0149AB" font-weight="600">AI</text>
+   <!-- people -->
+   <circle cx="36" cy="76" r="21" fill="url(#g2)" stroke="#fff" stroke-width="3"/>
+   <g fill="#0149AB"><circle cx="31" cy="71" r="3.6"/><circle cx="42" cy="71" r="3.6"/></g>
+   <g fill="none" stroke="#0149AB" stroke-width="2.1" stroke-linecap="round"><path d="M24.5 84a6.5 6.5 0 0 1 13 0"/><path d="M35.5 84a6.5 6.5 0 0 1 13 0"/></g>
+   <g fill="#0149AB"><circle cx="190" cy="56" r="6"/><circle cx="203" cy="44" r="3.4"/><circle cx="211" cy="58" r="2.1"/><circle cx="88" cy="212" r="4"/><circle cx="100" cy="222" r="2.4"/></g>
+  </svg>
+ </div>
+
+ <div class="sec z">
+  <h2><span class="dot"></span>What 2027 is about</h2>
+  <div class="four">
+   <div class="fc"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#EAF1FD"/><path d="M16 23s-7-4.3-7-8.8a3.7 3.7 0 0 1 7-1.6 3.7 3.7 0 0 1 7 1.6C23 18.7 16 23 16 23z" fill="#0149AB"/></svg><h3>Public health challenges</h3><p>Start from what is not working for the people of Kerala.</p></div>
+   <div class="fc"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#EAF1FD"/><g fill="none" stroke="#0149AB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="9" width="16" height="11" rx="2"/><path d="M10 15h3l1.5-3 2 6 1.5-4 1 1h3"/><path d="M13 24h6"/></g></svg><h3>Medical devices &amp; MedTech</h3><p>Rethink conventional devices; build new ones with sensors and AI.</p></div>
+   <div class="fc"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#EAF1FD"/><g fill="none" stroke="#0149AB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 7c4 3 6 6 6 10a6 6 0 0 1-12 0c0-4 2-7 6-10z"/><path d="M16 13v10"/><path d="M16 18l-3-2M16 20l3-2"/></g></svg><h3>Made in Kerala</h3><p>Indigenous devices and tech, piloted and produced here.</p></div>
+   <div class="fc"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#EAF1FD"/><g fill="#0149AB"><circle cx="11" cy="12" r="3"/><circle cx="21" cy="12" r="3"/><circle cx="16" cy="10" r="3.2"/></g><g fill="none" stroke="#0149AB" stroke-width="2" stroke-linecap="round"><path d="M10 23a6 6 0 0 1 12 0"/></g></svg><h3>The right people</h3><p>Makers, doctors, engineers, researchers and investors together.</p></div>
+  </div>
+ </div>
+
+ <div class="sec z">
+  <div class="stats">
+   <div class="stat"><b>10</b><span>tracks of work</span></div>
+   <div class="stat"><b>3</b><span>zones across Kerala, with KUHS</span></div>
+   <div class="stat"><b>12</b><span>months, January to December</span></div>
+   <div class="stat"><b>1</b><span>pipeline from idea to production</span></div>
+  </div>
+ </div>
+
+ <div class="sec z">
+  <h2><span class="dot"></span>One pipeline for the whole year</h2>
+  <div class="pipe">
+   <div class="bub" style="width:120px;height:120px;right:-30px;top:-50px;background:rgba(255,255,255,.08)"></div>
+   <div class="s"><div class="k">01 · IDEAS</div><h3>Hacks &amp; immersion</h3><p>Health Hacks, zonal hacks, summits and hospital immersion surface real needs.</p></div>
+   <div class="s"><div class="k">02 · VALIDATE</div><h3>Doctors' check</h3><p>The Calicut doctors network validates and moves ideas up the TRL ladder.</p></div>
+   <div class="s"><div class="k">03 · FUND</div><h3>Angel pitch</h3><p>Ready ideas pitch to the doctors angel network of Kerala.</p></div>
+   <div class="s"><div class="k">04 · PILOT</div><h3>Real hospitals</h3><p>Piloted with GMC Kozhikode and Kozhikode hospitals.</p></div>
+   <div class="s"><div class="k">05 · PRODUCE</div><h3>Products &amp; open source</h3><p>Co-built devices and SaaS; open designs taken up by manufacturers.</p></div>
+  </div>
+ </div>
+
+ <div class="sec z">
+  <h2><span class="dot"></span>Who is building this</h2>
+  <div class="three">
+   <div class="pc"><img src="../../medinn-logo.png" alt=""><div><h3>Medinn</h3><p>Curation and direction, led by Dr. Sidharth Narayanan.</p></div></div>
+   <div class="pc"><img src="../healthhack/img/tinkerhub.png" alt=""><div><h3>TinkerHub Foundation</h3><p>The makers community of engineers and designers.</p></div></div>
+   <div class="pc"><img src="../healthhack/img/iedc.png" alt=""><div><h3>IEDC CMC</h3><p>The innovation unit of Government Medical College, Kozhikode.</p></div></div>
+  </div>
+ </div>
+
+ <div class="foot z"><span class="mono">2027 plan · Internal</span><span class="mono">1 / 4</span></div>
+</section>
+
+<!-- ================= PAGE 2: EVENT TRACKS ================= -->
+<section class="page p2">
+ <div class="bub soft" style="width:260px;height:260px;left:-130px;top:-130px"></div>
+ <div class="bub soft" style="width:200px;height:200px;right:-100px;bottom:-90px"></div>
+
+ <div class="top z"><div class="logos"><img class="m" src="../../medinn-logo.png" alt="Medinn" style="height:22px"></div><span class="mono tag">Tracks 1–7 · Events</span></div>
+
+ <div class="sec z" style="margin-top:5mm">
+  <h2 style="font-size:23px"><span class="dot"></span>The events</h2>
+  <div class="tracks">
+
+   <div class="tk wide">
+    <div class="wgrid">
+     <div>
+      <div class="hd">
+       <svg class="il" viewBox="0 0 46 46"><circle cx="23" cy="23" r="23" fill="#fff"/><path d="M11 24h6l3-7 5 14 4-10 2 3h4" fill="none" stroke="#0149AB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+       <div><div class="no">TRACK 01</div><h3>Health Hack series</h3></div>
+      </div>
+      <p>Hosting, curating and setting the template for overnight Health Hacks on public health challenges. It starts at the 39th Kerala Science Congress (28–31 January), then goes state-wide as <b>zonal Health Hacks with the Kerala University of Health Sciences</b>: North, Central and South zones, ending in a state finale, just like the Arts Fest.</p>
+      <div class="chips"><span>Public health education</span><span>Obstetric care</span><span>Paediatric care</span><span>Geriatrics</span></div>
+     </div>
+     <div>
+      <p class="out" style="margin-top:0"><b>OUTPUT</b>The Health Hack playbook (run sheet, problem shells, judging), a white paper per edition for the district, and teams that move into the pipeline.</p>
+     </div>
+    </div>
+   </div>
+
+   <div class="tk">
+    <div class="hd"><svg class="il" viewBox="0 0 46 46"><circle cx="23" cy="23" r="23" fill="#fff"/><g fill="none" stroke="#0149AB" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"><path d="M11 33V18l12-7 12 7v15"/><path d="M8 33h30"/><rect x="19" y="24" width="8" height="9"/><path d="M23 15v5M20.5 17.5h5"/></g><circle cx="35" cy="33" r="4" fill="#2B6FE0"/></svg>
+    <div><div class="no">TRACK 02</div><h3>Design for care spaces</h3></div></div>
+    <p>Architecture meets health: patient-friendly, people-friendly hospitals and health systems. Rethinking existing hospital infrastructure and making care environments accessible to the people of Kerala.</p>
+    <p class="out"><b>OUTPUT</b>Redesign proposals for real wards and OP areas; an accessibility checklist.</p>
+   </div>
+
+   <div class="tk">
+    <div class="hd"><svg class="il" viewBox="0 0 46 46"><circle cx="23" cy="23" r="23" fill="#fff"/><g fill="none" stroke="#0149AB" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="14" width="20" height="15" rx="2.5"/><path d="M13 21.5h3.5l2-4 3 8 2-5 1 1.5h3"/></g><circle cx="33" cy="15" r="5" fill="#0149AB"/><path d="M33 12.5v5M30.5 15h5" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><path d="M33 20v6l-3 3" fill="none" stroke="#2B6FE0" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="2 2"/></svg>
+    <div><div class="no">TRACK 03</div><h3>Rethinking conventional devices</h3></div></div>
+    <p>Design thinking on devices in daily use. Added innovation in design and utility, added sensors and AI integration across clinical workflows, and design patenting of new healthcare devices.</p>
+    <p class="out"><b>OUTPUT</b>Redesigned prototypes and design and patent filings.</p>
+   </div>
+
+   <div class="tk">
+    <div class="hd"><svg class="il" viewBox="0 0 46 46"><circle cx="23" cy="23" r="23" fill="#fff"/><g fill="#D6E4FB"><rect x="11" y="26" width="5" height="9" rx="1.5"/><rect x="19" y="20" width="5" height="15" rx="1.5"/><rect x="27" y="14" width="5" height="21" rx="1.5"/></g><g fill="none" stroke="#0149AB" stroke-width="2" stroke-linecap="round"><path d="M10 22l8-6 8 3 9-8"/></g><circle cx="35" cy="11" r="2.6" fill="#0149AB"/></svg>
+    <div><div class="no">TRACK 04</div><h3>Medical AI consensus &amp; benchmarking</h3></div></div>
+    <p>Building consensus on AI use in healthcare settings, especially public healthcare. Benchmarking System 1 and System 2 models, advocating APIs over large, heavy open-source models, and weighing the climate impact.</p>
+    <p class="out"><b>OUTPUT</b>An expert consensus statement and an open benchmark.</p>
+   </div>
+
+   <div class="tk">
+    <div class="hd"><svg class="il" viewBox="0 0 46 46"><circle cx="23" cy="23" r="23" fill="#fff"/><path d="M12 12h18a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H19l-5 4v-4h-2a3 3 0 0 1-3-3V15a3 3 0 0 1 3-3z" fill="#0149AB"/><g stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M14 17h14M14 21h10"/></g><rect x="27" y="27" width="10" height="9" rx="4.5" fill="none" stroke="#2B6FE0" stroke-width="2"/></svg>
+    <div><div class="no">TRACK 05</div><h3>NLP for health &amp; medico-legal work</h3></div></div>
+    <p>Expert consensus and benchmarking of NLP tools where healthcare meets medico-legal work: autopsy writing, patient communication and documentation. Building a wearable or tool on AWS Bedrock for AI-assisted documentation.</p>
+    <p class="out"><b>OUTPUT</b>A working documentation tool and an evaluation report.</p>
+   </div>
+
+   <div class="tk">
+    <div class="hd"><svg class="il" viewBox="0 0 46 46"><circle cx="23" cy="23" r="23" fill="#fff"/><circle cx="20" cy="21" r="8" fill="none" stroke="#0149AB" stroke-width="2.4"/><path d="M26 27l7 7" stroke="#0149AB" stroke-width="3" stroke-linecap="round"/><path d="M20 17v8M16 21h8" stroke="#2B6FE0" stroke-width="2" stroke-linecap="round"/></svg>
+    <div><div class="no">TRACK 06</div><h3>Hospital immersion</h3></div></div>
+    <p>Visiting private hospitals including KMCT and BMH, and an end-to-end understanding of the public healthcare system and the gaps in private care. An immersive workshop inside a private hospital, building for hospitals.</p>
+    <p class="out"><b>OUTPUT</b>A list of real needs from inside hospitals, feeding every build track.</p>
+   </div>
+
+   <div class="tk">
+    <div class="hd"><svg class="il" viewBox="0 0 46 46"><circle cx="23" cy="23" r="23" fill="#fff"/><rect x="15" y="27" width="16" height="6" rx="1.5" fill="#D6E4FB"/><path d="M17 27v-6h12v6" fill="none" stroke="#0149AB" stroke-width="2" stroke-linejoin="round"/><circle cx="23" cy="15" r="4" fill="#0149AB"/><g stroke="#2B6FE0" stroke-width="1.8" stroke-linecap="round"><path d="M13 13l-2-2M33 13l2-2M23 8V6"/></g></svg>
+    <div><div class="no">TRACK 07</div><h3>Kerala Health Innovators Summit</h3></div></div>
+    <p>A closed February event at TinkerHub, in the spirit of Bangalore's health community summits. Key opinion leaders and CEOs; innovators from across Kerala pitch their healthcare ideas.</p>
+    <p class="out"><b>OUTPUT</b>A shortlist of ideas with named mentors and partners.</p>
+   </div>
+
+  </div>
+ </div>
+
+ <div class="foot z"><span class="mono">2027 plan · Internal</span><span class="mono">2 / 4</span></div>
+</section>
+
+<!-- ================= PAGE 3: ZONES + INFRASTRUCTURE ================= -->
+<section class="page p3">
+ <div class="bub soft" style="width:240px;height:240px;right:-110px;top:-110px"></div>
+ <div class="bub ring" style="width:90px;height:90px;left:-30px;top:330px"></div>
+ <div class="bub soft" style="width:180px;height:180px;left:-90px;bottom:-80px"></div>
+
+ <div class="top z"><div class="logos"><img class="m" src="../../medinn-logo.png" alt="Medinn" style="height:22px"></div><span class="mono tag">Zones · Tracks 8–10</span></div>
+
+ <div class="sec z" style="margin-top:5mm">
+  <h2 style="font-size:23px"><span class="dot"></span>Zonal Health Hacks with KUHS</h2>
+  <p class="lead" style="margin-bottom:9px;color:var(--mut)">Like the Arts Fest: <b>every zone holds its own Health Hack</b>, and the best teams from each meet at a state finale.</p>
+  <div class="zchain"><div class="zl">
+    <div class="zr"><div class="b">N</div><div><h3>North Zone</h3><p>Kasaragod, Kannur, Wayanad, Kozhikode, Malappuram</p></div></div>
+    <div class="zr"><div class="b">C</div><div><h3>Central Zone</h3><p>Palakkad, Thrissur, Ernakulam, Idukki</p></div></div>
+    <div class="zr"><div class="b">S</div><div><h3>South Zone</h3><p>Kottayam, Alappuzha, Pathanamthitta, Kollam, Thiruvananthapuram</p></div></div>
+    <div class="zr fin"><div class="b">★</div><div><h3>State finale</h3><p>Top teams from all three zones, with KUHS. Winners go straight into the validation channel and the angel pitch.</p></div></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="sec z">
+  <h2 style="font-size:23px"><span class="dot"></span>The infrastructure</h2>
+  <div class="infra">
+   <div class="ic">
+    <div class="no">TRACK 08 · ALWAYS ON, JAN–JUN</div>
+    <h3>Open validation channel</h3>
+    <p>An open channel for validating ideas and prototypes, taking innovators to higher technology readiness levels with the <b>doctors network of Calicut</b>, and a pipeline to pitch to the <b>doctors angel network of Kerala</b>.</p>
+    <div class="steps"><span>Intake</span><span>Monthly triage</span><span>Doctors' validation</span><span>TRL stage gates</span><span>Angel pitch</span></div>
+   </div>
+   <div class="ic">
+    <div class="no">TRACK 09 · ALWAYS ON</div>
+    <h3>Pilot, build and produce</h3>
+    <ol>
+     <li><b>Pilot:</b> a direct channel with researchers and alumni of GMC Kozhikode and Kozhikode hospitals.</li>
+     <li><b>Build:</b> medical devices and SaaS co-developed with TinkerHub and IEDC CMC.</li>
+     <li><b>Produce:</b> open-source devices for the people of Kerala, taken up by those with the means of production.</li>
+    </ol>
+   </div>
+  </div>
+  <div class="collab" style="margin-top:9px">
+   <div class="no mono" style="color:var(--blue);font-size:7.6px">TRACK 10 · COLLABORATIONS</div>
+   <h3 style="font-size:14px;margin-top:2px">Collaborative projects with</h3>
+   <div class="cg">
+    <div><h4>Clinical</h4><p>Baby Memorial Hospital · KMCT Medical College · GMC Kozhikode</p></div>
+    <div><h4>Research</h4><p>Koita Centre for Digital Health, Ashoka · IIT Madras · NIT Calicut</p></div>
+    <div><h4>MedTech &amp; incubation</h4><p>Kerala Medical Technology Consortium · IPTIF · IIM Kozhikode</p></div>
+    <div><h4>AI</h4><p>Anthropic (Claude) · Anthropic for Health · OpenAI</p></div>
+    <div><h4>Open source</h4><p>Open Healthcare Network</p></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="foot z"><span class="mono">2027 plan · Internal</span><span class="mono">3 / 4</span></div>
+</section>
+
+<!-- ================= PAGE 4: TIMELINE ================= -->
+<section class="page p4">
+ <div class="bub soft" style="width:260px;height:260px;left:-130px;top:-130px"></div>
+ <div class="bub soft" style="width:200px;height:200px;right:-100px;bottom:-90px"></div>
+
+ <div class="top z"><div class="logos"><img class="m" src="../../medinn-logo.png" alt="Medinn" style="height:22px"></div><span class="mono tag">Timeline</span></div>
+
+ <div class="sec z" style="margin-top:5mm">
+  <h2 style="font-size:23px"><span class="dot"></span>2027, month by month</h2>
+  <div class="yr">
+   <div class="half">
+    <div class="hh">January – June</div>
+    <div class="mo key"><div class="m">Jan</div><div class="ev"><div><b>Health Hack at the Kerala Science Congress</b>, Devagiri, Kozhikode<span class="t">T1</span></div><div>Open validation channel opens<span class="t">T8</span></div></div></div>
+    <div class="mo key"><div class="m">Feb</div><div class="ev"><div><b>Kerala Health Innovators Summit</b>, TinkerHub<span class="t">T7</span></div><div>Health Hack teams pitch at the summit<span class="t">T1</span></div></div></div>
+    <div class="mo"><div class="m">Mar</div><div class="ev"><div><b>Hospital immersion, cohort 1</b>: BMH, KMCT, GMC Kozhikode<span class="t">T6</span></div><div>Health Hack white paper to the District Collector, Kozhikode<span class="t">T1</span></div></div></div>
+    <div class="mo"><div class="m">Apr</div><div class="ev"><div><b>Device teardown and redesign sprint</b><span class="t">T3</span></div><div>Design for care spaces studio<span class="t">T2</span></div></div></div>
+    <div class="mo"><div class="m">May</div><div class="ev"><div><b>Medical AI consensus roundtable</b> and benchmark sprint<span class="t">T4</span></div><div>NLP and medico-legal build programme begins<span class="t">T5</span></div></div></div>
+    <div class="mo key"><div class="m">Jun</div><div class="ev"><div><b>Angel network pitch day</b><span class="t">T8</span></div><div>First pilots begin in Kozhikode hospitals<span class="t">T9</span></div><div>Six-month review</div></div></div>
+   </div>
+   <div class="half">
+    <div class="hh">July – December</div>
+    <div class="mo key"><div class="m">Jul</div><div class="ev"><div><b>Zonal Health Hack: North Zone</b>, with KUHS<span class="t">T1</span></div><div>Hospital immersion, cohort 2<span class="t">T6</span></div></div></div>
+    <div class="mo key"><div class="m">Aug</div><div class="ev"><div><b>Zonal Health Hack: Central Zone</b><span class="t">T1</span></div><div>AWS Bedrock documentation tool in pilot<span class="t">T5</span></div></div></div>
+    <div class="mo key"><div class="m">Sep</div><div class="ev"><div><b>Zonal Health Hack: South Zone</b><span class="t">T1</span></div><div>Medical AI consensus statement published<span class="t">T4</span></div></div></div>
+    <div class="mo key"><div class="m">Oct</div><div class="ev"><div><b>State finale</b>, with KUHS<span class="t">T1</span></div><div>Design and patent filings from the device track<span class="t">T3</span></div></div></div>
+    <div class="mo"><div class="m">Nov</div><div class="ev"><div><b>Open-source devices</b> to manufacturers<span class="t">T9</span></div><div>Care-space redesigns presented to hospitals<span class="t">T2</span></div></div></div>
+    <div class="mo"><div class="m">Dec</div><div class="ev"><div><b>2027 demo day and year report</b><span class="t">ALL</span></div><div>Plan for 2028</div></div></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="always z">
+  <div class="bub" style="width:130px;height:130px;right:-30px;top:-60px;background:rgba(255,255,255,.08)"></div>
+  <div class="k">RUNNING ALL YEAR</div>
+  <div class="mlab"><span></span><div class="ms"><span>J</span><span>F</span><span>M</span><span>A</span><span>M</span><span>J</span><span>J</span><span>A</span><span>S</span><span>O</span><span>N</span><span>D</span></div></div>
+  <div class="bar"><h3>T8 · Validation channel</h3><div class="tr"><i style="left:0;width:50%"></i></div></div>
+  <div class="bar"><h3>T9 · Pilot, build, produce</h3><div class="tr"><i style="left:0;width:100%"></i></div></div>
+  <div class="bar"><h3>T10 · Collaborations</h3><div class="tr"><i style="left:0;width:100%"></i></div></div>
+ </div>
+
+ 
+ <div class="sec z">
+  <h2><span class="dot"></span>By December 2027</h2>
+  <div class="dec">
+   <div><b>A Health Hack playbook</b> that any college can run</div>
+   <div><b>Five Health Hacks</b>: the Congress edition, three zones and a state finale</div>
+   <div><b>White papers</b> presented to the District Collector</div>
+   <div><b>A medical AI consensus</b> and an open benchmark</div>
+   <div><b>A documentation tool</b> on AWS Bedrock, evaluated and piloted</div>
+   <div><b>Design and patent filings</b> on rethought devices</div>
+   <div><b>Ideas pitched</b> to the doctors angel network</div>
+   <div><b>Pilots running</b> in Kozhikode hospitals</div>
+   <div><b>Open-source devices</b> in the hands of manufacturers</div>
+  </div>
+ </div>
+ <div class="foot z"><span><b>Dr. Sidharth Narayanan</b> · Medinn · <b>+91 94005 13128</b> · medinnnetworking@gmail.com · medinn.in</span><span class="mono">4 / 4</span></div>
+</section>
+
+</body>
+</html>
