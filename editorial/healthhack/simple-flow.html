@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Health Hack: How it works</title>
+<style>
+@font-face{font-family:'Bricolage';src:url(../../bricolage.woff2) format('woff2');font-weight:200 800}
+@font-face{font-family:'Geist';src:url(../../geist.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:'Geist Mono';src:url(../../geist-mono.woff2) format('woff2');font-weight:100 900}
+@page{size:A4;margin:0}
+:root{--blue:#0149AB;--sky:#EAF1FD;--sky2:#D6E4FB;--ink:#0B1630;--mut:#4F5C78;--hd:'Bricolage',Arial,sans-serif;--bd:'Geist',Arial,sans-serif;--mono:'Geist Mono',monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#E8ECF3}
+body{font-family:var(--bd);color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;background:#fff;position:relative;overflow:hidden;padding:13mm 15mm 11mm;margin:0 auto;display:flex;flex-direction:column}
+@media print{html,body{background:#fff}}
+.bub{position:absolute;border-radius:50%}
+.soft{background:radial-gradient(circle at 35% 30%,#F4F8FF,var(--sky2))}
+.ring{border:2px solid var(--sky2)}
+.solid{background:radial-gradient(circle at 32% 30%,#3D82F0,var(--blue) 70%)}
+.z{position:relative;z-index:2}
+.top{display:flex;align-items:center;gap:12px}
+.top img{height:32px}.top .c{height:32px;width:32px}
+.top .x{font-family:var(--mono);color:var(--mut);font-size:12px}
+.kick{font-family:var(--mono);text-transform:uppercase;letter-spacing:.12em;font-size:11px;color:var(--blue);margin-top:9mm}
+h1{font-family:var(--hd);font-weight:700;font-size:84px;letter-spacing:-.045em;line-height:.95;margin-top:8px}
+h1 span{color:var(--blue)}
+.what{font-family:var(--hd);font-size:25px;line-height:1.2;letter-spacing:-.02em;font-weight:500;margin-top:14px;max-width:600px}
+.what b{color:var(--blue);font-weight:650}
+
+.flow{margin-top:9mm;position:relative}
+.flow:before{content:"";position:absolute;left:27px;top:30px;bottom:30px;border-left:3px dotted var(--sky2)}
+.step{display:grid;grid-template-columns:56px 1fr;gap:18px;align-items:center;margin-bottom:12px}
+.n{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-family:var(--hd);font-weight:700;font-size:24px;color:#fff;background:radial-gradient(circle at 32% 30%,#3D82F0,var(--blue) 70%);box-shadow:0 0 0 6px #fff;position:relative}
+.step .t{font-family:var(--mono);text-transform:uppercase;letter-spacing:.12em;font-size:11px;color:var(--blue)}
+.step h2{font-family:var(--hd);font-size:27px;letter-spacing:-.03em;line-height:1.05;font-weight:650;margin-top:2px}
+.step p{font-size:16px;color:var(--mut);line-height:1.35;margin-top:3px}
+.doms{display:flex;gap:8px;margin-top:7px;flex-wrap:wrap}
+.doms span{background:var(--sky);color:var(--blue);font-weight:600;font-size:14px;padding:6px 13px;border-radius:99px}
+
+.end{margin-top:6px;background:linear-gradient(100deg,var(--blue),#0A5BD0);color:#fff;border-radius:22px;padding:18px 22px;position:relative;overflow:hidden}
+.end .t{font-family:var(--mono);text-transform:uppercase;letter-spacing:.12em;font-size:11px;opacity:.75}
+.chain{display:flex;align-items:center;gap:10px;margin-top:8px;flex-wrap:nowrap}
+.chain b{font-family:var(--hd);font-size:21px;letter-spacing:-.02em;font-weight:650;white-space:nowrap}
+.chain i{font-style:normal;opacity:.6;font-size:20px}
+.end p{font-size:14.5px;opacity:.85;margin-top:8px}
+
+.foot{margin-top:auto;padding-top:9px;border-top:1px solid #D9E2F2;display:flex;justify-content:space-between;font-size:12.5px;color:var(--mut)}
+.foot b{color:var(--ink)}
+</style>
+</head>
+<body>
+<section class="page">
+ <div class="bub soft" style="width:340px;height:340px;right:-130px;top:-120px"></div>
+ <div class="bub ring" style="width:130px;height:130px;right:140px;top:-60px"></div>
+ <div class="bub solid" style="width:14px;height:14px;right:60mm;top:52mm"></div>
+ <div class="bub solid" style="width:8px;height:8px;right:55mm;top:57mm"></div>
+ <div class="bub soft" style="width:220px;height:220px;right:-100px;top:420px;opacity:.8"></div>
+ <div class="bub soft" style="width:160px;height:160px;left:-90px;bottom:-60px"></div>
+
+ <div class="top z">
+  <img src="../../medinn-logo.png" alt="Medinn"><span class="x">×</span>
+  <img class="c" src="img/tinkerhub.png" alt="TinkerHub Foundation"><img class="c" src="img/iedc.png" alt="IEDC CMC">
+ </div>
+
+ <div class="kick z">39th Kerala Science Congress · Kozhikode · Jan 2027</div>
+ <h1 class="z">Health <span>Hack</span></h1>
+ <p class="what z">One night where <b>doctors, scientists and makers</b> sit together, pick a real health problem, and <b>build a solution by morning.</b></p>
+
+ <div class="flow z">
+  <div class="step"><div class="n">1</div><div><div class="t">The people</div><h2>50 people from three worlds</h2><p>Health and medicine, core sciences, and makers (engineers, developers, designers).</p></div></div>
+  <div class="step"><div class="n">2</div><div><div class="t">6 PM</div><h2>Listen</h2><p>Short micro sessions on what isn't working for the public in health care.</p></div></div>
+  <div class="step"><div class="n">3</div><div><div class="t">Next 2 hours</div><h2>Talk and team up</h2><p>Open conversations across disciplines, ending in 10 teams of 5.</p></div></div>
+  <div class="step"><div class="n">4</div><div><div class="t">Choose</div><h2>Pick a problem</h2>
+   <div class="doms"><span>Public perception of care</span><span>Child growth</span><span>Health education</span><span>Viral illness</span></div></div></div>
+  <div class="step"><div class="n">5</div><div><div class="t">Overnight</div><h2>Build it</h2><p>A prototype, a model or a simulation, with tools and mentors ready.</p></div></div>
+  <div class="step"><div class="n">6</div><div><div class="t">Morning</div><h2>Show it</h2><p>Every team presents what it made and what it learned.</p></div></div>
+ </div>
+
+ <div class="end z">
+  <div class="bub" style="width:150px;height:150px;right:-40px;top:-60px;background:rgba(255,255,255,.09)"></div>
+  <div class="t">And then</div>
+  <div class="chain"><b>White paper</b><i>→</i><b>District Collector</b><i>→</i><b>Pilots</b><i>→</i><b>Startups</b></div>
+  <p>The best solutions are tested in Kozhikode's public health system, and teams can keep building.</p>
+ </div>
+
+ <div class="foot z"><span>Curated by <b>Dr. Sidharth Narayanan</b> with TinkerHub Foundation and IEDC CMC</span><span>medinn.in</span></div>
+</section>
+</body>
+</html>

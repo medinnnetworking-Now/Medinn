@@ -1,9 +1,10 @@
 const { chromium } = require('playwright');
 const path = require('path');
+const SRC=process.argv[2]||'concept-note.html', OUT=process.argv[3]||'health-hack-concept-note.pdf';
 (async () => {
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 794, height: 1123 }, deviceScaleFactor: 1 });
-  await p.goto('file://' + path.resolve(__dirname, 'concept-note.html'));
+  await p.goto('file://' + path.resolve(__dirname, SRC));
   await p.evaluate(() => document.fonts.ready);
   // overflow check: content must not spill past the footer of each page
   const r = await p.evaluate(() => [...document.querySelectorAll('.page')].map(pg => {
@@ -13,6 +14,6 @@ const path = require('path');
   }));
   console.log(JSON.stringify(r));
   await p.emulateMedia({ media: 'print' });
-  await p.pdf({ path: path.resolve(__dirname, 'health-hack-concept-note.pdf'), preferCSSPageSize: true, printBackground: true });
+  await p.pdf({ path: path.resolve(__dirname, OUT), preferCSSPageSize: true, printBackground: true });
   await b.close();
 })();
