@@ -132,12 +132,12 @@ h2 .dot{width:9px;height:9px;border-radius:50%;background:var(--blue);flex:none}
 /* fill overrides */
 .p1 .sec{margin-top:8.5mm}
 .p1 .fc p,.p1 .pc p{font-size:9.8px}.p1 .fc h3,.p1 .pc h3{font-size:13px}
-.p2 .tracks{gap:11px}
-.p2 .tk{padding:15px 15px 14px}
-.p2 .tk h3{font-size:16.5px}
-.p2 .tk p{font-size:11px;line-height:1.45}
+.p2 .tracks{gap:8px}
+.p2 .tk{padding:11px 14px 11px}
+.p2 .tk h3{font-size:15.5px}
+.p2 .tk p{font-size:10.5px;line-height:1.42}
 .p2 .tk .out{font-size:10.2px;margin-top:7px}
-.p2 .tk svg.il{width:54px;height:54px}
+.p2 .tk svg.il{width:46px;height:46px}
 .p2 .chips span{font-size:10px;padding:4px 10px}
 .p3 .zl{gap:10px}
 .p3 .zr{padding:12px 14px;grid-template-columns:54px 1fr;gap:14px}
@@ -148,18 +148,18 @@ h2 .dot{width:9px;height:9px;border-radius:50%;background:var(--blue);flex:none}
 .p3 .ic{padding:14px 15px}.p3 .ic h3{font-size:16px}.p3 .ic p,.p3 .ic ol{font-size:10.6px}
 .p3 .steps span{font-size:9.6px;padding:4px 10px}
 .p3 .collab{padding:14px 15px}.p3 .cg p{font-size:10.4px}.p3 .cg h4{font-size:8px}.p3 .collab h3{font-size:16px!important}
-.p4 .mo{grid-template-columns:52px 1fr;padding:11px 0}
+.p4 .mo{grid-template-columns:52px 1fr;padding:7px 0}
 .p4 .mo .m{font-size:20px}
 .p4 .mo .ev{font-size:11px}
-.p4 .mo.key{padding:11px 10px;margin:3px -10px}
+.p4 .mo.key{padding:7px 10px;margin:2px -10px}
 .p4 .t{font-size:7.8px}
-.p4 .always{padding:16px 18px}
-.p4 .bar{margin-top:10px}.p4 .bar h3{font-size:13px}.p4 .bar .tr{height:20px}
+.p4 .always{padding:13px 18px;margin-top:5mm}
+.p4 .bar{margin-top:7px}.p4 .bar h3{font-size:13px}.p4 .bar .tr{height:20px}
 .mlab{display:grid;grid-template-columns:150px 1fr;gap:10px}
 .mlab .ms{display:grid;grid-template-columns:repeat(12,1fr);text-align:center}
-.dec{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.dec div{background:var(--sky);border-radius:13px;padding:10px 12px 10px 30px;font-size:10.6px;line-height:1.4;position:relative}
-.dec div:before{content:"";position:absolute;left:11px;top:13px;width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#3D82F0,var(--blue) 70%)}
+.dec{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.dec div{background:var(--sky);border-radius:13px;padding:8px 9px 8px 25px;font-size:9.8px;line-height:1.4;position:relative}
+.dec div:before{content:"";position:absolute;left:9px;top:11px;width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#3D82F0,var(--blue) 70%)}
 .dec b{color:var(--blue);font-weight:650}
 </style>
 </head>
@@ -220,7 +220,7 @@ h2 .dot{width:9px;height:9px;border-radius:50%;background:var(--blue);flex:none}
 
  <div class="sec z">
   <div class="stats">
-   <div class="stat"><b>10</b><span>tracks of work</span></div>
+   <div class="stat"><b>11</b><span>tracks of work</span></div>
    <div class="stat"><b>3</b><span>zones across Kerala, with KUHS</span></div>
    <div class="stat"><b>12</b><span>months, January to December</span></div>
    <div class="stat"><b>1</b><span>pipeline from idea to production</span></div>
@@ -256,7 +256,7 @@ h2 .dot{width:9px;height:9px;border-radius:50%;background:var(--blue);flex:none}
  <div class="bub soft" style="width:260px;height:260px;left:-130px;top:-130px"></div>
  <div class="bub soft" style="width:200px;height:200px;right:-100px;bottom:-90px"></div>
 
- <div class="top z"><div class="logos"><img class="m" src="../../medinn-logo.png" alt="Medinn" style="height:22px"></div><span class="mono tag">Tracks 1–7 · Events</span></div>
+ <div class="top z"><div class="logos"><img class="m" src="../../medinn-logo.png" alt="Medinn" style="height:22px"></div><span class="mono tag">Tracks 1–7, 11 · Events</span></div>
 
  <div class="sec z" style="margin-top:5mm">
   <h2 style="font-size:23px"><span class="dot"></span>The events</h2>
@@ -320,7 +320,20 @@ h2 .dot{width:9px;height:9px;border-radius:50%;background:var(--blue);flex:none}
     <p class="out"><b>OUTPUT</b>A shortlist of ideas with named mentors and partners.</p>
    </div>
 
-  </div>
+  
+   <div class="tk" style="grid-column:1/-1">
+    <div class="wgrid">
+     <div>
+      <div class="hd"><svg class="il" viewBox="0 0 46 46"><circle cx="23" cy="23" r="23" fill="#fff"/><g fill="none" stroke="#0149AB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M27 12a6 6 0 0 0-7.5 7.6L11 28l3 3 8.4-8.5A6 6 0 0 0 30 15l-3.6 3.6-3-3z"/></g><circle cx="33" cy="32" r="5" fill="#2B6FE0"/><path d="M33 29.5v5M30.5 32h5" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <div><div class="no">TRACK 11</div><h3>Medical Repair Cafés</h3></div></div>
+      <p>Building on India's first medical Repair Café, a regular series to <b>repair and learn</b>. Taking devices apart and fixing them shows why they fail. With biomedical engineering students and firms, the Biomedical wing of GMC Kozhikode, BMH Kozhikode and the upcoming medical devices museum with Dr. Sreejayan, this becomes the bedrock for <b>indigenous biomedical device design and new patents</b>.</p>
+     </div>
+     <div>
+      <p class="out" style="margin-top:0"><b>OUTPUT</b>A report to the public health authorities on why medical devices fail in care settings and how to care for them better. A biomedical pharmacopoeia of sorts: a device care manual and support system, with Blesson and team. Designs and patents from what we learn.</p>
+     </div>
+    </div>
+   </div>
+</div>
  </div>
 
  <div class="foot z"><span class="mono">2027 plan · Internal</span><span class="mono">2 / 4</span></div>
@@ -396,18 +409,18 @@ h2 .dot{width:9px;height:9px;border-radius:50%;background:var(--blue);flex:none}
     <div class="mo key"><div class="m">Jan</div><div class="ev"><div><b>Health Hack at the Kerala Science Congress</b>, Devagiri, Kozhikode<span class="t">T1</span></div><div>Open validation channel opens<span class="t">T8</span></div></div></div>
     <div class="mo key"><div class="m">Feb</div><div class="ev"><div><b>Kerala Health Innovators Summit</b>, TinkerHub<span class="t">T7</span></div><div>Health Hack teams pitch at the summit<span class="t">T1</span></div></div></div>
     <div class="mo"><div class="m">Mar</div><div class="ev"><div><b>Hospital immersion, cohort 1</b>: BMH, KMCT, GMC Kozhikode<span class="t">T6</span></div><div>Health Hack white paper to the District Collector, Kozhikode<span class="t">T1</span></div></div></div>
-    <div class="mo"><div class="m">Apr</div><div class="ev"><div><b>Device teardown and redesign sprint</b><span class="t">T3</span></div><div>Design for care spaces studio<span class="t">T2</span></div></div></div>
+    <div class="mo"><div class="m">Apr</div><div class="ev"><div><b>Device teardown and redesign sprint</b><span class="t">T3</span></div><div>Design for care spaces studio<span class="t">T2</span></div><div>Medical Repair Café<span class="t">T11</span></div></div></div>
     <div class="mo"><div class="m">May</div><div class="ev"><div><b>Medical AI consensus roundtable</b> and benchmark sprint<span class="t">T4</span></div><div>NLP and medico-legal build programme begins<span class="t">T5</span></div></div></div>
-    <div class="mo key"><div class="m">Jun</div><div class="ev"><div><b>Angel network pitch day</b><span class="t">T8</span></div><div>First pilots begin in Kozhikode hospitals<span class="t">T9</span></div><div>Six-month review</div></div></div>
+    <div class="mo key"><div class="m">Jun</div><div class="ev"><div><b>Angel network pitch day</b><span class="t">T8</span></div><div>First pilots begin in Kozhikode hospitals<span class="t">T9</span></div><div>Report to health authorities: why devices fail<span class="t">T11</span></div><div>Six-month review</div></div></div>
    </div>
    <div class="half">
     <div class="hh">July – December</div>
     <div class="mo key"><div class="m">Jul</div><div class="ev"><div><b>Zonal Health Hack: North Zone</b>, with KUHS<span class="t">T1</span></div><div>Hospital immersion, cohort 2<span class="t">T6</span></div></div></div>
-    <div class="mo key"><div class="m">Aug</div><div class="ev"><div><b>Zonal Health Hack: Central Zone</b><span class="t">T1</span></div><div>AWS Bedrock documentation tool in pilot<span class="t">T5</span></div></div></div>
+    <div class="mo key"><div class="m">Aug</div><div class="ev"><div><b>Zonal Health Hack: Central Zone</b><span class="t">T1</span></div><div>AWS Bedrock documentation tool in pilot<span class="t">T5</span></div><div>Medical Repair Café<span class="t">T11</span></div></div></div>
     <div class="mo key"><div class="m">Sep</div><div class="ev"><div><b>Zonal Health Hack: South Zone</b><span class="t">T1</span></div><div>Medical AI consensus statement published<span class="t">T4</span></div></div></div>
     <div class="mo key"><div class="m">Oct</div><div class="ev"><div><b>State finale</b>, with KUHS<span class="t">T1</span></div><div>Design and patent filings from the device track<span class="t">T3</span></div></div></div>
     <div class="mo"><div class="m">Nov</div><div class="ev"><div><b>Open-source devices</b> to manufacturers<span class="t">T9</span></div><div>Care-space redesigns presented to hospitals<span class="t">T2</span></div></div></div>
-    <div class="mo"><div class="m">Dec</div><div class="ev"><div><b>2027 demo day and year report</b><span class="t">ALL</span></div><div>Plan for 2028</div></div></div>
+    <div class="mo"><div class="m">Dec</div><div class="ev"><div><b>2027 demo day and year report</b><span class="t">ALL</span></div><div>Device care manual, first edition<span class="t">T11</span></div><div>Plan for 2028</div></div></div>
    </div>
   </div>
  </div>
@@ -419,6 +432,7 @@ h2 .dot{width:9px;height:9px;border-radius:50%;background:var(--blue);flex:none}
   <div class="bar"><h3>T8 · Validation channel</h3><div class="tr"><i style="left:0;width:50%"></i></div></div>
   <div class="bar"><h3>T9 · Pilot, build, produce</h3><div class="tr"><i style="left:0;width:100%"></i></div></div>
   <div class="bar"><h3>T10 · Collaborations</h3><div class="tr"><i style="left:0;width:100%"></i></div></div>
+  <div class="bar"><h3>T11 · Repair Cafés</h3><div class="tr"><i style="left:calc(3/12*100% + 1.5%);width:5.3%"></i><i style="left:calc(7/12*100% + 1.5%);width:5.3%"></i><i style="left:calc(11/12*100% + 1.5%);width:5.3%"></i></div></div>
  </div>
 
  
@@ -434,6 +448,7 @@ h2 .dot{width:9px;height:9px;border-radius:50%;background:var(--blue);flex:none}
    <div><b>Ideas pitched</b> to the doctors angel network</div>
    <div><b>Pilots running</b> in Kozhikode hospitals</div>
    <div><b>Open-source devices</b> in the hands of manufacturers</div>
+   <div><b>A device failure report</b> and care manual for public health</div>
   </div>
  </div>
  <div class="foot z"><span><b>Dr. Sidharth Narayanan</b> · Medinn · <b>+91 94005 13128</b> · medinnnetworking@gmail.com · medinn.in</span><span class="mono">4 / 4</span></div>
