@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Health Hack: Concept Note</title>
+<style>
+@font-face{font-family:'Bricolage';src:url(../../bricolage.woff2) format('woff2');font-weight:200 800}
+@font-face{font-family:'Geist';src:url(../../geist.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:'Geist Mono';src:url(../../geist-mono.woff2) format('woff2');font-weight:100 900}
+@page{size:A4;margin:0}
+:root{
+ --blue:#0149AB;--blue2:#2B6FE0;--sky:#EAF1FD;--sky2:#D6E4FB;--ink:#0B1630;--mut:#55627F;--line:#D9E2F2;
+ --hd:'Bricolage',Arial,sans-serif;--bd:'Geist',Arial,sans-serif;--mono:'Geist Mono',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#E8ECF3}
+body{font-family:var(--bd);color:var(--ink);font-size:10.4px;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;background:#fff;position:relative;overflow:hidden;padding:13mm 14mm 11mm;margin:0 auto 10mm;display:flex;flex-direction:column}
+@media print{html,body{background:#fff}.page{margin:0;page-break-after:always}}
+h1,h2,h3{font-family:var(--hd);letter-spacing:-.03em;line-height:1.02;font-weight:650}
+.mono{font-family:var(--mono);text-transform:uppercase;letter-spacing:.12em;font-size:8px;font-weight:500}
+.bub{position:absolute;border-radius:50%;pointer-events:none}
+.b-solid{background:radial-gradient(circle at 32% 30%,#3D82F0,var(--blue) 70%)}
+.b-soft{background:radial-gradient(circle at 35% 30%,#F4F8FF,var(--sky2))}
+.b-ring{border:1.5px solid var(--sky2)}
+.z{position:relative;z-index:2}
+
+/* header */
+.top{display:flex;align-items:center;justify-content:space-between}
+.logos{display:flex;align-items:center;gap:12px}
+.logos .m{height:30px}
+.logos .p{height:30px;width:30px}
+.logos .x{color:var(--mut);font-family:var(--mono);font-size:10px}
+.tag{background:var(--sky);color:var(--blue);padding:5px 10px;border-radius:99px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 255px;gap:10px;margin-top:9mm;align-items:center}
+.kick{color:var(--blue);margin-bottom:10px}
+.hero h1{font-size:76px;color:var(--ink);font-weight:700;letter-spacing:-.045em}
+.hero h1 span{color:var(--blue)}
+.hero .lede{font-family:var(--hd);font-size:17.5px;line-height:1.25;letter-spacing:-.015em;margin-top:12px;max-width:440px;font-weight:500}
+.hero .lede b{color:var(--blue);font-weight:650}
+.cur{margin-top:14px;font-size:9.6px;color:var(--mut);max-width:420px}
+.cur b{color:var(--ink);font-weight:600}
+
+h2{font-size:19px;color:var(--ink);margin-bottom:6px;display:flex;align-items:center;gap:8px}
+h2 .dot{width:9px;height:9px;border-radius:50%;background:var(--blue);flex:none}
+.sec{margin-top:6.2mm}
+p+p{margin-top:5px}
+.lead{font-size:10.8px;max-width:none}
+.lead b{color:var(--blue);font-weight:600}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:6mm}
+.stat{background:var(--sky);border-radius:14px;padding:9px 12px;position:relative;overflow:hidden}
+.stat b{font-family:var(--hd);font-size:27px;color:var(--blue);letter-spacing:-.04em;display:block;line-height:1}
+.stat span{font-size:9.2px;color:var(--mut)}
+.stat:after{content:"";position:absolute;right:-12px;top:-12px;width:38px;height:38px;border-radius:50%;background:rgba(1,73,171,.08)}
+
+/* people */
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.card{border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:#fff}
+.card .ic{width:34px;height:34px;margin-bottom:5px}
+.card h3{font-size:12.5px;margin-bottom:3px}
+.card p{font-size:9.3px;color:var(--mut)}
+
+/* timeline */
+.tl{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative;margin-top:4px}
+.tl:before{content:"";position:absolute;left:10%;right:10%;top:17px;border-top:2px dashed var(--sky2)}
+.st{text-align:center;padding:0 5px;position:relative}
+.st .n{width:35px;height:35px;border-radius:50%;margin:0 auto 6px;display:grid;place-items:center;font-family:var(--hd);font-weight:700;font-size:14px;color:#fff;background:radial-gradient(circle at 32% 30%,#3D82F0,var(--blue) 70%);box-shadow:0 0 0 4px #fff}
+.st .t{font-family:var(--mono);font-size:7.6px;letter-spacing:.1em;color:var(--blue);text-transform:uppercase}
+.st h3{font-size:11.2px;margin:2px 0 2px}
+.st p{font-size:8.8px;color:var(--mut);line-height:1.4}
+
+/* pipeline */
+.pipe{display:flex;align-items:stretch;gap:0;margin-top:4px;background:linear-gradient(100deg,var(--blue),#0A5BD0);border-radius:16px;padding:12px 10px;color:#fff;position:relative;overflow:hidden}
+.pipe .s{flex:1;padding:0 8px;position:relative;z-index:2}
+.pipe .s+.s{border-left:1px solid rgba(255,255,255,.22)}
+.pipe .s .k{font-family:var(--mono);font-size:7.4px;letter-spacing:.12em;opacity:.7}
+.pipe .s h3{font-size:12px;margin:3px 0 2px;color:#fff}
+.pipe .s p{font-size:8.6px;opacity:.85;line-height:1.38}
+
+/* page 2 */
+.dom{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.d{border-radius:16px;padding:12px 13px 11px;background:var(--sky);position:relative;overflow:hidden}
+.d .hd{display:flex;gap:10px;align-items:center;margin-bottom:6px}
+.d svg.il{width:58px;height:58px;flex:none}
+.d .no{font-family:var(--mono);font-size:7.6px;letter-spacing:.12em;color:var(--blue)}
+.d h3{font-size:15px;line-height:1.05}
+.d .sub{font-size:8.8px;color:var(--mut);margin-top:2px}
+.d ul{list-style:none;margin-top:3px}
+.d li{font-size:9.5px;padding-left:15px;position:relative;margin-top:4px;line-height:1.38}
+.d li:before{content:"";position:absolute;left:1px;top:4px;width:7px;height:7px;border-radius:50%;border:1.6px solid var(--blue)}
+.d:after{content:"";position:absolute;width:70px;height:70px;border-radius:50%;right:-22px;bottom:-26px;background:rgba(1,73,171,.07)}
+.note{font-size:9px;color:var(--mut);margin-top:6px}
+
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.dl{border:1px solid var(--line);border-radius:13px;padding:9px 10px}
+.dl .ic{width:26px;height:26px;margin-bottom:4px}
+.dl h3{font-size:11.5px}
+.dl p{font-size:8.8px;color:var(--mut);margin-top:2px;line-height:1.38}
+
+.after{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:9px}
+.af{border-radius:14px;padding:11px 12px;border:1px solid var(--line);position:relative}
+.af.hi{background:var(--blue);color:#fff;border-color:var(--blue)}
+.af.hi p,.af.hi li{color:rgba(255,255,255,.88)}
+.af .k{font-family:var(--mono);font-size:7.4px;letter-spacing:.12em;color:var(--blue);text-transform:uppercase}
+.af.hi .k{color:#BFD3FF}
+.af h3{font-size:13px;margin:3px 0 4px}
+.af p{font-size:9px;color:var(--mut);line-height:1.42}
+.af ol{margin:3px 0 0 13px;font-size:8.8px;line-height:1.42}
+
+.bottom{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.pr{display:grid;grid-template-columns:1fr 1fr;gap:5px 12px}
+.pr div{font-size:9px;color:var(--mut);padding-left:14px;position:relative;line-height:1.4}
+.pr div b{color:var(--ink);font-weight:600}
+.pr div:before{content:"";position:absolute;left:0;top:3px;width:7px;height:7px;border-radius:50%;background:var(--blue)}
+.tr{background:var(--sky);border-radius:14px;padding:10px 12px}
+.tr p{font-size:9px;color:var(--ink);line-height:1.42}
+.tr p+p{margin-top:4px}
+.tr b{color:var(--blue)}
+
+.foot{margin-top:auto;padding-top:7px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;color:var(--mut)}
+.foot b{color:var(--ink);font-family:var(--bd);text-transform:none;letter-spacing:0;font-size:9.4px;font-weight:600}
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 ============ -->
+<section class="page">
+ <div class="bub b-soft" style="width:330px;height:330px;right:-120px;top:-110px"></div>
+ <div class="bub b-ring" style="width:120px;height:120px;right:150px;top:-50px"></div>
+ <div class="bub b-soft" style="width:150px;height:150px;left:-70px;bottom:250px;opacity:.7"></div>
+
+ <div class="top z">
+  <div class="logos">
+   <img class="m" src="../../medinn-logo.png" alt="Medinn">
+   <span class="x">×</span>
+   <img class="p" src="img/tinkerhub.png" alt="TinkerHub Foundation">
+   <img class="p" src="img/iedc.png" alt="IEDC CMC">
+  </div>
+  <span class="mono tag">Concept note</span>
+ </div>
+
+ <div class="hero z">
+  <div>
+   <div class="mono kick">39th Kerala Science Congress · 28–31 Jan 2027 · Devagiri, Kozhikode</div>
+   <h1>Health <span>Hack</span></h1>
+   <p class="lede">One night. Fifty minds. Real health problems turned into <b>startups, products and solutions that work.</b></p>
+   <p class="cur">Curated by <b>Dr. Sidharth Narayanan</b> (House Surgeon, GMC Kozhikode) with <b>TinkerHub Foundation</b>, a makers community of engineers and designers, and <b>IEDC CMC</b>, the Innovation &amp; Entrepreneurship Development Centre of Government Medical College, Kozhikode.</p>
+  </div>
+  <!-- hero illustration: disciplines orbiting a shared health problem -->
+  <svg viewBox="0 0 260 260" width="255" height="255" aria-hidden="true">
+   <defs>
+    <radialGradient id="g1" cx="35%" cy="30%"><stop offset="0" stop-color="#3D82F0"/><stop offset=".75" stop-color="#0149AB"/></radialGradient>
+    <radialGradient id="g2" cx="35%" cy="30%"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#D6E4FB"/></radialGradient>
+   </defs>
+   <circle cx="130" cy="130" r="104" fill="none" stroke="#D6E4FB" stroke-width="1.5" stroke-dasharray="3 5"/>
+   <g stroke="#B9CEF3" stroke-width="1.5"><line x1="130" y1="130" x2="130" y2="30"/><line x1="130" y1="130" x2="228" y2="140"/><line x1="130" y1="130" x2="52" y2="200"/><line x1="130" y1="130" x2="40" y2="78"/></g>
+   <circle cx="130" cy="130" r="54" fill="url(#g1)"/>
+   <path d="M95 132h14l7-16 10 30 9-22 6 8h20" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+   <!-- health: stethoscope -->
+   <circle cx="130" cy="30" r="25" fill="url(#g2)" stroke="#fff" stroke-width="3"/>
+   <g fill="none" stroke="#0149AB" stroke-width="2.2" stroke-linecap="round"><path d="M121 19v8a9 9 0 0 0 18 0v-8"/><path d="M130 36v4a7 7 0 0 0 14 0v-3"/><circle cx="144" cy="35" r="2.6"/></g>
+   <!-- science: flask -->
+   <circle cx="228" cy="140" r="25" fill="url(#g2)" stroke="#fff" stroke-width="3"/>
+   <g fill="none" stroke="#0149AB" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M223 127v10l-9 15a3 3 0 0 0 3 4h22a3 3 0 0 0 3-4l-9-15v-10"/><path d="M220 127h16"/><path d="M217 147h22"/></g>
+   <!-- makers: chip -->
+   <circle cx="52" cy="200" r="25" fill="url(#g2)" stroke="#fff" stroke-width="3"/>
+   <g fill="none" stroke="#0149AB" stroke-width="2.2" stroke-linecap="round"><rect x="42" y="190" width="20" height="20" rx="3"/><rect x="48" y="196" width="8" height="8" rx="1"/><path d="M47 186v4M57 186v4M47 210v4M57 210v4M38 195h4M38 205h4M62 195h4M62 205h4"/></g>
+   <!-- design: pencil + spark -->
+   <circle cx="40" cy="78" r="22" fill="url(#g2)" stroke="#fff" stroke-width="3"/>
+   <g fill="none" stroke="#0149AB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M31 87l3-9 13-13 6 6-13 13z"/><path d="M44 68l6 6"/></g>
+   <g fill="#0149AB"><circle cx="205" cy="62" r="6"/><circle cx="218" cy="50" r="3.5"/><circle cx="226" cy="64" r="2.2"/><circle cx="96" cy="228" r="4"/><circle cx="108" cy="238" r="2.4"/></g>
+  </svg>
+ </div>
+
+ <div class="sec z">
+  <h2><span class="dot"></span>The idea</h2>
+  <p class="lead">Health care is mostly designed by the people who deliver it. The people it serves, and the scientists and makers who see it from outside, rarely get a say. <b>Health Hack puts them in one room for one night</b> with one question: <b>what isn't working for the public in health care, and how would we fix it?</b></p>
+  <p class="lead">The Congress brings biologists, biotechnologists, polymer and materials scientists and biomedical researchers to Kozhikode. Health Hack adds makers through TinkerHub and doctors and medical students through IEDC CMC. The Congress has papers and posters; Health Hack adds the step from idea to <b>a thing that works</b>, with the energy of a startup.</p>
+ </div>
+
+ <div class="stats z">
+  <div class="stat"><b>50</b><span>participants, by application</span></div>
+  <div class="stat"><b>10 × 5</b><span>mixed teams of five</span></div>
+  <div class="stat"><b>4</b><span>health domains</span></div>
+  <div class="stat"><b>1 night</b><span>from 6 PM to morning</span></div>
+ </div>
+
+ <div class="sec z">
+  <h2><span class="dot"></span>Who is in the room</h2>
+  <div class="three">
+   <div class="card">
+    <svg class="ic" viewBox="0 0 34 34"><circle cx="17" cy="17" r="17" fill="#EAF1FD"/><g fill="none" stroke="#0149AB" stroke-width="2" stroke-linecap="round"><path d="M11 9v6a6 6 0 0 0 12 0V9"/><path d="M17 21v2a5 5 0 0 0 10 0v-2"/><circle cx="27" cy="19.5" r="1.8"/></g></svg>
+    <h3>Health &amp; medicine</h3><p>Doctors and medical students who know where care breaks down on the ground.</p>
+   </div>
+   <div class="card">
+    <svg class="ic" viewBox="0 0 34 34"><circle cx="17" cy="17" r="17" fill="#EAF1FD"/><g fill="none" stroke="#0149AB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M14 8v7l-6 10a2 2 0 0 0 2 3h14a2 2 0 0 0 2-3l-6-10V8"/><path d="M12 8h10"/><path d="M10.5 22h13"/></g></svg>
+    <h3>Core sciences</h3><p>Biotech, life sciences, polymer and biomedical researchers from the Congress.</p>
+   </div>
+   <div class="card">
+    <svg class="ic" viewBox="0 0 34 34"><circle cx="17" cy="17" r="17" fill="#EAF1FD"/><g fill="none" stroke="#0149AB" stroke-width="2" stroke-linecap="round"><rect x="10" y="10" width="14" height="14" rx="2.5"/><rect x="14.5" y="14.5" width="5" height="5" rx="1"/><path d="M14 6.5v3.5M20 6.5v3.5M14 24v3.5M20 24v3.5M6.5 14H10M6.5 20H10M24 14h3.5M24 20h3.5"/></g></svg>
+    <h3>Makers</h3><p>Engineers, developers and designers, joining through a short open call.</p>
+   </div>
+  </div>
+ </div>
+
+ <div class="sec z">
+  <h2><span class="dot"></span>How the night works</h2>
+  <div class="tl">
+   <div class="st"><div class="n">1</div><div class="t">From 6 PM</div><h3>Micro sessions</h3><p>Short talks that set context, with views from outside medicine.</p></div>
+   <div class="st"><div class="n">2</div><div class="t">2 hours</div><h3>Talk &amp; team up</h3><p>Interdisciplinary conversations, steered by the event coordinator.</p></div>
+   <div class="st"><div class="n">3</div><div class="t">Up front</div><h3>Know your tools</h3><p>Tools and workshops are announced before teams commit.</p></div>
+   <div class="st"><div class="n">4</div><div class="t">Overnight</div><h3>Build</h3><p>A prototype, model or simulation of the solution.</p></div>
+   <div class="st"><div class="n">5</div><div class="t">Morning</div><h3>Show</h3><p>Teams present what they made and what they learned.</p></div>
+  </div>
+ </div>
+
+ <div class="sec z">
+  <h2><span class="dot"></span>From one night to the district</h2>
+  <div class="pipe">
+   <div class="bub" style="width:120px;height:120px;right:-30px;top:-50px;background:rgba(255,255,255,.08)"></div>
+   <div class="s"><div class="k">01 · THE NIGHT</div><h3>Ten solutions</h3><p>Built by mixed teams around real public problems.</p></div>
+   <div class="s"><div class="k">02 · WHITE PAPER</div><h3>What we found</h3><p>Observations, challenges and proposed fixes.</p></div>
+   <div class="s"><div class="k">03 · THE DISTRICT</div><h3>District Collector</h3><p>The paper and shortlist are presented in Kozhikode.</p></div>
+   <div class="s"><div class="k">04 · PILOTS</div><h3>Real use</h3><p>Shortlisted solutions piloted in the public health system.</p></div>
+   <div class="s"><div class="k">05 · VENTURES</div><h3>Startups</h3><p>Teams that want to continue get a route to build.</p></div>
+  </div>
+ </div>
+
+ <div class="foot z">
+  <span class="mono">Health Hack · Concept note</span>
+  <span class="mono">1 / 2</span>
+ </div>
+</section>
+
+<!-- ============ PAGE 2 ============ -->
+<section class="page">
+ <div class="bub b-soft" style="width:260px;height:260px;left:-120px;top:-120px"></div>
+ <div class="bub b-ring" style="width:90px;height:90px;right:-30px;top:300px"></div>
+ <div class="bub b-soft" style="width:200px;height:200px;right:-90px;bottom:-90px"></div>
+ <div class="bub b-solid" style="width:8px;height:8px;right:24mm;bottom:58px"></div>
+
+ <div class="top z">
+  <div class="logos"><img class="m" src="../../medinn-logo.png" alt="Medinn" style="height:24px"></div>
+  <span class="mono tag">The challenge</span>
+ </div>
+
+ <div class="sec z" style="margin-top:6mm">
+  <h2 style="font-size:24px"><span class="dot"></span>Four domains, starting questions</h2>
+  <p class="lead" style="margin-bottom:8px;color:var(--mut)">These questions set context. The organisers turn them into <b>problem shells</b>, specific problem statements that teams choose from or reshape.</p>
+  <div class="dom">
+   <div class="d">
+    <div class="hd">
+     <svg class="il" viewBox="0 0 58 58"><circle cx="29" cy="29" r="29" fill="#fff"/><path d="M12 15h22a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H21l-6 5v-5h-3a4 4 0 0 1-4-4V19a4 4 0 0 1 4-4z" fill="#0149AB"/><path d="M23 29.5s-5-3-5-6.2a2.6 2.6 0 0 1 5-1 2.6 2.6 0 0 1 5 1c0 3.2-5 6.2-5 6.2z" fill="#fff"/><path d="M40 24h6a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4h-1v4l-5-4h-8a4 4 0 0 1-4-4v-1" fill="none" stroke="#2B6FE0" stroke-width="2.2" stroke-linejoin="round"/></svg>
+     <div><div class="no">DOMAIN 01</div><h3>Public perception &amp; experience of care</h3><div class="sub">Trust, patient experience, communication, misinformation</div></div>
+    </div>
+    <ul>
+     <li>How does a family decide whether to trust a public health facility?</li>
+     <li>Where between first symptom and treatment does trust break down?</li>
+     <li>How can patients' feedback reach the people who can change things?</li>
+    </ul>
+   </div>
+   <div class="d">
+    <div class="hd">
+     <svg class="il" viewBox="0 0 58 58"><circle cx="29" cy="29" r="29" fill="#fff"/><g fill="#D6E4FB"><rect x="12" y="34" width="6" height="10" rx="2"/><rect x="21" y="29" width="6" height="15" rx="2"/><rect x="30" y="24" width="6" height="20" rx="2"/></g><path d="M11 32c8-2 15-8 24-15" fill="none" stroke="#2B6FE0" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3"/><circle cx="43" cy="19" r="4.5" fill="#0149AB"/><path d="M43 24v10M38 28h10M43 34l-4 8M43 34l4 8" stroke="#0149AB" stroke-width="2.6" stroke-linecap="round"/></svg>
+     <div><div class="no">DOMAIN 02</div><h3>Paediatric growth &amp; development</h3><div class="sub">Growth monitoring, early screening, nutrition, parent support</div></div>
+    </div>
+    <ul>
+     <li>How can parents track a child's growth and development between clinic visits?</li>
+     <li>Which early signs of developmental delay get missed, and how could they be noticed sooner?</li>
+     <li>How can a low-cost tool help a health worker measure something reliably?</li>
+    </ul>
+   </div>
+   <div class="d">
+    <div class="hd">
+     <svg class="il" viewBox="0 0 58 58"><circle cx="29" cy="29" r="29" fill="#fff"/><path d="M10 38c6-2 12-2 19 2 7-4 13-4 19-2V22c-6-2-12-2-19 2-7-4-13-4-19-2z" fill="#D6E4FB" stroke="#0149AB" stroke-width="2.2" stroke-linejoin="round"/><path d="M29 24v16" stroke="#0149AB" stroke-width="2.2"/><circle cx="29" cy="12" r="5.5" fill="#0149AB"/><path d="M29 3.5v1.5M21 8l1.2 1M37 8l-1.2 1" stroke="#2B6FE0" stroke-width="1.8" stroke-linecap="round"/></svg>
+     <div><div class="no">DOMAIN 03</div><h3>Learning practices &amp; health education</h3><div class="sub">Public education on illnesses, good health practices, habit change</div></div>
+    </div>
+    <ul>
+     <li>Which health messages are widely known but not practised, and why?</li>
+     <li>How can an idea like how infection spreads be taught to a child, a farmer or an older adult?</li>
+     <li>How would we know a health message actually worked?</li>
+    </ul>
+   </div>
+   <div class="d">
+    <div class="hd">
+     <svg class="il" viewBox="0 0 58 58"><circle cx="29" cy="29" r="29" fill="#fff"/><path d="M29 7l17 6v12c0 11-7.5 19-17 23-9.5-4-17-12-17-23V13z" fill="#D6E4FB" stroke="#0149AB" stroke-width="2.2" stroke-linejoin="round"/><circle cx="29" cy="27" r="7" fill="#0149AB"/><g stroke="#0149AB" stroke-width="2" stroke-linecap="round"><path d="M29 17v3M29 34v3M19 27h3M36 27h3M22 20l2 2M34 32l2 2M36 20l-2 2M22 34l2-2"/></g><g fill="#0149AB"><circle cx="29" cy="16" r="1.6"/><circle cx="29" cy="38" r="1.6"/><circle cx="18" cy="27" r="1.6"/><circle cx="40" cy="27" r="1.6"/></g></svg>
+     <div><div class="no">DOMAIN 04</div><h3>Viral illness &amp; containment</h3><div class="sub">Early warning, isolation, containment, community response</div></div>
+    </div>
+    <ul>
+     <li>How can a community recognise early that something unusual is happening?</li>
+     <li>What does a family need to know and have in the first hours of a suspected infection?</li>
+     <li>How can information move fast between a household, a health worker and a hospital?</li>
+    </ul>
+   </div>
+  </div>
+  <p class="note">Elder health and maternal health can be explored through any of the four domains.</p>
+ </div>
+
+ <div class="sec z">
+  <h2><span class="dot"></span>What every team delivers by morning</h2>
+  <div class="four">
+   <div class="dl"><svg class="ic" viewBox="0 0 26 26"><circle cx="13" cy="13" r="13" fill="#EAF1FD"/><circle cx="13" cy="13" r="6" fill="none" stroke="#0149AB" stroke-width="2"/><circle cx="13" cy="13" r="2" fill="#0149AB"/></svg><h3>A problem statement</h3><p>A specific problem, for a specific group of people.</p></div>
+   <div class="dl"><svg class="ic" viewBox="0 0 26 26"><circle cx="13" cy="13" r="13" fill="#EAF1FD"/><path d="M8 17l5-9 5 9z" fill="none" stroke="#0149AB" stroke-width="2" stroke-linejoin="round"/><circle cx="13" cy="17" r="1.6" fill="#0149AB"/></svg><h3>A working artefact</h3><p>Prototype, model or simulation of the solution.</p></div>
+   <div class="dl"><svg class="ic" viewBox="0 0 26 26"><circle cx="13" cy="13" r="13" fill="#EAF1FD"/><path d="M13 7v7M13 17.5v.5" stroke="#0149AB" stroke-width="2.4" stroke-linecap="round"/></svg><h3>Assumptions &amp; limits</h3><p>An honest note on what it cannot yet do.</p></div>
+   <div class="dl"><svg class="ic" viewBox="0 0 26 26"><circle cx="13" cy="13" r="13" fill="#EAF1FD"/><path d="M8 13h9M14 9l4 4-4 4" fill="none" stroke="#0149AB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>A next step</h3><p>What it would take to pilot or build it.</p></div>
+  </div>
+ </div>
+
+ <div class="sec z">
+  <h2><span class="dot"></span>After the night</h2>
+  <div class="after">
+   <div class="af hi">
+    <div class="k">White paper → District Collector</div>
+    <h3>What the right mix of people found</h3>
+    <ol>
+     <li>Who took part, and the mix of disciplines</li>
+     <li>Key observations by domain</li>
+     <li>Challenges identified</li>
+     <li>What teams proposed, and how it helps</li>
+     <li>Limits, and recommended pilots</li>
+    </ol>
+    <p style="margin-top:4px">Presented to the District Collector, Kozhikode.</p>
+   </div>
+   <div class="af">
+    <div class="k">Pilots</div>
+    <h3>Into Kozhikode's public health system</h3>
+    <p>A panel of clinicians, makers and a health-system representative shortlists the strongest solutions. Each is reviewed for safety, data privacy and fit with real workflows, then piloted with a named partner in the system.</p>
+   </div>
+   <div class="af">
+    <div class="k">Startups &amp; products</div>
+    <h3>A route to keep building</h3>
+    <p>Teams that want to go further continue with mentoring from TinkerHub and IEDC CMC, which works within the Kerala Startup Mission network. Ownership and credit are agreed on the application form.</p>
+   </div>
+  </div>
+ </div>
+
+ <div class="sec z bottom">
+  <div>
+   <h2><span class="dot"></span>Principles</h2>
+   <div class="pr">
+    <div><b>Public first.</b> Start from what is not working for people.</div>
+    <div><b>Many disciplines.</b> No team solves its problem from one field.</div>
+    <div><b>Make something.</b> A rough working thing beats a polished idea.</div>
+    <div><b>Honest data.</b> No patient data and no invented statistics.</div>
+   </div>
+  </div>
+  <div>
+   <h2><span class="dot"></span>The curators have done this before</h2>
+   <div class="tr">
+    <p><b>Build for CMC</b> (5–6 Sep 2026): an overnight medical and surgical intervention hackathon at TinkerSpace Calicut with IEDC CMC, the first medical hackathon at the college.</p>
+    <p><b>India's first medical Repair Café</b> (18 Oct 2026): medical students and engineers opened up condemned hospital devices together at GMC Kozhikode.</p>
+   </div>
+  </div>
+ </div>
+
+ <div class="foot z">
+  <span><b>Dr. Sidharth Narayanan</b> · House Surgeon, GMC Kozhikode · Founder, Medinn · medinn.in</span>
+  <span class="mono">2 / 2</span>
+ </div>
+</section>
+
+</body>
+</html>
