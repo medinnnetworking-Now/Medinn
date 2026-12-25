@@ -1136,6 +1136,7 @@
      "check": "Check the cuff, bladder, tubing and valve for leaks. One torn cuff was glued at the Repair Café.",
      "src": [
       "whorepair1994",
+      "zuber2013",
       "repaircafe"
      ]
     },
@@ -1158,7 +1159,7 @@
     {
      "domain": "user",
      "sign": "Readings differ between devices",
-     "check": "Repeat with the right cuff size. In a South Indian study, digital and mercury systolic readings were within 5 mmHg for about half the people.",
+     "check": "Repeat with the right cuff size. In a study in Ernakulam, digital and mercury systolic readings were within 5 mmHg for about half the people.",
      "src": [
       "bpindia2026"
      ]

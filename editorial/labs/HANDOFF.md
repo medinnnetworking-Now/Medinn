@@ -26,6 +26,7 @@ LABS_OFF=1 node editorial/labs/local.js    # the same, as if nothing is set up
 - Every fact needs a source id. Costs need a source and a year. The build fails otherwise.
 - Two independent sources or more for each device, and no more than a tenth of the library from Medinn's own events.
 - Check each new paper for retraction or concern notices. Never rely on 10.1177/09287329241301665 or 10.1177/09287329241291424 (expressions of concern).
+- `read` in `sources.json` says what a claim was checked against. On 25 December 2026, 26 of the 27 openly licensed papers first read as abstracts were checked against their full text. `bubble2021` could not be opened and stays "Abstract".
 - Summarise and link. Copy text or pictures only where the licence clearly allows it.
 - Medinn does **not** issue calibration certificates. Open testers are for screening only. Briefs are proposals. Partners named are possibilities.
 - No criticality label on device pages: the lists in the NHSRC guide differ by level of facility.

@@ -120,7 +120,7 @@ async function ownDevice(id) { // a page id from the browser must belong to our 
 
 async function saveDevice(b) {
   const type = text(b.type, 60), tag = text(b.tag, 40).toUpperCase();
-  if (!TYPES[type]) throw new Bad('Choose the type of device.');
+  if (!Object.hasOwn(TYPES, type)) throw new Bad('Choose the type of device.');
   if (!/^[A-Z0-9][A-Z0-9._/-]{1,39}$/.test(tag)) throw new Bad('The tag needs 2 to 40 letters, numbers or dashes, with no spaces.');
   const id = b.id ? pageId(b.id) : null;
   if (id) await ownDevice(id);
@@ -188,6 +188,6 @@ module.exports = async (req, res) => {
   } catch (e) {
     if (e instanceof Bad) return res.status(400).json({ error: e.message });
     console.error('labs-tracker', e.message);
-    return res.status(502).json({ error: 'Notion did not answer as expected. Nothing more was saved. Try again in a minute.' });
+    return res.status(502).json({ error: 'Notion did not answer as expected. If you were saving, check the list before you try again.' });
   }
 };

@@ -211,7 +211,7 @@
      ]
     },
     {
-     "text": "An automatic drip controller reached 4.75% average error in patients.",
+     "text": "An automatic drip controller reached 4.75% average error in patients, at fast rates only.",
      "src": [
       "accudrip2025"
      ]

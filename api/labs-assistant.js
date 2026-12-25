@@ -41,9 +41,9 @@ async function bump(k, ttl) {
   if (n === 1) await redis(['EXPIRE', k, ttl]);
   return n;
 }
-let client; // made on first use, so the page still works when no key is set
+let client; // made on first use, so the page still works when no key is set. Two tries must fit in the 60 seconds set in vercel.json.
 function claude() {
-  if (!client) { const S = require('@anthropic-ai/sdk'); client = new (S.default || S)({ apiKey: E.ANTHROPIC_API_KEY, maxRetries: 1, timeout: 50000 }); }
+  if (!client) { const S = require('@anthropic-ai/sdk'); client = new (S.default || S)({ apiKey: E.ANTHROPIC_API_KEY, maxRetries: 1, timeout: 27000 }); }
   return client;
 }
 const entry = (d) => JSON.stringify({ name: d.name, does: d.does, how: d.how, parts: d.parts, userCare: d.care, faults: d.faults, tests: d.qc, referenceEquipment: d.reference, whenToStop: d.stop });

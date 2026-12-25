@@ -78,15 +78,15 @@
    "url": "https://doi.org/10.3109/13814788.2013.779664",
    "licence": "CC BY-NC",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "Switzerland",
    "devices": [
     "bp-apparatus"
    ],
-   "finding": "Of 975 blood pressure devices in Swiss practices, 81.4% read within 3 mmHg of the reference. Errors rose once more than two years had passed since the last maintenance.",
-   "limits": "Swiss primary care, not Indian hospitals.",
-   "checked": "2026-12-24",
+   "finding": "Of 914 working blood pressure devices from Swiss practices, 81.4% read within 3 mmHg of the reference. Errors rose once more than two years had passed since the last maintenance. Over half needed a repair, most often to valves, seals or cuffs.",
+   "limits": "Only 6.1% of the doctors invited took part. Swiss primary care, not Indian hospitals.",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -481,7 +481,7 @@
    "url": "https://doi.org/10.1186/s12912-025-03369-2",
    "licence": "CC BY",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "Review",
    "devices": [
@@ -490,7 +490,7 @@
    ],
    "finding": "A scoping review of 32 publications found that alarm fatigue is defined and measured in different ways, and that false and unhelpful alarms are a main driver.",
    "limits": "A scoping review, so it does not compare how well fixes work.",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -504,15 +504,15 @@
    "url": "https://doi.org/10.1186/s13054-014-0506-0",
    "licence": "CC BY",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "France",
    "devices": [
     "transport-ventilator"
    ],
    "finding": "On the bench, 26 emergency and transport ventilators varied widely. Oxygen use ranged from 7.1 to 15.8 L per minute when set to 100% oxygen.",
-   "limits": "Bench tests of models sold before 2014.",
-   "checked": "2026-12-24",
+   "limits": "Bench tests of models sold before 2014. Two authors report links to ventilator makers.",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -549,15 +549,15 @@
    "url": "https://doi.org/10.1097/cce.0000000000000723",
    "licence": "CC BY-NC-ND",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "Review",
    "devices": [
     "ventilator"
    ],
-   "finding": "A systematic review of 13 clinical guidelines pulled together what an open-source ventilator must be able to do for patients with severe breathing failure.",
-   "limits": "Covers clinical requirements, not engineering safety.",
-   "checked": "2026-12-24",
+   "finding": "A review of 13 clinical guidelines, done to guide open-source ventilator design, found three settings with a proven benefit: small breaths, plateau pressure below 30 cmH2O and higher PEEP.",
+   "limits": "Adults with severe breathing failure only. It does not cover engineering safety.",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -615,7 +615,7 @@
    "url": "https://doi.org/10.1109/ojemb.2024.3413574",
    "licence": "CC BY",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "Uganda and bench",
    "devices": [
@@ -624,7 +624,7 @@
    ],
    "finding": "A prototype newborn CPAP with a built-in oxygen concentrator kept oxygen close to the set level (between 5.6% below and 3.8% above). It cut power use by half below 60% oxygen.",
    "limits": "A prototype, tested on the bench and for usability only.",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -638,15 +638,15 @@
    "url": "https://doi.org/10.1186/s12938-026-01524-7",
    "licence": "CC BY-NC-ND",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "Bangladesh",
    "devices": [
     "bipap-cpap"
    ],
    "finding": "OxyJet is a 3D-printed CPAP that runs on oxygen pressure without electricity. It gives 5 to 15 cmH2O and up to about 65 L per minute.",
-   "limits": "Needs a high-pressure oxygen supply. The licence does not allow modified versions.",
-   "checked": "2026-12-24",
+   "limits": "Small bench and pilot studies in one city. Some authors hold a US patent on the device.",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -704,15 +704,15 @@
    "url": "https://doi.org/10.1136/bmjoq-2025-003585",
    "licence": "CC BY",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "Wales",
    "devices": [
     "defibrillator"
    ],
-   "finding": "Wales has over 8,000 registered public defibrillators. Before a national project, 89% were recorded as ready for emergency use. Community coordinators were brought in to raise that.",
-   "limits": "Public-access units, not hospital defibrillators.",
-   "checked": "2026-12-24",
+   "finding": "Community coordinators raised the share of registered public defibrillators in Wales that were ready for emergency use from 89% to 94%.",
+   "limits": "Public-access units, not hospital defibrillators. Unregistered units are not counted.",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -792,15 +792,15 @@
    "url": "https://doi.org/10.17085/apm.25207",
    "licence": "CC BY-NC",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "Bench test",
    "devices": [
     "infusion-pump"
    ],
-   "finding": "Counting drops with the light sensor of a pulse oximeter, together with the measured weight of one drop, predicted the volume delivered better than drop volume or dial regulators.",
-   "limits": "Bench test with saline and three makes of set.",
-   "checked": "2026-12-24",
+   "finding": "Counting drops with the light sensor of a pulse oximeter, together with the measured weight of one drop, predicted the volume delivered better than drop volume or dial regulators at most flow rates.",
+   "limits": "Bench test with saline and three makes of set. It was not better than drop volume at 300 ml an hour.",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -814,15 +814,15 @@
    "url": "https://doi.org/10.2147/mder.s495996",
    "licence": "CC BY-NC",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "South Korea",
    "devices": [
     "infusion-pump"
    ],
-   "finding": "An automatic controller for gravity drips had an average error of 4.75% over 100 infusions in 59 cancer patients.",
-   "limits": "A single product, with no comparison against a standard pump.",
-   "checked": "2026-12-24",
+   "finding": "An automatic controller for gravity drips had an average error of 4.75% over 100 infusions in 59 cancer patients. The largest error was 14.7%.",
+   "limits": "One product, tested only at fast rates above 150 mL an hour, with no pump tested beside it.",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -836,7 +836,7 @@
    "url": "https://doi.org/10.1088/1361-6579/acd51a",
    "licence": "CC BY",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "Review",
    "devices": [
@@ -844,7 +844,7 @@
    ],
    "finding": "A review found that pulse oximeters are less accurate in people with darker skin, and more often read too high when oxygen is low.",
    "limits": "The included studies used different devices and methods.",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -880,15 +880,15 @@
    "url": "https://doi.org/10.4269/ajtmh.18-0016",
    "licence": "CC BY",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "Malawi, Bangladesh, UK",
    "devices": [
     "pulse-oximeter"
    ],
-   "finding": "A reusable children's probe gave a successful reading in under five minutes in 90% of attempts by health workers.",
-   "limits": "Tests usability and time, not long-term durability.",
-   "checked": "2026-12-24",
+   "finding": "A reusable children's probe gave a successful reading in under five minutes in 90% of 1,307 attempts.",
+   "limits": "Attempts by experts are included, and health workers did less well in the early rounds. About 6% of readings were implausible.",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -946,15 +946,15 @@
    "url": "https://doi.org/10.7759/cureus.114444",
    "licence": "CC BY",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
-   "region": "India",
+   "region": "Kerala",
    "devices": [
     "bp-apparatus"
    ],
-   "finding": "In 262 adults in South India, a digital monitor agreed with mercury on average, but the two readings were within 5 mmHg for only 51.5% of people for systolic pressure.",
-   "limits": "One monitor model and one hospital.",
-   "checked": "2026-12-24",
+   "finding": "In 262 adults at Government Medical College Ernakulam, a digital monitor agreed with mercury on average, but the two readings were within 5 mmHg for only 51.5% of people for systolic pressure.",
+   "limits": "One monitor model and one hospital. The two readings were taken minutes apart.",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -991,15 +991,15 @@
    "url": "https://doi.org/10.3390/s20205962",
    "licence": "CC BY",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "Bench test",
    "devices": [
     "ecg-machine"
    ],
    "finding": "An open, portable ECG recorder was built from an AD823X heart-signal chip and an Arduino Nano, with storage and Bluetooth.",
-   "limits": "A recording project, not a licensed diagnostic ECG.",
-   "checked": "2026-12-24",
+   "limits": "A single-lead recording project. The authors say it is not robust enough for real-world use.",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -1013,7 +1013,7 @@
    "url": "https://doi.org/10.1186/1475-925x-13-77",
    "licence": "CC BY",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "Bench test",
    "devices": [
@@ -1021,7 +1021,7 @@
    ],
    "finding": "A human-powered nebuliser compressor matched a common electric one for flow (10.5 against 11.2 L per minute), volume delivered and particle size (5.38 against 5.40 micrometres).",
    "limits": "Laboratory comparison with one commercial compressor.",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -1212,15 +1212,15 @@
    "url": "https://doi.org/10.1038/s41390-021-01795-x",
    "licence": "CC BY",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "Netherlands",
    "devices": [
     "phototherapy-unit"
    ],
-   "finding": "Six overhead LED units covered very different areas at treatment strength, from 67 to 1,465 square centimetres. Output was often below the maker's figure.",
-   "limits": "Six models.",
-   "checked": "2026-12-24",
+   "finding": "Six overhead LED units covered very different areas at treatment strength, from 67 to 1,465 square centimetres. Some gave less light than the maker's figure.",
+   "limits": "Six models, measured through an incubator and with a different meter from the makers, which may explain part of the gap.",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -1256,15 +1256,15 @@
    "url": "https://doi.org/10.1038/s41598-023-30142-9",
    "licence": "CC BY",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "Bench test",
    "devices": [
     "transport-incubator"
    ],
    "finding": "Opening the hand ports made a transport incubator lose heat, more so in a cool room. Covers over the ports kept the temperature close to the closed state.",
-   "limits": "Bench test without a baby.",
-   "checked": "2026-12-24",
+   "limits": "Bench test over 15 minutes without a baby or any movement.",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -1300,7 +1300,7 @@
    "url": "https://doi.org/10.4269/ajtmh.2011.10-0399",
    "licence": "CC BY",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "United States and field",
    "devices": [
@@ -1308,7 +1308,7 @@
    ],
    "finding": "A hand-powered centrifuge costing about USD 35 gave packed cell volumes that tracked the standard method closely (r = 0.986), reading 1.14 times higher.",
    "limits": "For packed cell volume only. Results need a correction.",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -1322,7 +1322,7 @@
    "url": "https://doi.org/10.1016/j.ohx.2022.e00328",
    "licence": "CC BY",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "Bench test",
    "devices": [
@@ -1330,7 +1330,7 @@
    ],
    "finding": "An open mini centrifuge can be built from three printed parts and a computer fan for about 20 euros.",
    "limits": "For spinning down droplets in tubes. It does not separate blood.",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -1344,7 +1344,7 @@
    "url": "https://doi.org/10.1186/cc12567",
    "licence": "CC BY",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "Review",
    "devices": [
@@ -1352,8 +1352,8 @@
     "abg-analyser"
    ],
    "finding": "A review of 21 studies in intensive care found blood gas analysers more accurate for glucose than bedside meters using capillary blood. Accuracy fell near low glucose levels.",
-   "limits": "Critically ill adults. Devices varied.",
-   "checked": "2026-12-24",
+   "limits": "Critically ill adults. Devices and methods varied between studies.",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -1433,7 +1433,7 @@
    "url": "https://doi.org/10.4293/108680812x13291597716348",
    "licence": "CC BY-NC-ND",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "Review",
    "devices": [
@@ -1441,7 +1441,7 @@
    ],
    "finding": "A review of electrosurgical injuries describes direct application, insulation failure, direct coupling and capacitive coupling as causes of burns.",
    "limits": "Focused on keyhole surgery.",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -1455,15 +1455,15 @@
    "url": "https://doi.org/10.1186/s12884-018-1746-9",
    "licence": "CC BY",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "Tanzania",
    "devices": [
     "foetal-doppler"
    ],
    "finding": "In a trial of 2,684 women in Tanzania, a handheld Doppler found abnormal foetal heart rates in 4.2% against 3.1% with a fetoscope. The difference was not statistically significant.",
-   "limits": "One hospital.",
-   "checked": "2026-12-24",
+   "limits": "One hospital. Many women were checked less often than guidelines advise.",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -1477,15 +1477,15 @@
    "url": "https://doi.org/10.1136/bmjopen-2014-006867",
    "licence": "CC BY-NC",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "Uganda",
    "devices": [
     "foetal-doppler"
    ],
    "finding": "In a trial of 1,971 women in Uganda, a wind-up Doppler found more abnormal foetal heart rates than a Pinard horn (rate ratio 1.61). No difference in outcomes was shown.",
-   "limits": "One hospital.",
-   "checked": "2026-12-24",
+   "limits": "One hospital. One author worked for the Doppler's non-profit designer.",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -1499,7 +1499,7 @@
    "url": "https://doi.org/10.11613/bm.2013.005",
    "licence": "CC BY-NC",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "Review",
    "devices": [
@@ -1507,7 +1507,7 @@
    ],
    "finding": "A review describes how steps before the sample reaches the analyser, such as collection, handling and labelling, can change blood gas results.",
    "limits": "A narrative review.",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -1521,7 +1521,7 @@
    "url": "https://doi.org/10.4103/0972-5229.180044",
    "licence": "CC BY-NC-SA",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "India",
    "devices": [
@@ -1529,7 +1529,7 @@
    ],
    "finding": "In 112 paired Indian samples, sodium and potassium from a blood gas analyser and a laboratory analyser should not be treated as interchangeable.",
    "limits": "One hospital and one pair of analysers.",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -1543,7 +1543,7 @@
    "url": "https://doi.org/10.5005/jp-journals-10071-25100",
    "licence": "CC BY-NC",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": true,
    "region": "India",
    "devices": [
@@ -1551,7 +1551,7 @@
    ],
    "finding": "In 1,000 emergency patients, blood gas analysers agreed acceptably with the laboratory for sodium, potassium and haemoglobin. Glucose agreement was poor.",
    "limits": "One hospital. It reaches a different view on sodium and potassium from the 2016 Indian study.",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
@@ -1660,7 +1660,7 @@
    "url": "https://doi.org/10.3390/app15063198",
    "licence": "CC BY",
    "review": "Peer reviewed",
-   "read": "Abstract",
+   "read": "Full text",
    "viaPubMed": false,
    "region": "Bench test",
    "devices": [
@@ -1668,8 +1668,8 @@
     "multipara-monitor"
    ],
    "finding": "A low-cost calibrator prototype can create pressure pulses to test automatic blood pressure devices, both at fixed pressures and in simulated measurements.",
-   "limits": "A prototype that uses LabVIEW software. Not a certified reference.",
-   "checked": "2026-12-24",
+   "limits": "A prototype that uses LabVIEW software. Not yet tested against patient data, and not a certified reference.",
+   "checked": "2026-12-25",
    "notice": []
   },
   {
