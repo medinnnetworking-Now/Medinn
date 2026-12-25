@@ -9,6 +9,7 @@ Every change committed to the `main` branch goes live on https://medinn.in in ab
 | `content.js` | All the words and lists: gallery, services, timeline, selected work, the universe and the logo wall |
 | `index.html` | The cinematic homepage (layout, styles, animation) |
 | `classic.html` | The previous homepage, at `/classic` |
+| `labs/data/*.json` | Everything on the Medinn Labs pages. Run `python3 editorial/labs/build.py` after a change; never edit `labs/*.html` by hand |
 | Image and video files | Sit in the root of the repository, next to `index.html` |
 
 Most updates only touch `content.js` plus an uploaded file.

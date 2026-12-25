@@ -1,0 +1,697 @@
+{
+ "period": "2021-01-01 to 2025-12-31",
+ "fetched": "2026-12-24",
+ "devices": {
+  "multipara-monitor": {
+   "total": 13613,
+   "codes": [
+    "MHX",
+    "MWI"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "No Audible Alarm",
+     "count": 2144
+    },
+    {
+     "term": "Patient Device Interaction Problem",
+     "count": 1406
+    },
+    {
+     "term": "Communication or Transmission Problem",
+     "count": 891
+    },
+    {
+     "term": "No Audible Prompt/Feedback",
+     "count": 831
+    },
+    {
+     "term": "Defective Alarm",
+     "count": 712
+    }
+   ]
+  },
+  "ventilator": {
+   "total": 88759,
+   "codes": [
+    "CBK"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Output Problem",
+     "count": 10943
+    },
+    {
+     "term": "Mechanical Problem",
+     "count": 9825
+    },
+    {
+     "term": "Circuit Failure",
+     "count": 5956
+    },
+    {
+     "term": "Electrical /Electronic Property Problem",
+     "count": 5532
+    },
+    {
+     "term": "Battery Problem",
+     "count": 4852
+    }
+   ]
+  },
+  "transport-ventilator": {
+   "total": 2827,
+   "codes": [
+    "BTL"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Pressure Problem",
+     "count": 587
+    },
+    {
+     "term": "Break",
+     "count": 457
+    },
+    {
+     "term": "Device Alarm System",
+     "count": 179
+    },
+    {
+     "term": "Failure to Cycle",
+     "count": 179
+    },
+    {
+     "term": "Gas/Air Leak",
+     "count": 144
+    }
+   ]
+  },
+  "bipap-cpap": {
+   "total": 253801,
+   "codes": [
+    "BZD"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Degraded",
+     "count": 242901
+    },
+    {
+     "term": "Contamination",
+     "count": 12050
+    },
+    {
+     "term": "Corroded",
+     "count": 2467
+    },
+    {
+     "term": "Overheating of Device",
+     "count": 1866
+    },
+    {
+     "term": "Nonstandard Device",
+     "count": 765
+    }
+   ]
+  },
+  "defibrillator": {
+   "total": 74118,
+   "codes": [
+    "LDD",
+    "MKJ"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Failure of Device to Self-Test",
+     "count": 13163
+    },
+    {
+     "term": "Failure to Power Up",
+     "count": 10591
+    },
+    {
+     "term": "Unable to Obtain Readings",
+     "count": 9056
+    },
+    {
+     "term": "Defibrillation/Stimulation Problem",
+     "count": 4306
+    },
+    {
+     "term": "Detachment of Device or Device Component",
+     "count": 4235
+    }
+   ]
+  },
+  "infusion-pump": {
+   "total": 1364417,
+   "codes": [
+    "FRN"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Crack",
+     "count": 711687
+    },
+    {
+     "term": "Corroded",
+     "count": 198838
+    },
+    {
+     "term": "Break",
+     "count": 119932
+    },
+    {
+     "term": "Display Difficult to Read",
+     "count": 89651
+    },
+    {
+     "term": "Device Sensing Problem",
+     "count": 53823
+    }
+   ]
+  },
+  "syringe-pump": {
+   "total": 1364417,
+   "codes": [
+    "FRN"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Crack",
+     "count": 711687
+    },
+    {
+     "term": "Corroded",
+     "count": 198838
+    },
+    {
+     "term": "Break",
+     "count": 119932
+    },
+    {
+     "term": "Display Difficult to Read",
+     "count": 89651
+    },
+    {
+     "term": "Device Sensing Problem",
+     "count": 53823
+    }
+   ]
+  },
+  "pulse-oximeter": {
+   "total": 2375,
+   "codes": [
+    "DQA"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Incorrect Measurement",
+     "count": 350
+    },
+    {
+     "term": "Low Readings",
+     "count": 267
+    },
+    {
+     "term": "Unexpected Shutdown",
+     "count": 235
+    },
+    {
+     "term": "Device Alarm System",
+     "count": 213
+    },
+    {
+     "term": "Sensing Intermittently",
+     "count": 188
+    }
+   ]
+  },
+  "bp-apparatus": {
+   "total": 994,
+   "codes": [
+    "DXN"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Fluid/Blood Leak",
+     "count": 247
+    },
+    {
+     "term": "Incorrect, Inadequate or Imprecise Result or Readings",
+     "count": 230
+    },
+    {
+     "term": "High Readings",
+     "count": 84
+    },
+    {
+     "term": "Incorrect Measurement",
+     "count": 71
+    },
+    {
+     "term": "Failure to Deflate",
+     "count": 42
+    }
+   ]
+  },
+  "ecg-machine": {
+   "total": 258,
+   "codes": [
+    "DPS"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Wireless Communication Problem",
+     "count": 62
+    },
+    {
+     "term": "Patient Data Problem",
+     "count": 32
+    },
+    {
+     "term": "Intermittent Communication Failure",
+     "count": 30
+    },
+    {
+     "term": "Fire",
+     "count": 25
+    },
+    {
+     "term": "Sparking",
+     "count": 17
+    }
+   ]
+  },
+  "nebuliser": {
+   "total": 619,
+   "codes": [
+    "CAF"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Failure to Deliver",
+     "count": 87
+    },
+    {
+     "term": "Break",
+     "count": 41
+    },
+    {
+     "term": "Defective Device",
+     "count": 30
+    },
+    {
+     "term": "Mechanical Problem",
+     "count": 22
+    },
+    {
+     "term": "Therapeutic or Diagnostic Output Failure",
+     "count": 18
+    }
+   ]
+  },
+  "suction-machine": {
+   "total": 50,
+   "codes": [
+    "BTA"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Premature Discharge of Battery",
+     "count": 8
+    },
+    {
+     "term": "Battery Problem",
+     "count": 6
+    },
+    {
+     "term": "Suction Failure",
+     "count": 6
+    },
+    {
+     "term": "Smoking",
+     "count": 3
+    },
+    {
+     "term": "Defective Device",
+     "count": 2
+    }
+   ]
+  },
+  "oxygen-concentrator": {
+   "total": 1919,
+   "codes": [
+    "CAW"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Overheating of Device",
+     "count": 206
+    },
+    {
+     "term": "Thermal Decomposition of Device",
+     "count": 173
+    },
+    {
+     "term": "Fire",
+     "count": 122
+    },
+    {
+     "term": "Low Readings",
+     "count": 107
+    },
+    {
+     "term": "No Flow",
+     "count": 89
+    }
+   ]
+  },
+  "radiant-warmer": {
+   "total": 1421,
+   "codes": [
+    "FMT"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Material Integrity Problem",
+     "count": 409
+    },
+    {
+     "term": "Break",
+     "count": 297
+    },
+    {
+     "term": "Pressure Problem",
+     "count": 258
+    },
+    {
+     "term": "Crack",
+     "count": 97
+    },
+    {
+     "term": "Insufficient Flow or Under Infusion",
+     "count": 64
+    }
+   ]
+  },
+  "phototherapy-unit": {
+   "total": 19,
+   "codes": [
+    "LBI"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Device Dislodged or Dislocated",
+     "count": 4
+    },
+    {
+     "term": "Device Fell",
+     "count": 4
+    },
+    {
+     "term": "Material Twisted/Bent",
+     "count": 3
+    },
+    {
+     "term": "Detachment of Device or Device Component",
+     "count": 2
+    },
+    {
+     "term": "Break",
+     "count": 1
+    }
+   ]
+  },
+  "transport-incubator": {
+   "total": 6,
+   "codes": [
+    "FPL"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Break",
+     "count": 1
+    },
+    {
+     "term": "Corroded",
+     "count": 1
+    },
+    {
+     "term": "Detachment of Device or Device Component",
+     "count": 1
+    },
+    {
+     "term": "Device Emits Odor",
+     "count": 1
+    },
+    {
+     "term": "Disconnection",
+     "count": 1
+    }
+   ]
+  },
+  "autoclave": {
+   "total": 352,
+   "codes": [
+    "FLE"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Leak/Splash",
+     "count": 120
+    },
+    {
+     "term": "Detachment of Device or Device Component",
+     "count": 32
+    },
+    {
+     "term": "Device Tipped Over",
+     "count": 29
+    },
+    {
+     "term": "Device Fell",
+     "count": 17
+    },
+    {
+     "term": "Fluid/Blood Leak",
+     "count": 12
+    }
+   ]
+  },
+  "centrifuge": {
+   "total": 14,
+   "codes": [
+    "JQC"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Detachment of Device or Device Component",
+     "count": 2
+    },
+    {
+     "term": "Unintended Electrical Shock",
+     "count": 2
+    },
+    {
+     "term": "Difficult to Open or Close",
+     "count": 1
+    },
+    {
+     "term": "Electrical Power Problem",
+     "count": 1
+    },
+    {
+     "term": "Fluid/Blood Leak",
+     "count": 1
+    }
+   ]
+  },
+  "baby-scale": {
+   "total": 14,
+   "codes": [
+    "FRW"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Material Split, Cut or Torn",
+     "count": 5
+    },
+    {
+     "term": "Break",
+     "count": 2
+    },
+    {
+     "term": "Overheating of Device",
+     "count": 2
+    },
+    {
+     "term": "Calibration Problem",
+     "count": 1
+    },
+    {
+     "term": "Flare or Flash",
+     "count": 1
+    }
+   ]
+  },
+  "glucometer": {
+   "total": 35588,
+   "codes": [
+    "NBW"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Failure to Power Up",
+     "count": 23640
+    },
+    {
+     "term": "Incorrect, Inadequate or Imprecise Result or Readings",
+     "count": 5111
+    },
+    {
+     "term": "High Test Results",
+     "count": 1565
+    },
+    {
+     "term": "Display Difficult to Read",
+     "count": 1116
+    },
+    {
+     "term": "High Readings",
+     "count": 639
+    }
+   ]
+  },
+  "anaesthesia-workstation": {
+   "total": 28503,
+   "codes": [
+    "BSZ"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Therapeutic or Diagnostic Output Failure",
+     "count": 4659
+    },
+    {
+     "term": "Failure to Run on Battery",
+     "count": 3426
+    },
+    {
+     "term": "Mechanical Problem",
+     "count": 3400
+    },
+    {
+     "term": "No Flow",
+     "count": 3005
+    },
+    {
+     "term": "Insufficient Flow or Under Infusion",
+     "count": 2032
+    }
+   ]
+  },
+  "electrosurgical-unit": {
+   "total": 35208,
+   "codes": [
+    "GEI"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Break",
+     "count": 3675
+    },
+    {
+     "term": "Detachment of Device or Device Component",
+     "count": 2758
+    },
+    {
+     "term": "Energy Output Problem",
+     "count": 2727
+    },
+    {
+     "term": "Electrical /Electronic Property Problem",
+     "count": 2083
+    },
+    {
+     "term": "Difficult to Open or Close",
+     "count": 1820
+    }
+   ]
+  },
+  "foetal-doppler": {
+   "total": 8,
+   "codes": [
+    "KNG",
+    "HEL"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Protective Measures Problem",
+     "count": 1
+    },
+    {
+     "term": "Smoking",
+     "count": 1
+    },
+    {
+     "term": "Temperature Problem",
+     "count": 1
+    }
+   ]
+  },
+  "abg-analyser": {
+   "total": 870,
+   "codes": [
+    "CHL"
+   ],
+   "updated": "2026-12-09",
+   "top": [
+    {
+     "term": "Incorrect, Inadequate or Imprecise Result or Readings",
+     "count": 170
+    },
+    {
+     "term": "High Test Results",
+     "count": 118
+    },
+    {
+     "term": "Low Test Results",
+     "count": 113
+    },
+    {
+     "term": "High Readings",
+     "count": 85
+    },
+    {
+     "term": "Computer Software Problem",
+     "count": 64
+    }
+   ]
+  }
+ }
+}

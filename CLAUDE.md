@@ -3,13 +3,14 @@
 Static site for medinn.in (Vercel) plus serverless functions in `api/`, and the content workshop in `editorial/`.
 Owner: Dr. Sidharth Narayanan (house surgeon, GMC Kozhikode; founder of Medinn). GitHub: medinnnetworking-Now/Medinn.
 
-## Two separate workstreams. Work on ONE per session.
+## Three separate workstreams. Work on ONE per session.
 | Workstream | Start here |
 |---|---|
 | **People of Healthcare (PoH)**: connecting with 50 healthcare/MedTech leaders in Kerala. Medinn blue look. | `editorial/poh/HANDOFF.md` |
 | **Before I Leave Medical College (the article series)**: medical education, red/black/white/blue look. | `editorial/bilmc/HANDOFF.md` |
+| **Medinn Labs**: device index, calibration guide, redesign briefs, private tracker, fault assistant. Medinn blue look. | `editorial/labs/HANDOFF.md` |
 
-Do not mix their identities or wording. PoH and the series live on the same site but are different products.
+Do not mix their identities or wording. PoH, the series and Labs live on the same site but are different products.
 
 ## Ground rules
 - `main` deploys to https://medinn.in in about a minute (Vercel). Prefer a branch for risky changes, then merge. After any deploy, verify the live URL with curl.

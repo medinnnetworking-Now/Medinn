@@ -1,0 +1,8 @@
+{
+  "name": "medinn-site",
+  "private": true,
+  "description": "medinn.in: static pages plus serverless functions in api/. The SDK is used only by api/labs-assistant.js.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  }
+}

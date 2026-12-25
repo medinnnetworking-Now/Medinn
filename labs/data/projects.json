@@ -1,0 +1,282 @@
+{
+ "updated": "2026-12-24",
+ "projects": [
+  {
+   "id": "simulators",
+   "order": 1,
+   "title": "Low-cost heart trace and blood pressure simulators",
+   "status": "Proposed. First to build",
+   "devices": [
+    "ecg-machine",
+    "multipara-monitor",
+    "bp-apparatus"
+   ],
+   "problem": {
+    "text": "Hospitals need a simulator to check monitors and cuffs twice to four times a year. Without one, a wrong reading can go unnoticed.",
+    "src": [
+     "nhsrc2024",
+     "zuber2013"
+    ]
+   },
+   "starts": [
+    {
+     "text": "An Arduino ECG simulator was recognised by six different patient monitors.",
+     "src": [
+      "ecgthesis2023"
+     ]
+    },
+    {
+     "text": "SonquSim gave waveforms similar to a commercial simulator.",
+     "src": [
+      "sonqusim2024"
+     ]
+    },
+    {
+     "text": "A prototype calibrator can create pressure pulses for automatic cuffs.",
+     "src": [
+      "nibpcal2025"
+     ]
+    }
+   ],
+   "first": "A battery-powered box that sends a known heart trace to a monitor, and a second box that holds a known pressure in a cuff.",
+   "test": "Compare with a calibrated commercial simulator at five heart rates and five pressures, ten times each. Proposed pass limit: within 1 beat per minute and 3 mmHg.",
+   "risk": "Low. These are bench tools and are never connected to a patient.",
+   "ai": "Software reads the monitor screen through a camera and fills in the test sheet.",
+   "skills": "Arduino or ESP32, simple analogue circuits, pressure sensors, 3D printing."
+  },
+  {
+   "id": "flow-tester",
+   "order": 2,
+   "title": "Shared ventilator and flow tester",
+   "status": "Proposed",
+   "devices": [
+    "ventilator",
+    "transport-ventilator",
+    "bipap-cpap",
+    "anaesthesia-workstation"
+   ],
+   "problem": {
+    "text": "Ventilators, CPAP and anaesthesia machines all need a gas flow analyser, and commercial testers cost USD 5,000 to 12,000.",
+    "src": [
+     "nhsrc2024",
+     "pytutester2022"
+    ]
+   },
+   "starts": [
+    {
+     "text": "PytuTester is an open design with about USD 500 of hardware.",
+     "src": [
+      "pytutester2022"
+     ]
+    },
+    {
+     "text": "Transport ventilators vary a lot in delivered volume and oxygen use, so testing before purchase is useful.",
+     "src": [
+      "lherm2014"
+     ]
+    }
+   ],
+   "first": "Build one PytuTester from the published files and test it on a spare ventilator and a test lung.",
+   "test": "Compare volume, pressure and oxygen with a calibrated flow analyser. Proposed pass limit: within 5% for volume.",
+   "risk": "Low when used only with a test lung. It must never be used on a patient's circuit.",
+   "ai": "Flags a ventilator whose readings are drifting between tests.",
+   "skills": "Raspberry Pi, flow and oxygen sensors, Python, gas safety."
+  },
+  {
+   "id": "syringe-pump",
+   "order": 3,
+   "title": "Newborn syringe pump mechanism",
+   "status": "Proposed",
+   "devices": [
+    "syringe-pump"
+   ],
+   "problem": {
+    "text": "Newborns need very small, steady doses. Larger syringes can take over an hour to reach the right flow.",
+    "src": [
+     "neff2010"
+    ]
+   },
+   "starts": [
+    {
+     "text": "A simple screw mechanism had 0.38% mean flow error on the bench.",
+     "src": [
+      "norton2025"
+     ]
+    },
+    {
+     "text": "AutoSyP ran 66 hours on battery with about USD 500 of parts.",
+     "src": [
+      "autosyp2016"
+     ]
+    },
+    {
+     "text": "An open pump could be attacked over a network, so security must be designed in.",
+     "src": [
+      "lu2025"
+     ]
+    }
+   ],
+   "first": "A bench rig that moves a syringe and weighs what comes out. No patient use.",
+   "test": "Weigh the output at several low rates over two hours. Pass limit: within 3%, as in the newborn product profile.",
+   "risk": "High. A finished pump is a life-critical device and needs a licence, alarms and clinical evaluation.",
+   "ai": "Learns the normal motor load, to warn early of a blockage.",
+   "skills": "Stepper motors, mechanical design, precision weighing, embedded safety."
+  },
+  {
+   "id": "blower-sensor",
+   "order": 4,
+   "title": "Clip-on sensor for blowers, motors and filters",
+   "status": "Proposed",
+   "devices": [
+    "ventilator",
+    "bipap-cpap",
+    "oxygen-concentrator",
+    "suction-machine"
+   ],
+   "problem": {
+    "text": "Dusty filters and tired motors often go unnoticed until a device stops. A dust-laden filter and a motor fault were found in one ventilator at the Repair Café.",
+    "src": [
+     "repaircafe",
+     "concreview2025"
+    ]
+   },
+   "starts": [
+    {
+     "text": "Vibration readings with machine learning flagged faults early in one laboratory analyser.",
+     "src": [
+      "shamayleh2020"
+     ]
+    }
+   ],
+   "first": "A vibration and temperature sensor taped to the outside of a retired blower, recording as the filter is blocked in steps.",
+   "test": "Record at least 20 runs each with a clean, half-blocked and blocked filter. Proposed pass limit: 9 in 10 correct on runs it has not seen.",
+   "risk": "Low. It sits outside the case and does not change how the device works.",
+   "ai": "A small model on the chip learns normal and abnormal vibration.",
+   "skills": "Vibration sensors, signal processing, small machine learning models."
+  },
+  {
+   "id": "oxygen",
+   "order": 5,
+   "title": "Oxygen concentrators for heat, damp and power cuts",
+   "status": "Proposed",
+   "devices": [
+    "oxygen-concentrator"
+   ],
+   "problem": {
+    "text": "All seven concentrator models in one study gave low oxygen at 40°C and 95% humidity. Damp, dust and unstable power also cause breakdowns.",
+    "src": [
+     "peel2013",
+     "concreview2025"
+    ]
+   },
+   "starts": [
+    {
+     "text": "Low-pressure oxygen storage kept oxygen flowing through power cuts for 30 days.",
+     "src": [
+      "rassool2021"
+     ]
+    },
+    {
+     "text": "COVOX is an open concentrator design.",
+     "src": [
+      "covox2022"
+     ]
+    }
+   ],
+   "first": "A stand-alone logger for room heat, humidity, mains voltage and oxygen level beside an existing concentrator.",
+   "test": "Compare the oxygen reading with a calibrated analyser for four weeks. Proposed pass limit: within 2 percentage points.",
+   "risk": "Low for a logger. High for anything that changes the oxygen a patient gets.",
+   "ai": "Predicts when filters or sieve beds need attention.",
+   "skills": "Sensors, power electronics, oxygen safety."
+  },
+  {
+   "id": "drip-monitor",
+   "order": 6,
+   "title": "Infrared drip monitor",
+   "status": "Proposed. Began as a hackathon idea",
+   "devices": [
+    "infusion-pump"
+   ],
+   "problem": {
+    "text": "In a study of gravity drips, only 21% of drop rates were within 20% of the rate intended.",
+    "src": [
+     "gravity1985"
+    ]
+   },
+   "starts": [
+    {
+     "text": "Counting drops with a light sensor predicted the volume better than standard methods.",
+     "src": [
+      "dropcount2025"
+     ]
+    },
+    {
+     "text": "An automatic drip controller reached 4.75% average error in patients.",
+     "src": [
+      "accudrip2025"
+     ]
+    }
+   ],
+   "first": "A clip for the drip chamber that counts drops with infrared light and warns when flow stops.",
+   "test": "Weigh the fluid delivered at five rates, with three makes of drip set. Proposed pass limit: within 10%.",
+   "risk": "Moderate. It only watches and warns, but staff may come to rely on it.",
+   "ai": "Tells real drops apart from splashes and movement.",
+   "skills": "Infrared sensors, low-power electronics, enclosure design."
+  },
+  {
+   "id": "qr-passport",
+   "order": 7,
+   "title": "Device QR passport",
+   "status": "Proposed. Pilot tracker built",
+   "devices": [],
+   "problem": {
+    "text": "Auditors found no mechanism for regular maintenance in Kerala's tertiary hospitals, and many Repair Café devices had no service record.",
+    "src": [
+     "cag2024",
+     "repaircafe"
+    ]
+   },
+   "starts": [
+    {
+     "text": "Use, calibration and preventive maintenance all affect whether devices stay serviceable.",
+     "src": [
+      "patnaik2026"
+     ]
+    },
+    {
+     "text": "Large record sets make it possible to rank which devices need attention first.",
+     "src": [
+      "zamzam2021"
+     ]
+    }
+   ],
+   "first": "A QR label on each device that opens its private record. The Medinn tracker prints these now.",
+   "test": "Label 30 devices in one department and check after eight weeks. Proposed pass limit: 9 in 10 still have a readable label and an up-to-date record.",
+   "risk": "Low. No patient details are stored.",
+   "ai": "Later, with enough records, ranks which devices to check first.",
+   "skills": "Web development, labels, hospital inventory work."
+  }
+ ],
+ "route": [
+  [
+   "Bench prototype",
+   "Build it and test it against a calibrated reference. Never on a patient."
+  ],
+  [
+   "Safety testing",
+   "Electrical safety and performance tests to IEC 60601 standards at a suitable laboratory."
+  ],
+  [
+   "Test licence",
+   "Permission to make a small quantity for testing or clinical investigation: apply on Form MD-12, licence on Form MD-13."
+  ],
+  [
+   "Clinical evaluation",
+   "Ethics approval, and a clinical investigation permission where the rules need one (Forms MD-22 and MD-23)."
+  ],
+  [
+   "Manufacturing licence",
+   "Class A and B go to the State Licensing Authority (Forms MD-3 and MD-5). Class C and D go to the Central Licensing Authority (Forms MD-7 and MD-9)."
+  ]
+ ]
+}

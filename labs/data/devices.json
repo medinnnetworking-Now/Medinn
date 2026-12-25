@@ -1,0 +1,3138 @@
+{
+ "updated": "2026-12-24",
+ "reviewed": false,
+ "devices": [
+  {
+   "slug": "multipara-monitor",
+   "name": "Multipara monitor",
+   "group": "Monitoring",
+   "does": {
+    "text": "Shows a patient's heart trace, heart rate, blood oxygen, blood pressure, breathing and temperature together, and sounds an alarm when a value leaves the limits staff have set.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "how": {
+    "text": "Each reading comes from its own sensor and module. Some monitors have everything built in, and others take plug-in modules that can be swapped between beds.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "parts": [
+    {
+     "text": "ECG leads and electrodes, SpO2 probe, blood pressure cuff and pump, temperature probe, battery, display and alarm speaker.",
+     "src": [
+      "whorepair1994",
+      "whocore2011"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Prepare the skin and attach the electrodes properly. Poor electrode contact is a common cause of a bad trace.",
+     "src": [
+      "whocore2011"
+     ]
+    },
+    {
+     "text": "Check the battery and warning lights as part of the daily user check.",
+     "src": [
+      "ziken2005"
+     ]
+    },
+    {
+     "text": "Set alarm limits for the individual patient, so that real alarms are not lost among false ones.",
+     "src": [
+      "cvach2012"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "user",
+     "sign": "Noisy or missing ECG trace",
+     "check": "Clean the skin, replace the electrodes and check that every lead is attached.",
+     "src": [
+      "whocore2011",
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "mechanical",
+     "sign": "Trace drops out when a cable moves",
+     "check": "Look for a broken wire in the patient cable. Try a known good cable.",
+     "src": [
+      "whocore2011",
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "power",
+     "sign": "Dead, or switches off on battery",
+     "check": "Check the mains supply, fuse, battery and charger.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "electrical",
+     "sign": "Starts but stops at the logo",
+     "check": "One monitor at the Repair Café did this. The team suspected cracked solder joints, and it worked again after rework. This is bench work for a trained person.",
+     "src": [
+      "repaircafe"
+     ]
+    },
+    {
+     "domain": "user",
+     "sign": "Constant alarms",
+     "check": "Check the sensors and limits before silencing. In one study, monitors and anaesthesia machines alarmed about 1.2 times a minute.",
+     "src": [
+      "schmid2011",
+      "cvach2012"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Electrical safety: insulation resistance, earth, enclosure and patient leakage current, and patient auxiliary current.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Heart rate, SpO2 and blood pressure readings compared with a patient simulator.",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Patient simulator",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Electrical safety analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 4,
+   "cost": {
+    "text": "USD 3,000 to 50,000 for a new unit. Typical life 7 to 10 years. These are 2011 world prices, not Indian quotes.",
+    "src": [
+     "whocore2011"
+    ],
+    "year": 2011
+   },
+   "open": [
+    "sonqusim2024",
+    "ecgthesis2023",
+    "nibpcal2025",
+    "gpad2024"
+   ],
+   "redesign": {
+    "text": "A low-cost simulator for heart trace and cuff pressure would let a hospital screen its monitors between formal calibrations.",
+    "src": [
+     "sonqusim2024",
+     "nibpcal2025"
+    ]
+   },
+   "stop": "Stop if a cable is damaged down to the metal, the case is wet, or anyone feels a tingle or shock. Move the patient to another monitor first.",
+   "notes": [],
+   "gap": null,
+   "perNote": "The guide lists it as a cardiac monitor.",
+   "aliases": [
+    "patient monitor",
+    "cardiac monitor",
+    "vital signs monitor"
+   ]
+  },
+  {
+   "slug": "ventilator",
+   "name": "ICU ventilator",
+   "group": "Breathing",
+   "does": {
+    "text": "Moves air and oxygen into the lungs of a patient who cannot breathe well enough alone.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "how": {
+    "text": "The control system delivers either a set volume or a set pressure. It can give every breath on a timer, or wait for the patient's own effort and support it.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Gas inlets and oxygen mixer, valves or a turbine, flow and pressure sensors, breathing circuit, filters, battery, display and alarms.",
+     "src": [
+      "whorepair1994",
+      "savary2020"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Check the settings, power and gas supply first. WHO notes that most reported faults come from operator error.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "text": "Never use a ventilator without correctly set alarms.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "text": "Keep a resuscitation bag at the bedside, and use it if the machine fails.",
+     "src": [
+      "whorepair1994"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "user",
+     "sign": "Alarm sounds soon after connecting",
+     "check": "Check the circuit, connections and settings before suspecting the machine.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "plumbing",
+     "sign": "Low pressure or low volume",
+     "check": "Look for leaks and loose joints in the breathing circuit.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "power",
+     "sign": "Runs on mains but not on battery",
+     "check": "Battery problems are among the most reported ventilator problems in the FDA database. Have the battery tested.",
+     "src": [
+      "openfda"
+     ]
+    },
+    {
+     "domain": "motors",
+     "sign": "Gas supply unit does not run",
+     "check": "A motor fault in this unit was found in one ventilator opened at the Repair Café, along with a dusty intake filter.",
+     "src": [
+      "repaircafe"
+     ]
+    },
+    {
+     "domain": "electrical",
+     "sign": "Oxygen reading looks wrong",
+     "check": "Have the oxygen mixer checked with an oxygen analyser.",
+     "src": [
+      "whorepair1994"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Electrical safety: insulation resistance, earth, enclosure and patient leakage current, and patient auxiliary current.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Volume, pressure, rate and oxygen level measured with a gas flow analyser.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Service at least twice a year in the WHO manual. India's guide asks for four checks a year.",
+     "src": [
+      "whorepair1994",
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Gas flow analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Electrical safety analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 4,
+   "cost": {
+    "text": "USD 9,000 to 60,000 for a new unit. Typical life 8 years. These are 2011 world prices, not Indian quotes.",
+    "src": [
+     "whocore2011"
+    ],
+    "year": 2011
+   },
+   "open": [
+    "pytutester2022",
+    "cce2022",
+    "gpad2024"
+   ],
+   "redesign": {
+    "text": "An open ventilator tester has been built for about a tenth of the price of a commercial one. A shared local version could screen ventilators between formal checks.",
+    "src": [
+     "pytutester2022"
+    ]
+   },
+   "stop": "Never open, bypass or temporarily repair a ventilator that is in use. If it fails, ventilate by hand with a resuscitation bag, call for clinical help and take the machine out of service.",
+   "notes": [],
+   "gap": null,
+   "perNote": null,
+   "aliases": [
+    "mechanical ventilator",
+    "icu ventilator"
+   ]
+  },
+  {
+   "slug": "transport-ventilator",
+   "name": "Transport ventilator",
+   "group": "Breathing",
+   "does": {
+    "text": "Supports breathing while a patient is moved between wards, hospitals or in an ambulance.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "how": {
+    "text": "A motor-driven piston or turbine, or compressed gas, pushes air and oxygen into the breathing circuit.",
+    "src": [
+     "whocore2011",
+     "savary2020"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Turbine, piston or gas-powered drive, exhalation valve, breathing circuit, oxygen connection and battery.",
+     "src": [
+      "whocore2011",
+      "savary2020"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Check the battery and work out the oxygen needed before every trip. Oxygen use on 100% ranged from 7.1 to 15.8 L per minute across 26 models.",
+     "src": [
+      "lherm2014"
+     ]
+    },
+    {
+     "text": "Use the right circuit and check that it is put together correctly.",
+     "src": [
+      "whocore2011"
+     ]
+    },
+    {
+     "text": "Carry a resuscitation bag on every transfer.",
+     "src": [
+      "whorepair1994"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "mechanical",
+     "sign": "Pressure does not hold, or breath does not release",
+     "check": "Check the exhalation valve. It is a reported weak point.",
+     "src": [
+      "whocore2011"
+     ]
+    },
+    {
+     "domain": "plumbing",
+     "sign": "Leak in the circuit",
+     "check": "Check every joint and replace a poor circuit.",
+     "src": [
+      "whocore2011"
+     ]
+    },
+    {
+     "domain": "user",
+     "sign": "Settings do not match the patient",
+     "check": "User error is one of the reported problems. Have a second person check the settings before leaving.",
+     "src": [
+      "whocore2011"
+     ]
+    },
+    {
+     "domain": "power",
+     "sign": "Short battery time",
+     "check": "Keep it plugged in when it is not in use, and have the battery tested before the next trip.",
+     "src": [
+      "ziken2005"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Electrical safety: insulation resistance, earth, enclosure and patient leakage current, and patient auxiliary current.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Volume, pressure, rate and oxygen level measured with a gas flow analyser.",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Gas flow analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Electrical safety analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 4,
+   "cost": {
+    "text": "USD 3,300 to 13,500 for a new unit. Typical life 8 years. These are 2011 world prices, not Indian quotes.",
+    "src": [
+     "whocore2011"
+    ],
+    "year": 2011
+   },
+   "open": [
+    "pytutester2022"
+   ],
+   "redesign": {
+    "text": "Models differ a lot in oxygen use and volume accuracy. A local bench test before buying would show what a unit really does.",
+    "src": [
+     "lherm2014",
+     "savary2020"
+    ]
+   },
+   "stop": "If it stops during a transfer, disconnect and ventilate by hand. Do not try to repair it on the move.",
+   "notes": [],
+   "gap": null,
+   "perNote": null,
+   "aliases": [
+    "portable ventilator",
+    "ambulance ventilator"
+   ]
+  },
+  {
+   "slug": "bipap-cpap",
+   "name": "BiPAP and CPAP",
+   "group": "Breathing",
+   "does": {
+    "text": "Keeps the airways open with gentle air pressure through a mask or nose prongs, without a tube in the windpipe.",
+    "src": [
+     "whocore2011",
+     "tpp2023"
+    ]
+   },
+   "how": {
+    "text": "A blower, or oxygen bubbling through water, holds a steady pressure while the patient breathes.",
+    "src": [
+     "bubble2021",
+     "ojemb2024"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Blower or gas supply, tubing, mask or prongs, humidifier, filter and pressure control.",
+     "src": [
+      "ojemb2024",
+      "bubble2021"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Clean or change the air filter as the manual says. NIV filters were cleaned at the Repair Café, and staff said filter care is rarely taught.",
+     "src": [
+      "repaircafe"
+     ]
+    },
+    {
+     "text": "Check the mask, tubing and water level before use. A bubble system depends on its water level for pressure.",
+     "src": [
+      "bubble2021"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "plumbing",
+     "sign": "Pressure does not reach the set level",
+     "check": "Check the mask fit, tubing and joints for leaks.",
+     "src": [
+      "bubble2021"
+     ]
+    },
+    {
+     "domain": "motors",
+     "sign": "Louder than usual or weak airflow",
+     "check": "Check for a clogged filter, then have the blower inspected.",
+     "src": [
+      "repaircafe"
+     ]
+    },
+    {
+     "domain": "mechanical",
+     "sign": "Foam pieces or dust in the air path",
+     "check": "Stop using it. Reports to the FDA in this group are dominated by degraded material. Check the model and serial number with the maker for recalls.",
+     "src": [
+      "openfda"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Electrical safety: insulation resistance, earth, enclosure and patient leakage current, and patient auxiliary current.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Pressure and flow measured with a gas flow analyser.",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Gas flow analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Electrical safety analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 2,
+   "cost": null,
+   "open": [
+    "oxyjet2026",
+    "bubble2021"
+   ],
+   "redesign": {
+    "text": "Bubble and jet CPAP designs need no electricity. A locally made, tested circuit could help where power fails.",
+    "src": [
+     "pune2011",
+     "oxyjet2026"
+    ]
+   },
+   "stop": "Stop if you see crumbling foam, smell burning, or the patient gets worse. Call for clinical help and change to another breathing support.",
+   "notes": [],
+   "gap": null,
+   "perNote": "India's guide lists bubble CPAP at 4 checks a year.",
+   "aliases": [
+    "cpap",
+    "bipap",
+    "niv",
+    "non-invasive ventilator"
+   ]
+  },
+  {
+   "slug": "defibrillator",
+   "name": "Defibrillator",
+   "group": "Emergency",
+   "does": {
+    "text": "Gives a controlled electric shock to restore a normal heart rhythm.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "how": {
+    "text": "A capacitor stores energy and releases it through pads or paddles on the chest. Automatic models read the heart rhythm and decide if a shock is needed.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Capacitor and high-voltage board, battery and charger, paddles or pads, ECG cable and display.",
+     "src": [
+      "whocore2011",
+      "capacitor2002"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Check the battery and warning lights as part of routine user checks.",
+     "src": [
+      "ziken2005"
+     ]
+    },
+    {
+     "text": "Check that pads are present, sealed and in date, and attach them properly. Poor electrode application is a reported problem.",
+     "src": [
+      "whocore2011"
+     ]
+    },
+    {
+     "text": "Do not rely only on the self-test. Some automated units switched off unexpectedly from faults the self-test had missed.",
+     "src": [
+      "deluca2012"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "power",
+     "sign": "Low battery or will not charge",
+     "check": "Connect it to the mains and have the battery replaced.",
+     "src": [
+      "whocore2011",
+      "deluca2012"
+     ]
+    },
+    {
+     "domain": "user",
+     "sign": "No rhythm shown, or a poor contact message",
+     "check": "Press the pads down firmly, check the cable and change the pads.",
+     "src": [
+      "whocore2011"
+     ]
+    },
+    {
+     "domain": "electrical",
+     "sign": "Self-test fails",
+     "check": "Take it out of service. Self-test failure is the most reported defibrillator problem in our FDA snapshot.",
+     "src": [
+      "openfda"
+     ]
+    },
+    {
+     "domain": "electrical",
+     "sign": "Delivered energy is wrong",
+     "check": "Only an analyser can show this. In 25 cases, broken capacitor leads were found during routine maintenance.",
+     "src": [
+      "capacitor2002"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Electrical safety: insulation resistance, earth, enclosure and patient leakage current, and patient auxiliary current.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Energy delivered at each setting, high-voltage isolation, how fast the stored energy falls, and battery capacity.",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Defibrillator analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Electrical safety analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 2,
+   "cost": {
+    "text": "USD 1,000 to 25,000 for a new unit. Typical life 6 to 7 years. These are 2011 world prices, not Indian quotes.",
+    "src": [
+     "whocore2011"
+    ],
+    "year": 2011
+   },
+   "open": [],
+   "redesign": {
+    "text": "A simple readiness log for battery, pads and self-test would help, since units can look ready when they are not.",
+    "src": [
+     "wales2026",
+     "deluca2012"
+    ]
+   },
+   "stop": "Never open the case. The capacitor can hold a dangerous charge even when switched off. Only a trained biomedical engineer should work inside.",
+   "notes": [],
+   "gap": "We found no open design we would suggest building. This is a high-voltage, life-saving device.",
+   "perNote": null,
+   "aliases": [
+    "aed",
+    "defib"
+   ]
+  },
+  {
+   "slug": "infusion-pump",
+   "name": "Infusion pump",
+   "group": "Drug and fluid delivery",
+   "does": {
+    "text": "Pushes fluid or medicine into a vein at a set rate.",
+    "src": [
+     "fdapump"
+    ]
+   },
+   "how": {
+    "text": "The user sets a rate and volume. The pump moves the fluid and sounds an alarm for problems such as a blockage.",
+    "src": [
+     "fdapump"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Drive, tubing, sensors, battery, keypad, display, software and alarm.",
+     "src": [
+      "fdapump"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Have a backup plan in case the pump fails, and know where to find another one quickly.",
+     "src": [
+      "fdapumprisk"
+     ]
+    },
+    {
+     "text": "Label the pump and tubing. Have a second person check the settings on their own for high-risk medicines.",
+     "src": [
+      "fdapumprisk"
+     ]
+    },
+    {
+     "text": "Keep battery-backed equipment plugged in so that it stays charged.",
+     "src": [
+      "ziken2005"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "user",
+     "sign": "Wrong rate programmed",
+     "check": "Confusing screens are a reported cause. Check the rate and volume at every shift change and new bag.",
+     "src": [
+      "fdapump",
+      "fdapumprisk"
+     ]
+    },
+    {
+     "domain": "plumbing",
+     "sign": "Blockage alarm",
+     "check": "Check for a closed clamp, a kink or a blocked cannula. False and missed alarms are both reported.",
+     "src": [
+      "fdapump"
+     ]
+    },
+    {
+     "domain": "electrical",
+     "sign": "A key enters a number twice",
+     "check": "Known as key bounce. Take the pump out of service.",
+     "src": [
+      "fdapump"
+     ]
+    },
+    {
+     "domain": "power",
+     "sign": "Stops on battery",
+     "check": "Return to mains and have the battery tested.",
+     "src": [
+      "fdapump"
+     ]
+    },
+    {
+     "domain": "mechanical",
+     "sign": "Cracked case or broken door",
+     "check": "Cracks are the problem most often reported to the FDA for this group. Tag it and take it out of use, even for a small crack.",
+     "src": [
+      "openfda",
+      "fdapumprisk"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Electrical safety: insulation resistance, earth, enclosure and patient leakage current, and patient auxiliary current.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Flow accuracy at the lowest and a middle rate, and the time for the blockage alarm.",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Infusion pump analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Electrical safety analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 4,
+   "cost": null,
+   "open": [
+    "dropcount2025"
+   ],
+   "redesign": {
+    "text": "Where there is no pump, a light sensor that counts drops could warn staff when a gravity drip stops or runs fast. Gravity drips are often far from the intended rate.",
+    "src": [
+     "gravity1985",
+     "dropcount2025"
+    ]
+   },
+   "stop": "Stop if the pump smells, sparks, gives a shock, or delivers a volume that does not match the display. Clamp the line first and tell the clinician.",
+   "notes": [],
+   "gap": null,
+   "perNote": null,
+   "aliases": [
+    "volumetric pump",
+    "iv pump",
+    "drip"
+   ]
+  },
+  {
+   "slug": "syringe-pump",
+   "name": "Syringe pump",
+   "group": "Drug and fluid delivery",
+   "does": {
+    "text": "Pushes the plunger of a syringe very slowly to give small, exact amounts of medicine.",
+    "src": [
+     "tpp2023",
+     "norton2025"
+    ]
+   },
+   "how": {
+    "text": "A stepper motor turns a screw that moves the plunger. The flow depends on the motor speed and the width of the syringe.",
+    "src": [
+     "norton2025"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Stepper motor and lead screw, plunger clamp, syringe size sensor, battery, keypad and alarm.",
+     "src": [
+      "norton2025",
+      "fdapump"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Use the smallest suitable syringe at low rates. At up to 1 mL per hour, 50 mL syringes had not reached the target flow after 60 minutes, while 10 mL syringes did so within 20.",
+     "src": [
+      "neff2010"
+     ]
+    },
+    {
+     "text": "Set the correct syringe size. The pump works out the flow from the width of the syringe.",
+     "src": [
+      "norton2025"
+     ]
+    },
+    {
+     "text": "Keep it plugged in so the battery stays charged, and have a backup plan for critical medicines.",
+     "src": [
+      "ziken2005",
+      "fdapumprisk"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "user",
+     "sign": "Slow to start delivering",
+     "check": "Check the syringe size, remove slack in the drive and prime the line before connecting.",
+     "src": [
+      "neff2010"
+     ]
+    },
+    {
+     "domain": "mechanical",
+     "sign": "Cracked case or loose plunger clamp",
+     "check": "Tag it and take it out of use, even for a small crack.",
+     "src": [
+      "fdapumprisk"
+     ]
+    },
+    {
+     "domain": "plumbing",
+     "sign": "Blockage alarm",
+     "check": "Look for a closed clamp, kink or blocked cannula.",
+     "src": [
+      "fdapump"
+     ]
+    },
+    {
+     "domain": "power",
+     "sign": "Battery fails",
+     "check": "Return to mains and have the battery tested.",
+     "src": [
+      "fdapump"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Electrical safety: insulation resistance, earth, enclosure and patient leakage current, and patient auxiliary current.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Flow accuracy at the lowest and a middle rate.",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Infusion device analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Electrical safety analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 2,
+   "cost": null,
+   "open": [
+    "autosyp2016",
+    "pumplib2014",
+    "norton2025"
+   ],
+   "redesign": {
+    "text": "A simple screw mechanism met the 3% accuracy target on the bench. Alarms, blockage detection and protection from tampering still have to be solved.",
+    "src": [
+     "norton2025",
+     "lu2025"
+    ]
+   },
+   "stop": "Stop if the volume given does not match the display, or the plunger moves by itself. Clamp the line before removing the syringe.",
+   "notes": [],
+   "gap": null,
+   "perNote": null,
+   "aliases": [
+    "syringe driver"
+   ]
+  },
+  {
+   "slug": "pulse-oximeter",
+   "name": "Pulse oximeter",
+   "group": "Monitoring",
+   "does": {
+    "text": "Estimates how much oxygen the blood carries, using light through a finger, toe or ear.",
+    "src": [
+     "whounicef2019"
+    ]
+   },
+   "how": {
+    "text": "The probe shines red and infrared light through the skin and measures how much is absorbed with each pulse.",
+    "src": [
+     "whounicef2019"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Probe with light source and sensor, cable, display, battery and alarm.",
+     "src": [
+      "whounicef2019"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Clean the probe after every patient.",
+     "src": [
+      "whounicef2019"
+     ]
+    },
+    {
+     "text": "Check the cable and parts daily. Once a week, check the readings and the probe-off alarm.",
+     "src": [
+      "whounicef2019"
+     ]
+    },
+    {
+     "text": "Remove nail polish and keep the hand still. Readings can also be too high in people with darker skin when oxygen is low.",
+     "src": [
+      "whounicef2019",
+      "skin2023"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "user",
+     "sign": "No reading or a jumping reading",
+     "check": "Reposition the probe, clean it, warm the finger, remove nail polish and ask the patient to keep still.",
+     "src": [
+      "whounicef2019"
+     ]
+    },
+    {
+     "domain": "power",
+     "sign": "Does not switch on",
+     "check": "Check the fuse, socket, cable and battery.",
+     "src": [
+      "whounicef2019"
+     ]
+    },
+    {
+     "domain": "mechanical",
+     "sign": "Reading drops when the cable moves",
+     "check": "Check the connector, then try a known good probe.",
+     "src": [
+      "whounicef2019"
+     ]
+    },
+    {
+     "domain": "electrical",
+     "sign": "Still faulty with a good probe",
+     "check": "The control board may have failed. Send it to the biomedical unit.",
+     "src": [
+      "whounicef2019"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Electrical safety: insulation resistance, earth, enclosure and patient leakage current, and patient auxiliary current.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Oxygen and pulse readings compared with an SpO2 simulator.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "A check by the biomedical unit every six months.",
+     "src": [
+      "whounicef2019"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "SpO2 simulator",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 2,
+   "cost": null,
+   "open": [
+    "probe2018"
+   ],
+   "redesign": {
+    "text": "Four of six low-cost oximeters tested had large errors. Locally chosen or made units need to be tested on Indian skin tones before buying in bulk.",
+    "src": [
+     "cheapox2016",
+     "skin2023"
+    ]
+   },
+   "stop": "Stop if the probe feels hot or the user gets a shock. Always check the patient, not only the number.",
+   "notes": [],
+   "gap": null,
+   "perNote": null,
+   "aliases": [
+    "spo2",
+    "sats probe"
+   ]
+  },
+  {
+   "slug": "bp-apparatus",
+   "name": "Blood pressure apparatus",
+   "group": "Monitoring",
+   "does": {
+    "text": "Measures blood pressure with a cuff on the arm.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "how": {
+    "text": "The cuff stops the blood flow and is then slowly released. A person listens for sounds, or the machine senses pressure changes in the cuff.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Cuff and bladder, tubing, bulb and valve, and either a dial gauge or an electronic pump and sensor.",
+     "src": [
+      "whorepair1994"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Check that the needle of a dial gauge rests at zero before use. If it does not, take it out of use.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "text": "Protect dial gauges from knocks. They are damaged more easily than other types.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "text": "Do not let calibration lapse. Errors rose when more than two years had passed since maintenance.",
+     "src": [
+      "zuber2013"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "plumbing",
+     "sign": "Pressure falls by itself",
+     "check": "Check the cuff, bladder, tubing and valve for leaks. One torn cuff was glued at the Repair Café.",
+     "src": [
+      "whorepair1994",
+      "repaircafe"
+     ]
+    },
+    {
+     "domain": "mechanical",
+     "sign": "Needle not at zero",
+     "check": "Send for calibration. Do not guess a correction.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "motors",
+     "sign": "Electronic unit does not inflate",
+     "check": "Check the air pump, tubing and cuff, which are the parts that can be serviced.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "user",
+     "sign": "Readings differ between devices",
+     "check": "Repeat with the right cuff size. In a South Indian study, digital and mercury systolic readings were within 5 mmHg for about half the people.",
+     "src": [
+      "bpindia2026"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Compare with a reference at several pressures. A common limit in studies is 3 mmHg.",
+     "src": [
+      "zuber2013",
+      "ahearn2011"
+     ]
+    },
+    {
+     "text": "Check dial gauges against a reference every six months.",
+     "src": [
+      "whorepair1994"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Non-invasive blood pressure simulator, for digital devices",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Reference manometer, for dial gauges",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 2,
+   "cost": {
+    "text": "USD 580 to 4,500 for a new unit. Typical life 10 years. These are 2011 world prices, not Indian quotes.",
+    "src": [
+     "whocore2011"
+    ],
+    "year": 2011
+   },
+   "open": [
+    "nibpcal2025"
+   ],
+   "redesign": {
+    "text": "A low-cost calibrator could check every cuff in a hospital twice a year. In one English survey no practice had any arrangement for calibration.",
+    "src": [
+     "nibpcal2025",
+     "knight2001"
+    ]
+   },
+   "stop": "Do not use a reading from a device that leaks, does not rest at zero, or has never been checked. If it uses mercury, do not open it.",
+   "notes": [
+    {
+     "text": "The WHO price is for an automatic vital signs monitor, not a simple cuff and dial.",
+     "src": [
+      "whocore2011"
+     ]
+    }
+   ],
+   "gap": null,
+   "perNote": null,
+   "aliases": [
+    "sphygmomanometer",
+    "nibp",
+    "bp cuff"
+   ]
+  },
+  {
+   "slug": "ecg-machine",
+   "name": "ECG machine",
+   "group": "Monitoring",
+   "does": {
+    "text": "Records the electrical activity of the heart as a trace on paper or a screen.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "how": {
+    "text": "Electrodes pick up signals of about one thousandth of a volt from the skin. The machine amplifies the differences between them to draw 12 views of the heart.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Patient cable and leads, electrodes, amplifier, printer or screen, battery and charger.",
+     "src": [
+      "whorepair1994"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Clean the electrodes after every use and prepare the skin before attaching them.",
+     "src": [
+      "whorepair1994",
+      "whocore2011"
+     ]
+    },
+    {
+     "text": "Check leads for breaks and keep the battery charged.",
+     "src": [
+      "whorepair1994"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "user",
+     "sign": "Fuzzy or wandering trace",
+     "check": "Clean the skin and electrodes, and check that they are attached firmly.",
+     "src": [
+      "whocore2011",
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "mechanical",
+     "sign": "One lead is flat or noisy",
+     "check": "Look for a broken wire in that lead. Swap leads to confirm.",
+     "src": [
+      "whocore2011",
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "power",
+     "sign": "Will not switch on",
+     "check": "Check the switch, fuse, battery and charger.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "mechanical",
+     "sign": "Faint or missing print",
+     "check": "Check the paper, then the writing stylus or print head.",
+     "src": [
+      "whorepair1994"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Electrical safety: insulation resistance, earth, enclosure and patient leakage current, and patient auxiliary current.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Heart rate and signal size compared with an ECG simulator.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Safety checks at least twice a year, written in a log book.",
+     "src": [
+      "whorepair1994"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "ECG simulator",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Electrical safety analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 2,
+   "cost": {
+    "text": "USD 975 to 6,000 for a new unit. Typical life 10 years. These are 2011 world prices, not Indian quotes.",
+    "src": [
+     "whocore2011"
+    ],
+    "year": 2011
+   },
+   "open": [
+    "sonqusim2024",
+    "ecgthesis2023",
+    "ad823x2020"
+   ],
+   "redesign": {
+    "text": "ECG simulators have been built from an Arduino and simple parts, and were recognised by six different patient monitors. This is our first redesign brief.",
+    "src": [
+     "ecgthesis2023",
+     "sonqusim2024"
+    ]
+   },
+   "stop": "Stop if the earth wire or plug is damaged, or if anyone feels a tingle. Beyond leads, battery and switch, send it to the maker or a biomedical engineer.",
+   "notes": [],
+   "gap": null,
+   "perNote": null,
+   "aliases": [
+    "ekg",
+    "electrocardiograph"
+   ]
+  },
+  {
+   "slug": "nebuliser",
+   "name": "Nebuliser",
+   "group": "Breathing",
+   "does": {
+    "text": "Turns liquid medicine into a fine mist that can be breathed in.",
+    "src": [
+     "neb1995"
+    ]
+   },
+   "how": {
+    "text": "A small compressor blows air through a cup of medicine and breaks it into droplets. Air flow and cup design set the droplet size.",
+    "src": [
+     "neb1995",
+     "hpn2014"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Compressor, air filter, tubing, medicine cup and mask or mouthpiece.",
+     "src": [
+      "neb1995",
+      "nebcontam2006"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Clean the cup and mouthpiece after every use. In one study, most contaminated nebulisers had not been cleaned that often.",
+     "src": [
+      "nebcontam2006"
+     ]
+    },
+    {
+     "text": "Use the cup that matches the compressor. Changing the pair changes the dose.",
+     "src": [
+      "neb1995"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "plumbing",
+     "sign": "Little or no mist",
+     "check": "Clean the cup and check the tubing and joints. Low air flow gives less mist.",
+     "src": [
+      "neb1995"
+     ]
+    },
+    {
+     "domain": "motors",
+     "sign": "Motor runs but air is weak",
+     "check": "Check the filter and tubing, then have the compressor flow measured.",
+     "src": [
+      "neb1995"
+     ]
+    },
+    {
+     "domain": "electrical",
+     "sign": "Does not run",
+     "check": "One was repaired at the Repair Café. Unplug it before opening, and have a trained person check the wiring.",
+     "src": [
+      "repaircafe"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Electrical safety: insulation resistance, earth, enclosure and patient leakage current, and patient auxiliary current.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Air flow measured at the nebuliser. In 23 pairs it ranged from 3 to 8 L per minute.",
+     "src": [
+      "neb1995"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Gas flow analyser (listed for ultrasonic nebulisers)",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Electrical safety analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 2,
+   "cost": null,
+   "open": [
+    "hpn2014"
+   ],
+   "redesign": {
+    "text": "A human-powered compressor matched a common electric one for flow and droplet size, which could help during power cuts.",
+    "src": [
+     "hpn2014"
+    ]
+   },
+   "stop": "Unplug and stop if it smells of burning, gets very hot or gives a shock.",
+   "notes": [],
+   "gap": "We found little published guidance on repairing nebulisers. The fault list is short for that reason.",
+   "perNote": null,
+   "aliases": [
+    "nebulizer"
+   ]
+  },
+  {
+   "slug": "suction-machine",
+   "name": "Suction machine",
+   "group": "Emergency",
+   "does": {
+    "text": "Clears mucus, blood or fluid from a patient's airway or from an operation site.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "how": {
+    "text": "A pump creates a vacuum in a jar, and the fluid is drawn through tubing into it. A float valve stops fluid reaching the pump.",
+    "src": [
+     "whocore2011",
+     "ziken2005"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Pump (diaphragm, piston or rotary vane), jar and lid seal, float valve, filter, gauge and tubing.",
+     "src": [
+      "whocore2011",
+      "ziken2005"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Empty the jar before it is three quarters full.",
+     "src": [
+      "ziken2005"
+     ]
+    },
+    {
+     "text": "Check that the float valve moves, the lid seal is sound and the tubing is straight.",
+     "src": [
+      "ziken2005"
+     ]
+    },
+    {
+     "text": "Replace a wet or discoloured filter. Fluid passing it can damage the pump and spread infection.",
+     "src": [
+      "ziken2005"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "plumbing",
+     "sign": "Weak suction",
+     "check": "Put a finger over the pump inlet. If the gauge now rises, the leak is in the jar or tubing. If not, the fault is inside the machine.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "plumbing",
+     "sign": "Gauge reads high but nothing is drawn",
+     "check": "The tubing is blocked. Clear or replace it.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "mechanical",
+     "sign": "Weak suction, leak is inside",
+     "check": "Check for a hole in the pump diaphragm. Disinfect the machine before opening.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "mechanical",
+     "sign": "Loud noise",
+     "check": "A reported problem. Have the pump inspected.",
+     "src": [
+      "whocore2011"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Electrical safety: insulation resistance, earth, enclosure and patient leakage current, and patient auxiliary current.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Vacuum level and gauge accuracy.",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Pressure calibrator",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Electrical safety analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 2,
+   "cost": {
+    "text": "USD 160 to 5,000 for a new unit. Typical life 8 to 10 years. These are 2011 world prices, not Indian quotes.",
+    "src": [
+     "whocore2011"
+    ],
+    "year": 2011
+   },
+   "open": [
+    "footsuction2025"
+   ],
+   "redesign": {
+    "text": "A foot-operated unit needs no power. A tested local version would give every ward a backup.",
+    "src": [
+     "footsuction2025"
+    ]
+   },
+   "stop": "Disinfect before any repair. Do not run it with a wet filter or without its float valve.",
+   "notes": [],
+   "gap": null,
+   "perNote": null,
+   "aliases": [
+    "aspirator",
+    "suction pump"
+   ]
+  },
+  {
+   "slug": "oxygen-concentrator",
+   "name": "Oxygen concentrator",
+   "group": "Breathing",
+   "does": {
+    "text": "Takes in room air and gives out a flow of concentrated oxygen, so no cylinder is needed.",
+    "src": [
+     "whoconc2015"
+    ]
+   },
+   "how": {
+    "text": "A compressor pushes air through beds of zeolite, a mineral that holds back nitrogen. The oxygen that passes through collects in a tank and flows to the patient.",
+    "src": [
+     "whoconc2015"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Coarse and intake filters, compressor, cooling fan, valves, two sieve beds, product tank, flowmeter, oxygen monitor and circuit board.",
+     "src": [
+      "whoconc2015"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Wash the coarse filter with mild detergent every week, and at least twice a week where it is dusty. Dry it before putting it back.",
+     "src": [
+      "whoconc2015"
+     ]
+    },
+    {
+     "text": "Keep a spare filter in place while washing the other.",
+     "src": [
+      "whoconc2015"
+     ]
+    },
+    {
+     "text": "Protect it from unstable mains power and damp, which damage sieve beds and circuit boards.",
+     "src": [
+      "concreview2025"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "power",
+     "sign": "Does not turn on",
+     "check": "Check the cord, socket, circuit breaker, internal fuse and switch.",
+     "src": [
+      "whoconc2015"
+     ]
+    },
+    {
+     "domain": "plumbing",
+     "sign": "Oxygen level is low",
+     "check": "Check all filters first, then compressor pressure. The sieve beds may need replacing.",
+     "src": [
+      "whoconc2015"
+     ]
+    },
+    {
+     "domain": "motors",
+     "sign": "Compressor stops now and then",
+     "check": "Check the coarse filter, cabinet fan, capacitor and thermal switch.",
+     "src": [
+      "whoconc2015"
+     ]
+    },
+    {
+     "domain": "motors",
+     "sign": "Overheats",
+     "check": "Check the fan and wash the coarse filter. Check for high or low mains voltage.",
+     "src": [
+      "whoconc2015"
+     ]
+    },
+    {
+     "domain": "plumbing",
+     "sign": "No flow",
+     "check": "Look for a kinked or blocked tube, then check the filters and internal joints for leaks.",
+     "src": [
+      "whoconc2015"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Electrical safety: insulation resistance, earth, enclosure and patient leakage current, and patient auxiliary current.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Oxygen level above 82%, measured with a calibrated oxygen analyser at least once a year, and every three to four months if possible.",
+     "src": [
+      "whoconc2015"
+     ]
+    },
+    {
+     "text": "Outlet pressure and flow.",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Oxygen analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Pressure gauge",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Electrical safety analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 2,
+   "cost": null,
+   "open": [
+    "covox2022"
+   ],
+   "redesign": {
+    "text": "All seven models in one study gave low oxygen at 40°C and 95% humidity. Better protection from heat, damp, dust and power cuts matters in Kerala's climate.",
+    "src": [
+     "peel2013",
+     "concreview2025",
+     "rassool2021"
+    ]
+   },
+   "stop": "Stop if the oxygen alarm stays on or the unit overheats. Move the patient to another oxygen source first. Keep flames and smoking away.",
+   "notes": [
+    {
+     "text": "In a review, small repairs were often done within a day for under USD 10.",
+     "src": [
+      "concreview2025"
+     ]
+    }
+   ],
+   "gap": null,
+   "perNote": null,
+   "aliases": [
+    "oxygen machine"
+   ]
+  },
+  {
+   "slug": "radiant-warmer",
+   "name": "Radiant warmer",
+   "group": "Newborn care",
+   "does": {
+    "text": "Keeps a newborn warm on an open bed so staff can reach the baby easily.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "how": {
+    "text": "A heater above the bed gives out infrared heat that the skin absorbs. A skin sensor adjusts the heater in automatic mode.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Overhead heater, skin temperature probe, controller, alarm and bed.",
+     "src": [
+      "whocore2011"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Make sure the skin probe stays attached. Too much heat can cause burns, brain damage or death.",
+     "src": [
+      "whocore2011"
+     ]
+    },
+    {
+     "text": "Paediatricians should lead the choice of settings and train the staff who use it.",
+     "src": [
+      "ziken2005"
+     ]
+    },
+    {
+     "text": "Watch fluid balance. Babies under warmers needed more fluid on days two to four in one study.",
+     "src": [
+      "warmer2001"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "user",
+     "sign": "Baby too hot or too cold",
+     "check": "Check that the skin probe is attached and the right mode is set. Watch the baby, not only the display.",
+     "src": [
+      "whocore2011"
+     ]
+    },
+    {
+     "domain": "electrical",
+     "sign": "Temperature reading looks wrong",
+     "check": "Have it tested with a radiant warmer analyser.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "domain": "electrical",
+     "sign": "Baby overheats",
+     "check": "Stop using it. Overheating can cause burns, brain damage or death.",
+     "src": [
+      "whocore2011"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Electrical safety: insulation resistance, earth, enclosure and patient leakage current, and patient auxiliary current.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Temperature accuracy and alarms, measured with a radiant warmer analyser.",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Incubator or radiant warmer analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Electrical safety analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 4,
+   "cost": {
+    "text": "USD 3,250 to 26,000 for a new unit. Typical life 8 years. These are 2011 world prices, not Indian quotes.",
+    "src": [
+     "whocore2011"
+    ],
+    "year": 2011
+   },
+   "open": [],
+   "redesign": {
+    "text": "The newborn product profiles set the performance a low-cost warmer should reach, which gives a local design a clear target.",
+    "src": [
+     "tpp2023"
+    ]
+   },
+   "stop": "Stop if the temperature alarm fails, the probe is damaged or the baby overheats. Move the baby to another heat source first.",
+   "notes": [],
+   "gap": "We found little published guidance on repairing radiant warmers, and no open design we would suggest building.",
+   "perNote": null,
+   "aliases": [
+    "baby warmer",
+    "open care system"
+   ]
+  },
+  {
+   "slug": "phototherapy-unit",
+   "name": "Phototherapy unit",
+   "group": "Newborn care",
+   "does": {
+    "text": "Treats newborn jaundice with blue light.",
+    "src": [
+     "tpp2023"
+    ]
+   },
+   "how": {
+    "text": "Blue light on the skin helps the body clear bilirubin. The treatment depends on how strong the light is and how much skin it covers.",
+    "src": [
+     "footprint2022",
+     "irrad2018"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Blue LEDs or fluorescent tubes, power supply, stand and timer.",
+     "src": [
+      "decay2016",
+      "footprint2022"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Cover the baby's eyes. Light without eye covers can damage the retina.",
+     "src": [
+      "ziken2005"
+     ]
+    },
+    {
+     "text": "Keep the light at the distance the maker gives. Moving it closer is a simple way to raise a weak dose.",
+     "src": [
+      "irrad2018"
+     ]
+    },
+    {
+     "text": "Track lamp age. Fluorescent tubes needed changing every five to six weeks in one study, while LEDs stayed stable over 19 weeks.",
+     "src": [
+      "decay2016"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "electrical",
+     "sign": "Light looks normal but the dose is low",
+     "check": "Only a meter can show this. In one city, 62% of units were below the intensive treatment level.",
+     "src": [
+      "irrad2018"
+     ]
+    },
+    {
+     "domain": "electrical",
+     "sign": "Tubes are dim or old",
+     "check": "Replace the whole set and measure again.",
+     "src": [
+      "decay2016"
+     ]
+    },
+    {
+     "domain": "user",
+     "sign": "Only part of the baby is lit",
+     "check": "Reposition the unit. The area covered at full strength varied about twentyfold between models.",
+     "src": [
+      "footprint2022"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Electrical safety: insulation resistance, earth, enclosure and patient leakage current, and patient auxiliary current.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Light strength at the baby's position. Intensive treatment needs 30 microwatts per square centimetre per nanometre or more.",
+     "src": [
+      "irrad2018"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Radiometer or irradiance meter",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Electrical safety analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 4,
+   "cost": null,
+   "open": [],
+   "redesign": {
+    "text": "A low-cost light meter could show which units are too weak. About half the devices in ten Dutch units gave a low dose.",
+    "src": [
+     "nicuphoto2012"
+    ]
+   },
+   "stop": "Stop if the unit is hot to touch, flickers or smells of burning. Do not judge the dose by eye.",
+   "notes": [
+    {
+     "text": "Typical life about 10 years.",
+     "src": [
+      "ziken2005"
+     ]
+    }
+   ],
+   "gap": null,
+   "perNote": null,
+   "aliases": [
+    "bili light"
+   ]
+  },
+  {
+   "slug": "transport-incubator",
+   "name": "Transport incubator",
+   "group": "Newborn care",
+   "does": {
+    "text": "Keeps a newborn warm and protected while being moved.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "how": {
+    "text": "Warm air is circulated inside a clear, closed hood, and a controller holds the set temperature.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Heater, fan, thermostat, over-temperature alarm, hood with hand ports, battery, filter and mattress.",
+     "src": [
+      "whocore2011",
+      "whorepair1994"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Clean the cabinet after each baby. Warm, damp air helps bacteria grow.",
+     "src": [
+      "ziken2005"
+     ]
+    },
+    {
+     "text": "Keep the hand ports closed or covered. Open ports let the temperature fall, more so in a cool room.",
+     "src": [
+      "portcover2023"
+     ]
+    },
+    {
+     "text": "Change the air filter when the maker says.",
+     "src": [
+      "ziken2005"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "plumbing",
+     "sign": "Does not hold temperature",
+     "check": "Check the door and port seals for gaps.",
+     "src": [
+      "whorepair1994",
+      "portcover2023"
+     ]
+    },
+    {
+     "domain": "motors",
+     "sign": "Noisy fan",
+     "check": "Have the fan bearings checked.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "electrical",
+     "sign": "Too hot",
+     "check": "Take the baby out and stop using it. Thermostat failure has been linked to deaths and injuries.",
+     "src": [
+      "whocore2011"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Electrical safety: insulation resistance, earth, enclosure and patient leakage current, and patient auxiliary current.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Warms up, holds the set temperature and sounds the over-temperature alarm. Check twice a year and after each cleaning.",
+     "src": [
+      "whorepair1994"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Incubator analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Electrical safety analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 4,
+   "cost": {
+    "text": "USD 13,000 to 43,000 for a new unit. Typical life 7 to 10 years. These are 2011 world prices, not Indian quotes.",
+    "src": [
+     "whocore2011"
+    ],
+    "year": 2011
+   },
+   "open": [
+    "cardboard2020"
+   ],
+   "redesign": {
+    "text": "An Indian trial found stable babies kept similar temperatures in a cardboard incubator with a USD 200 heater. That was in a ward, so a transport version would need its own tests.",
+    "src": [
+     "cardboard2020"
+    ]
+   },
+   "stop": "If the over-temperature alarm sounds or fails a test, take the baby out and stop using it.",
+   "notes": [
+    {
+     "text": "The price is for infant incubators in general, including transport models.",
+     "src": [
+      "whocore2011"
+     ]
+    }
+   ],
+   "gap": null,
+   "perNote": null,
+   "aliases": [
+    "baby incubator"
+   ]
+  },
+  {
+   "slug": "autoclave",
+   "name": "Autoclave",
+   "group": "Sterilising and laboratory",
+   "does": {
+    "text": "Sterilises instruments and dressings with steam under pressure.",
+    "src": [
+     "whorepair1994"
+    ]
+   },
+   "how": {
+    "text": "Steam under pressure gets hotter than boiling water. Germs are killed when all parts of the load stay at the right temperature for long enough.",
+    "src": [
+     "whorepair1994"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Chamber, door and gasket, heater, pressure gauge, safety valve, air vent and timer.",
+     "src": [
+      "whorepair1994"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Check the water before switching on. Boiling dry damages the load and the machine and can burn the user.",
+     "src": [
+      "ziken2005"
+     ]
+    },
+    {
+     "text": "Let the air out fully. Trapped air stops the load being sterilised.",
+     "src": [
+      "ziken2005"
+     ]
+    },
+    {
+     "text": "Clean the door gasket, clamps and valves.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "text": "Use a biological or chemical indicator every week.",
+     "src": [
+      "whorepair1994"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "plumbing",
+     "sign": "Steam leaks from the door",
+     "check": "Clean the gasket and replace it if worn.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "mechanical",
+     "sign": "Gauge does not move or reads wrong",
+     "check": "Stop using it. Four autoclaves in a study of 13 Nepali hospitals had faulty gauges.",
+     "src": [
+      "nepalsteam2019"
+     ]
+    },
+    {
+     "domain": "user",
+     "sign": "Indicator fails",
+     "check": "Repeat with a smaller load and full air removal. If it fails again, take it out of service.",
+     "src": [
+      "ziken2005",
+      "nepalsteam2019"
+     ]
+    },
+    {
+     "domain": "plumbing",
+     "sign": "Pressure stays low",
+     "check": "Look for a leaking valve or gasket. Pressure below 15 psi was linked to failed cycles.",
+     "src": [
+      "whorepair1994",
+      "nepalsteam2019"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Temperature and pressure checked against a standard. Gauges every three months.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "text": "Common settings: 122°C for 15 minutes, 128°C for 10 minutes or 136°C for 3 minutes.",
+     "src": [
+      "whorepair1994"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Pressure calibrator",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Temperature calibrator",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 4,
+   "cost": null,
+   "open": [],
+   "redesign": {
+    "text": "A low-cost logger for temperature and pressure would show whether each cycle worked. In Nepal, 71% of cycles did not.",
+    "src": [
+     "nepalsteam2019"
+    ]
+   },
+   "stop": "Never open the door under pressure. Never block, adjust or bypass a safety valve. Pressure vessel repairs need a qualified person.",
+   "notes": [],
+   "gap": null,
+   "perNote": "Flash autoclaves are listed at 2 checks a year.",
+   "aliases": [
+    "steriliser",
+    "sterilizer",
+    "pressure cooker"
+   ]
+  },
+  {
+   "slug": "centrifuge",
+   "name": "Centrifuge",
+   "group": "Sterilising and laboratory",
+   "does": {
+    "text": "Spins samples fast to separate parts such as blood cells and plasma.",
+    "src": [
+     "whorepair1994"
+    ]
+   },
+   "how": {
+    "text": "A motor turns a rotor holding the tubes. The force depends on the speed and the distance from the centre.",
+    "src": [
+     "whorepair1994"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Motor, brushes on older models, rotor and buckets, lid and lock, timer and speed control.",
+     "src": [
+      "whorepair1994"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Balance the load every time, and place the machine on a firm, level surface.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "text": "Use stoppered tubes and sealed buckets so infectious droplets do not escape.",
+     "src": [
+      "ziken2005"
+     ]
+    },
+    {
+     "text": "Use only rotors made for that model, and keep a log of their use.",
+     "src": [
+      "wholab2008"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "user",
+     "sign": "Shakes or makes a loud noise",
+     "check": "Stop at once. Rebalance the load and check the surface is level.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "motors",
+     "sign": "Sparks or loses power",
+     "check": "Have the carbon brushes checked. Worn brushes can spark.",
+     "src": [
+      "whorepair1994",
+      "ziken2005"
+     ]
+    },
+    {
+     "domain": "mechanical",
+     "sign": "Grinding sound with a balanced load",
+     "check": "The bearings may be worn. Take it out of service.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "mechanical",
+     "sign": "Starts with the lid open",
+     "check": "Stop using it until the lid lock is repaired.",
+     "src": [
+      "whorepair1994"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Electrical safety: insulation resistance, earth, enclosure and patient leakage current, and patient auxiliary current.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Speed measured with a tachometer, timer and lid lock.",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Tachometer",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Electrical safety analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 2,
+   "cost": null,
+   "open": [
+    "handcentri2011",
+    "minicentri2022"
+   ],
+   "redesign": {
+    "text": "A hand-powered centrifuge costing about USD 35 tracked the standard blood test closely, which suits outreach camps without power.",
+    "src": [
+     "handcentri2011"
+    ]
+   },
+   "stop": "Never open the lid while it is spinning or defeat the lid lock. Disinfect it before any repair.",
+   "notes": [],
+   "gap": null,
+   "perNote": null,
+   "aliases": [
+    "blood spinner"
+   ]
+  },
+  {
+   "slug": "baby-scale",
+   "name": "Baby weighing scale",
+   "group": "Newborn care",
+   "does": {
+    "text": "Measures a baby's weight.",
+    "src": [
+     "nhsrc2024"
+    ]
+   },
+   "how": {
+    "text": "The weight presses on a load cell, which turns the force into an electrical signal shown as a number.",
+    "src": [
+     "wholab2008"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Weighing tray, load cell or lever, circuit and display, battery or mains supply and levelling feet.",
+     "src": [
+      "wholab2008"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Place it on a firm, level surface and set it to zero before each use.",
+     "src": [
+      "wholab2008"
+     ]
+    },
+    {
+     "text": "Clean the tray and check the zero every day.",
+     "src": [
+      "wholab2008"
+     ]
+    },
+    {
+     "text": "Check it regularly with known weights.",
+     "src": [
+      "ziken2005",
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "user",
+     "sign": "Will not return to zero",
+     "check": "Check it is level and nothing touches the tray, then set to zero again.",
+     "src": [
+      "wholab2008"
+     ]
+    },
+    {
+     "domain": "mechanical",
+     "sign": "Different answers for the same weight",
+     "check": "Remove draughts and vibration, then test with a reference weight.",
+     "src": [
+      "wholab2008"
+     ]
+    },
+    {
+     "domain": "mechanical",
+     "sign": "Wrong with a reference weight",
+     "check": "Label it and send it for calibration.",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Readings compared with reference weights across the range used for babies.",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Reference weights",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 2,
+   "cost": null,
+   "open": [],
+   "redesign": {
+    "text": "Reference weights are simple to share between hospitals. A travelling set with a log could check every baby scale in a district.",
+    "src": [
+     "nhsrc2024"
+    ]
+   },
+   "stop": "Do not use a scale that fails a reference weight check for working out medicine doses.",
+   "notes": [
+    {
+     "text": "Typical life about 15 years.",
+     "src": [
+      "ziken2005"
+     ]
+    }
+   ],
+   "gap": "We found no good study of baby scale accuracy in hospitals. Care steps come from a WHO manual on laboratory balances, which work in a similar way.",
+   "perNote": null,
+   "aliases": [
+    "weighing machine",
+    "infant scale"
+   ]
+  },
+  {
+   "slug": "glucometer",
+   "name": "Glucometer",
+   "group": "Sterilising and laboratory",
+   "does": {
+    "text": "Measures blood sugar from a drop of blood.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "how": {
+    "text": "An enzyme on the test strip reacts with glucose. The meter measures the change in colour, or the small electric current it creates.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Meter, strip slot, display, battery, test strips and lancet.",
+     "src": [
+      "whocore2011"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Check the date on the strips and store them as the pack says. Old or badly stored strips give wrong readings.",
+     "src": [
+      "whocore2011"
+     ]
+    },
+    {
+     "text": "Clean the meter between patients and use a new lancet each time.",
+     "src": [
+      "whocore2011"
+     ]
+    },
+    {
+     "text": "Repeat a surprising result with a laboratory test, above all when sugar may be low.",
+     "src": [
+      "glucreview2013"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "user",
+     "sign": "Odd or unexpected result",
+     "check": "Check the date and storage of the strips, then repeat with a new strip.",
+     "src": [
+      "whocore2011"
+     ]
+    },
+    {
+     "domain": "user",
+     "sign": "Results differ from the laboratory",
+     "check": "Check the strips first. Average error ranged from 5.6% to 20.8% across 17 meters.",
+     "src": [
+      "whocore2011",
+      "gluc17"
+     ]
+    },
+    {
+     "domain": "power",
+     "sign": "Will not switch on",
+     "check": "Replace the battery.",
+     "src": [
+      "whocore2011"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Results compared with a laboratory analyser on a venous sample.",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Biochemistry analyser, using a venous sample",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 2,
+   "cost": {
+    "text": "USD 15 to 1,500 for a new unit. Typical life 5 to 7 years. These are 2011 world prices, not Indian quotes.",
+    "src": [
+     "whocore2011"
+    ],
+    "year": 2011
+   },
+   "open": [],
+   "redesign": {
+    "text": "A shared log of meter and laboratory results would show which meters drift, without new hardware.",
+    "src": [
+     "gluc17"
+    ]
+   },
+   "stop": "Do not rely on a meter reading alone in a critically ill patient or when low sugar is suspected.",
+   "notes": [],
+   "gap": "Most faults come from strips and technique, so there is little to repair. We found no open design we would suggest building.",
+   "perNote": null,
+   "aliases": [
+    "glucose meter",
+    "sugar machine"
+   ]
+  },
+  {
+   "slug": "anaesthesia-workstation",
+   "name": "Anaesthesia workstation",
+   "group": "Operating theatre",
+   "does": {
+    "text": "Delivers oxygen and anaesthetic gases, breathes for the patient during surgery and monitors them.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "how": {
+    "text": "Gases from pipelines or cylinders are mixed, and a vaporiser adds a measured amount of anaesthetic. A ventilator pushes the mixture into the breathing circuit, and a scavenging system removes waste gas.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Gas supply and regulators, flowmeters, vaporisers, breathing circuit, ventilator, scavenging, monitors and suction.",
+     "src": [
+      "whocore2011",
+      "anaescheck2013"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Do the full machine check before the first case, following a written checklist and the manual.",
+     "src": [
+      "anaescheck2013"
+     ]
+    },
+    {
+     "text": "Keep a working self-inflating bag and a second oxygen source beside the machine.",
+     "src": [
+      "anaescheck2013"
+     ]
+    },
+    {
+     "text": "Plan for supply problems, staff training and workload. Staff in Sierra Leone named all of these as ways the machine can fail.",
+     "src": [
+      "fmea2014"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "plumbing",
+     "sign": "Leak in the low-pressure system",
+     "check": "Check joints with soapy water. The leak should be under 100 mL per minute at 30 mmHg.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "electrical",
+     "sign": "No sound when oxygen is cut",
+     "check": "The oxygen failure alarm should sound for at least 10 seconds. If it does not, do not use the machine.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "plumbing",
+     "sign": "Flowmeter seems wrong",
+     "check": "It should be within 2.5% of full scale. Have it calibrated.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "user",
+     "sign": "Many alarms during surgery",
+     "check": "Check the limits and sensors. Alarms averaged about 1.2 a minute in one study.",
+     "src": [
+      "schmid2011"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Electrical safety: insulation resistance, earth, enclosure and patient leakage current, and patient auxiliary current.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Gas flow, pressure, volume and oxygen level, measured with a gas flow analyser.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Emergency oxygen flush between 35 and 75 L per minute. Vaporiser output needs a gas analyser.",
+     "src": [
+      "whorepair1994"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Gas flow analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Electrical safety analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 2,
+   "cost": {
+    "text": "USD 5,000 to 100,000 for a new unit. Typical life 8 to 10 years. These are 2011 world prices, not Indian quotes.",
+    "src": [
+     "whocore2011"
+    ],
+    "year": 2011
+   },
+   "open": [
+    "pytutester2022"
+   ],
+   "redesign": {
+    "text": "An open flow tester could help screen the ventilator part. Vaporisers should stay with accredited services.",
+    "src": [
+     "pytutester2022",
+     "whorepair1994"
+    ]
+   },
+   "stop": "Do not use a machine that fails its pre-use check. Never open vaporisers, regulators or gas interlocks without maker training.",
+   "notes": [],
+   "gap": null,
+   "perNote": null,
+   "aliases": [
+    "boyle's machine",
+    "anesthesia machine"
+   ]
+  },
+  {
+   "slug": "electrosurgical-unit",
+   "name": "Electrosurgical unit",
+   "group": "Operating theatre",
+   "does": {
+    "text": "Cuts tissue and stops bleeding during surgery with high-frequency electric current.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "how": {
+    "text": "In monopolar mode, current flows from the tip through the patient to a large return pad. In bipolar mode it flows only between the two tips of the instrument.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Generator, active handpiece, return pad and cable, foot switch and alarms.",
+     "src": [
+      "whocore2011",
+      "whorepair1994"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Apply the whole return pad firmly to clean skin. A pad that comes loose is a common cause of burns.",
+     "src": [
+      "whocore2011"
+     ]
+    },
+    {
+     "text": "Inspect cables and insulation before every case.",
+     "src": [
+      "whorepair1994",
+      "esulap2012"
+     ]
+    },
+    {
+     "text": "Take care with oxygen nearby, because there is a risk of fire.",
+     "src": [
+      "whocore2011"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "electrical",
+     "sign": "No output or weak cutting",
+     "check": "Check leads and connections first. Most problems are faulty leads.",
+     "src": [
+      "whorepair1994"
+     ]
+    },
+    {
+     "domain": "user",
+     "sign": "Return pad alarm",
+     "check": "Reapply or replace the pad and check its cable. Do not silence it and carry on.",
+     "src": [
+      "whocore2011"
+     ]
+    },
+    {
+     "domain": "electrical",
+     "sign": "Damaged insulation on an instrument",
+     "check": "Take it out of use. Insulation failure can burn tissue out of view.",
+     "src": [
+      "esulap2012"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Electrical safety: insulation resistance, earth, enclosure and patient leakage current, and patient auxiliary current.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Power output at each setting and high-frequency leakage.",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Electrosurgical analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Electrical safety analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 2,
+   "cost": {
+    "text": "USD 1,500 to 14,000 for a new unit. Typical life 7 to 10 years. These are 2011 world prices, not Indian quotes.",
+    "src": [
+     "whocore2011"
+    ],
+    "year": 2011
+   },
+   "open": [],
+   "redesign": {
+    "text": "A simple cable and return pad tester for theatres could catch the most common fault before surgery starts.",
+    "src": [
+     "whorepair1994",
+     "whocore2011"
+    ]
+   },
+   "stop": "Never open the generator. Stop if anyone is shocked or burned, or if a pad alarm will not clear. Old units with a hard-earthed return should be replaced.",
+   "notes": [],
+   "gap": "We found no open design we would suggest building. This is a high-voltage device used inside the body.",
+   "perNote": "Bipolar surgical diathermy is listed at 4 checks a year.",
+   "aliases": [
+    "diathermy",
+    "cautery",
+    "esu"
+   ]
+  },
+  {
+   "slug": "foetal-doppler",
+   "name": "Foetal Doppler",
+   "group": "Newborn care",
+   "does": {
+    "text": "Picks up a baby's heartbeat in the womb using ultrasound, so staff can listen and count.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "how": {
+    "text": "A crystal sends sound waves into the body. Waves that bounce off the moving heart come back changed, and the unit turns them into sound.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Ultrasound probe, cable, speaker, display and battery.",
+     "src": [
+      "whocore2011"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Use enough gel, and wipe the probe clean after every patient.",
+     "src": [
+      "whocore2011"
+     ]
+    },
+    {
+     "text": "Recharge the battery after use.",
+     "src": [
+      "whocore2011"
+     ]
+    },
+    {
+     "text": "Give new users time to practise with someone experienced.",
+     "src": [
+      "ziken2005"
+     ]
+    },
+    {
+     "text": "Lock it away when not in use, because small devices are easily lost.",
+     "src": [
+      "ziken2005"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "user",
+     "sign": "No heartbeat heard",
+     "check": "Add gel and move the probe slowly. Body fat and position can hide the sound. If there is still none, get clinical help at once.",
+     "src": [
+      "whocore2011"
+     ]
+    },
+    {
+     "domain": "power",
+     "sign": "Weak sound or switches off",
+     "check": "Recharge or replace the battery.",
+     "src": [
+      "whocore2011"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Heart rate reading compared with a foetal simulator.",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "Foetal simulator",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 2,
+   "cost": {
+    "text": "USD 350 to 800 for a new unit. Typical life 8 years. These are 2011 world prices, not Indian quotes.",
+    "src": [
+     "whocore2011"
+    ],
+    "year": 2011
+   },
+   "open": [],
+   "redesign": {
+    "text": "A wind-up Doppler needs no battery supply and found more abnormal heart rates than a Pinard horn in Uganda. Whether it improves outcomes is not proven.",
+    "src": [
+     "ugdoppler2015",
+     "tanzdoppler2018"
+    ]
+   },
+   "stop": "If the heartbeat cannot be found, treat it as a clinical emergency, not a device fault.",
+   "notes": [],
+   "gap": "We found little published guidance on repairing foetal Dopplers, and no open design we would suggest building.",
+   "perNote": null,
+   "aliases": [
+    "fetal doppler",
+    "ctg"
+   ]
+  },
+  {
+   "slug": "abg-analyser",
+   "name": "Blood gas analyser",
+   "group": "Sterilising and laboratory",
+   "does": {
+    "text": "Measures acidity, oxygen and carbon dioxide in blood, often with electrolytes and glucose.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "how": {
+    "text": "Small electrodes respond to acidity, oxygen and carbon dioxide in the sample. Ion-selective electrodes measure salts such as sodium and potassium.",
+    "src": [
+     "whocore2011"
+    ]
+   },
+   "parts": [
+    {
+     "text": "Electrodes or cartridge, sample probe, pump and tubing, reagents, waste container and printer.",
+     "src": [
+      "whocore2011"
+     ]
+    }
+   ],
+   "care": [
+    {
+     "text": "Remove air bubbles and test quickly: within 15 minutes if oxygen results matter, and within 30 minutes otherwise.",
+     "src": [
+      "preabg2013"
+     ]
+    },
+    {
+     "text": "Label the sample correctly.",
+     "src": [
+      "preabg2013"
+     ]
+    },
+    {
+     "text": "Check reagent dates and wear gloves. Reagents last one to two years.",
+     "src": [
+      "whocore2011"
+     ]
+    }
+   ],
+   "faults": [
+    {
+     "domain": "user",
+     "sign": "Result does not fit the patient",
+     "check": "Repeat with a fresh sample, collected and handled correctly.",
+     "src": [
+      "preabg2013"
+     ]
+    },
+    {
+     "domain": "user",
+     "sign": "Differs from the laboratory",
+     "check": "Do not mix sodium, potassium and glucose results from two machines without checking how they compare locally.",
+     "src": [
+      "nakabg2016",
+      "abged2025"
+     ]
+    },
+    {
+     "domain": "electrical",
+     "sign": "Quality check or calibration fails",
+     "check": "Do not report results. Follow the maker's steps and call service.",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "qc": [
+    {
+     "text": "Electrical safety: insulation resistance, earth, enclosure and patient leakage current, and patient auxiliary current.",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Calibration with buffers and electrolyte standards, as the maker says.",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "reference": [
+    {
+     "text": "pH buffers and electrolyte standards",
+     "src": [
+      "nhsrc2024"
+     ]
+    },
+    {
+     "text": "Electrical safety analyser",
+     "src": [
+      "nhsrc2024"
+     ]
+    }
+   ],
+   "checksPerYear": 4,
+   "cost": {
+    "text": "USD 150 to 165,000 for a new unit. Typical life 4 to 6 years. These are 2011 world prices, not Indian quotes.",
+    "src": [
+     "whocore2011"
+    ],
+    "year": 2011
+   },
+   "open": [],
+   "redesign": {
+    "text": "A shared local quality scheme between hospitals would show whether analysers agree, without building new hardware.",
+    "src": [
+     "nakabg2016",
+     "abged2025"
+    ]
+   },
+   "stop": "Do not report results after a failed quality check. Treat all samples and waste as infectious.",
+   "notes": [
+    {
+     "text": "The price covers handheld to benchtop blood gas and chemistry analysers.",
+     "src": [
+      "whocore2011"
+     ]
+    }
+   ],
+   "gap": "We found no open design we would suggest building.",
+   "perNote": null,
+   "aliases": [
+    "blood gas machine",
+    "arterial blood gas"
+   ]
+  }
+ ]
+}

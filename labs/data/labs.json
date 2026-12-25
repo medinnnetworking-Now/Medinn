@@ -1,0 +1,99 @@
+{
+ "checked": "2026-12-24",
+ "nablSearch": "https://nablwp.qci.org.in/laboratorysearchone",
+ "labs": [
+  {
+   "id": "stqc-south",
+   "name": "STQC, ERTL (South)",
+   "place": "Akkulam, Thiruvananthapuram",
+   "kind": "Government laboratory",
+   "state": "Kerala",
+   "covers": "Says it can calibrate electrosurgical units, defibrillators, ECG machines, patient monitors, blood pressure devices, pulse oximeters, syringe pumps and ventilators, and run electrical safety tests.",
+   "status": "Its site says its calibration services are NABL accredited. Certificate scope not checked by us.",
+   "url": "https://stqc.gov.in/medical-equipment-calibration",
+   "src": [
+    "stqc"
+   ],
+   "devices": [
+    "electrosurgical-unit",
+    "defibrillator",
+    "ecg-machine",
+    "multipara-monitor",
+    "bp-apparatus",
+    "pulse-oximeter",
+    "syringe-pump",
+    "ventilator"
+   ]
+  },
+  {
+   "id": "kimshealth",
+   "name": "KIMSHEALTH Medical Devices Testing and Calibration Laboratory",
+   "place": "Thiruvananthapuram",
+   "kind": "Hospital laboratory",
+   "state": "Kerala",
+   "covers": "Medical device testing and calibration. Ask for the device list.",
+   "status": "Accreditation reported in January 2022. Current status not confirmed by us.",
+   "url": "https://medicaldialogues.in/state-news/kerala/nabl-accredits-kimshealth-medical-devices-testing-and-calibration-lab-87453",
+   "src": [
+    "kimsnabl"
+   ],
+   "devices": []
+  },
+  {
+   "id": "sctimst",
+   "name": "SCTIMST Calibration Laboratory",
+   "place": "Thiruvananthapuram",
+   "kind": "National institute",
+   "state": "Kerala",
+   "covers": "Mechanical, thermal and electrotechnical calibration, which suits reference tools such as gauges, thermometers and meters.",
+   "status": "Its site shows certificate CC-2574 valid to 13 February 2029.",
+   "url": "https://sctimst.ac.in/TCS/Calibration%20Services",
+   "src": [
+    "sctimst"
+   ],
+   "devices": []
+  },
+  {
+   "id": "hindustan",
+   "name": "Hindustan Health Care",
+   "place": "Kannur",
+   "kind": "Private laboratory",
+   "state": "Kerala",
+   "covers": "Listed in India's 2024 guideline as a calibration laboratory. Ask for its scope.",
+   "status": "Listed by NHSRC in 2024. Current status not confirmed by us.",
+   "url": "",
+   "src": [
+    "nhsrc2024"
+   ],
+   "devices": []
+  },
+  {
+   "id": "btcl",
+   "name": "Biomedical Techniques, Calibration Laboratory",
+   "place": "Ayyanthole, Thrissur",
+   "kind": "Private laboratory",
+   "state": "Kerala",
+   "covers": "Listed in India's 2024 guideline as a calibration laboratory. Ask for its scope.",
+   "status": "Listed by NHSRC in 2024. Current status not confirmed by us.",
+   "url": "",
+   "src": [
+    "nhsrc2024"
+   ],
+   "devices": []
+  },
+  {
+   "id": "mecom",
+   "name": "Mecom Services",
+   "place": "South Vazhakulam, Aluva",
+   "kind": "Private laboratory",
+   "state": "Kerala",
+   "covers": "Listed in India's 2024 guideline as a calibration laboratory. Ask for its scope.",
+   "status": "Listed by NHSRC in 2024. Current status not confirmed by us.",
+   "url": "",
+   "src": [
+    "nhsrc2024"
+   ],
+   "devices": []
+  }
+ ]
+}

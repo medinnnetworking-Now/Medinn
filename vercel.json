@@ -1,5 +1,10 @@
 {
   "cleanUrls": true,
+  "functions": {
+    "api/labs-assistant.js": {
+      "maxDuration": 60
+    }
+  },
   "redirects": [
     {
       "source": "/research/electives",
