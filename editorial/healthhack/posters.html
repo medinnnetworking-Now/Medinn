@@ -48,7 +48,9 @@ body{background:#ccd;font-family:var(--bd);-webkit-print-color-adjust:exact;prin
 .cta .facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
 .cta .facts span{font-family:var(--mono);font-size:16px;letter-spacing:.1em;border:1.5px solid rgba(255,255,255,.4);border-radius:99px;padding:8px 14px}
 .qr{width:196px;height:196px;background:#fff;border-radius:24px;display:grid;place-items:center;text-align:center;color:var(--blue);font-family:var(--mono);font-size:15px;letter-spacing:.1em;padding:16px}
-.qr img{width:164px;height:164px}
+.qr img{width:170px;height:170px;display:block}
+.qr:after{content:"SCAN TO APPLY";position:absolute;bottom:-26px;left:0;right:0;text-align:center;font-family:var(--mono);font-size:13px;letter-spacing:.14em;color:#BFD3FF}
+.qr{position:relative;padding:13px}
 .hfoot{margin-top:28px;padding-top:20px;border-top:1.5px solid rgba(255,255,255,.22);display:flex;justify-content:space-between;font-size:19px;color:rgba(255,255,255,.85)}
 .hfoot b{color:#fff}
 
@@ -98,7 +100,7 @@ body{background:#ccd;font-family:var(--bd);-webkit-print-color-adjust:exact;prin
    <div class="facts"><span>50 seats</span><span>Random mixed teams</span><span>₹15,000 in prizes</span></div>
    <p style="font-size:20px;margin-top:16px;opacity:.9;line-height:1.35"><b>Who can apply:</b> students (UG, PG, PhD) and professionals from core sciences, healthcare, management, design, engineering and electronics. <b>After the night:</b> health policy, incubation, pilots and ecosystem support.</p>
   </div>
-  <div class="qr" id="qr">SCAN<br>TO APPLY<br><br>QR GOES<br>HERE</div>
+  <div class="qr" id="qr"><img src="img/form-qr.png" alt="Scan to apply"></div>
  </div>
  <div class="hfoot z"><span>Curated by <b>Dr. Sidharth Narayanan</b> with TinkerHub and IEDC CMC</span><span><b>+91 94005 13128</b></span></div>
 </section>
@@ -116,7 +118,7 @@ body{background:#ccd;font-family:var(--bd);-webkit-print-color-adjust:exact;prin
  <h1 class="z">How the<br><span>night works</span></h1>
  <div class="steps z">
   <div class="st"><div class="n">1</div><div class="t">5:30 PM<small>29 JAN</small></div><div><h3>Arrive, draw teams</h3><p>Name slips by discipline: every team is a mix.</p></div></div>
-  <div class="st key"><div class="n">2</div><div class="t">6:00 PM</div><div><h3>Find the problem</h3><p>Pick a challenge and sharpen it with the curator.</p></div></div>
+  <div class="st key"><div class="n">2</div><div class="t">6:00 PM</div><div><h3>Short talks, then find the problem</h3><p>5–10 min talks on Kerala's public health, then pick a challenge.</p></div></div>
   <div class="st soft"><div class="n">●</div><div class="t">8:15 PM</div><div><h3>Dinner</h3><p>Eat together, agree what to build.</p></div></div>
   <div class="st key"><div class="n">3</div><div class="t">9:00 PM</div><div><h3>Build</h3><p>Checkpoint at 11:30, mentors through the night.</p></div></div>
   <div class="st"><div class="n">4</div><div class="t">3:00 AM</div><div><h3>Quick check</h3><p>Five minutes per team before the last stretch.</p></div></div>
@@ -124,8 +126,8 @@ body{background:#ccd;font-family:var(--bd);-webkit-print-color-adjust:exact;prin
   <div class="st end"><div class="n">6</div><div class="t">7:30 AM</div><div><h3>Results over tea</h3><p>Top three win ₹7,000, ₹5,000 and ₹3,000.</p></div></div>
  </div>
  <div class="ffoot z">
-  <div><div class="k">Apply by 15 January</div><small>Students and professionals from every discipline · 50 seats · +91 94005 13128</small></div>
-  <div style="font-size:18px;color:var(--mut);text-align:right">Curated by <b style="color:var(--ink)">Dr. Sidharth Narayanan</b><br>with TinkerHub and IEDC CMC</div>
+  <div><div class="k">Apply by 15 January</div><small style="white-space:nowrap">50 seats · every discipline · +91 94005 13128</small></div>
+  <div style="display:flex;align-items:center;gap:16px"><div style="font-size:17px;color:var(--mut);text-align:right"><span style="white-space:nowrap">Curated by <b style="color:var(--ink)">Dr. Sidharth Narayanan</b></span><br>with TinkerHub and IEDC CMC<br><span class="mono" style="font-size:13px;color:var(--blue)">Scan to apply →</span></div><img src="img/form-qr.png" alt="Scan to apply" style="width:118px;height:118px;border-radius:10px;border:1.5px solid var(--sky2);padding:5px;background:#fff"></div>
  </div>
 </section>
 
