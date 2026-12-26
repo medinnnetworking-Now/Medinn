@@ -28,6 +28,19 @@ function createHealthHackForm() {
   form.addMultipleChoiceItem().setTitle('Your field')
     .setChoiceValues(['Core sciences', 'Healthcare', 'Management', 'Design', 'Engineering', 'Electronics'])
     .showOtherOption(true).setRequired(true);
+  form.addCheckboxItem().setTitle('Your core skills (tick all that apply)')
+    .setChoiceValues([
+      'Electronics / IoT',
+      'Vibe coding (I have an active paid AI tool subscription)',
+      'Programming / app development',
+      'Hardware prototyping / 3D printing',
+      'Clinical knowledge',
+      'Planning & policy',
+      'Design (UI/UX, product, graphics)',
+      'Research & data analysis',
+      'Business & management',
+      'Communication & storytelling'])
+    .showOtherOption(true).setRequired(true);
   form.addMultipleChoiceItem().setTitle('Which domain interests you most?')
     .setChoiceValues(['Geriatric and chronic care', 'Medication safety', 'Maternal and child health', 'Infectious disease', 'Any'])
     .setRequired(true);
