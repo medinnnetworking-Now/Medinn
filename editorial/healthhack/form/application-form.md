@@ -2,8 +2,11 @@
 
 **Form description**
 An overnight healthcare innovation sprint at the 39th Kerala Science Congress, organised by KSCSTE, Government of Kerala. St. Joseph's College, Devagiri, Kozhikode, from 5:30 PM on 29 January to about 7:30 AM on 30 January 2027.
+**Who can apply:** students (UG, PG, PhD) and working professionals aged 18 or over, from any discipline.
 50 seats. Teams are drawn at random on the night, so every team mixes disciplines. Four domains: geriatric and chronic care; medication management and patient safety; maternal, newborn and child health; infectious disease prevention and preparedness.
-Cash prizes for the top three teams: ₹7,000, ₹5,000 and ₹3,000. Applications close on 15 January 2027. Selected participants will be contacted by phone.
+Cash prizes for the top three teams: ₹7,000, ₹5,000 and ₹3,000.
+**After the night:** the strongest ideas are taken forward towards influencing health policy, incubation, prototype to pilot, and ecosystem support.
+Applications close on 15 January 2027. Selected participants will be contacted by phone.
 Curated by Dr. Sidharth Narayanan (Medinn) with TinkerHub and IEDC CMC. Questions: +91 94005 13128.
 
 (* = required)
@@ -39,7 +42,8 @@ Curated by Dr. Sidharth Narayanan (Medinn) with TinkerHub and IEDC CMC. Question
 19. Teams are drawn at random on the night, by name slips, so every team mixes disciplines. Are you happy to be placed this way? * Yes · No
 20. Will you help document your team's work (notes, photos, a one-page brief)? * Yes · No
 21. Do you consent to being photographed and filmed at the event? * Yes · No, please leave me out of photos and video
-22. I agree that * (all four must be ticked):
+22. I agree that * (all five must be ticked):
+    - I am 18 or older
     - I will not use real patient data, records, photos or names during the event
     - Credit for my team's work is shared by all its members
     - Ownership and intellectual property of team work will be agreed among the team and the organisers before any commercial use

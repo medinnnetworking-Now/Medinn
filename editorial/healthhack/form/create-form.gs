@@ -13,10 +13,12 @@ function createHealthHackForm() {
     'An overnight healthcare innovation sprint at the 39th Kerala Science Congress, organised by KSCSTE, Government of Kerala. ' +
     'Venue: ' +
     'St. Joseph\'s College, Devagiri, Kozhikode. From 5:30 PM on 29 January to about 7:30 AM on 30 January 2027.\n\n' +
+    'Who can apply: students (UG, PG, PhD) and working professionals aged 18 or over, from any discipline.\n\n' +
     '50 seats. Teams are drawn at random on the night, so every team mixes disciplines. ' +
     'Four domains: geriatric and chronic care; medication management and patient safety; ' +
     'maternal, newborn and child health; infectious disease prevention and preparedness.\n\n' +
     'Cash prizes for the top three teams: ₹7,000, ₹5,000 and ₹3,000.\n\n' +
+    'After the night: the strongest ideas are taken forward towards influencing health policy, incubation, prototype to pilot, and ecosystem support.\n\n' +
     'Applications close on 15 January 2027. Selected participants will be contacted by phone.\n\n' +
     'Curated by Dr. Sidharth Narayanan (Medinn) with TinkerHub and IEDC CMC. Questions: +91 94005 13128.'
   );
@@ -86,11 +88,12 @@ function createHealthHackForm() {
     .setChoiceValues(['Yes', 'No, please leave me out of photos and video']).setRequired(true);
   form.addCheckboxItem().setTitle('I agree that')
     .setChoiceValues([
+      'I am 18 or older',
       'I will not use real patient data, records, photos or names during the event',
       'Credit for my team\'s work is shared by all its members',
       'Ownership and intellectual property of team work will be agreed among the team and the organisers before any commercial use',
       'Organisers may use the team\'s outputs, with credit, in the Health Hack white paper'])
-    .setValidation(FormApp.createCheckboxValidation().requireSelectExactly(4).build())
+    .setValidation(FormApp.createCheckboxValidation().requireSelectExactly(5).build())
     .setRequired(true);
   form.addTextItem().setTitle('Emergency contact: name and phone number').setRequired(true);
 
