@@ -9,7 +9,7 @@
 function createHealthHackForm() {
   var form = FormApp.create('Health Hack 2027 · Application');
   form.setDescription(
-    'An overnight healthcare innovation sprint at the 39th Kerala Science Congress, organised by KSCSTE, Government of Kerala. ' +
+    'An overnight healthcare innovation sprint at the 39th Kerala Science Congress, organised by KSCSTE and the Kerala Biotechnology Commission, Government of Kerala. ' +
     'St. Joseph\'s College, Devagiri, Kozhikode, 5:30 PM on 29 January to about 7:30 AM on 30 January 2027.\n\n' +
     'Who can apply: students (UG, PG, PhD) and professionals from core sciences, healthcare, management, design, engineering and electronics.\n\n' +
     '50 seats, mixed teams drawn at random on the night. Cash prizes: ₹7,000, ₹5,000 and ₹3,000.\n\n' +

@@ -4,7 +4,7 @@ TITLE
 Health Hack 2027 · Application
 
 DESCRIPTION
-An overnight healthcare innovation sprint at the 39th Kerala Science Congress, organised by KSCSTE, Government of Kerala. St. Joseph's College, Devagiri, Kozhikode, 5:30 PM on 29 January to about 7:30 AM on 30 January 2027.
+An overnight healthcare innovation sprint at the 39th Kerala Science Congress, organised by KSCSTE and the Kerala Biotechnology Commission, Government of Kerala. St. Joseph's College, Devagiri, Kozhikode, 5:30 PM on 29 January to about 7:30 AM on 30 January 2027.
 
 Who can apply: students (UG, PG, PhD) and professionals from core sciences, healthcare, management, design, engineering and electronics.
 
