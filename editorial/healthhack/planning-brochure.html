@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Health Hack 2027: Planning brochure</title>
+<style>
+@font-face{font-family:'Bricolage';src:url(../../bricolage.woff2) format('woff2');font-weight:200 800}
+@font-face{font-family:'Geist';src:url(../../geist.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:'Geist Mono';src:url(../../geist-mono.woff2) format('woff2');font-weight:100 900}
+@page{size:A4;margin:0}
+:root{--blue:#0149AB;--sky:#EAF1FD;--sky2:#D6E4FB;--ink:#0B1630;--mut:#55627F;--line:#D9E2F2;
+ --hd:'Bricolage',Arial,sans-serif;--bd:'Geist',Arial,sans-serif;--mono:'Geist Mono',monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#E8ECF3}
+body{font-family:var(--bd);color:var(--ink);font-size:10.6px;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;background:#fff;position:relative;overflow:hidden;padding:13mm 14mm 10mm;margin:0 auto 10mm;display:flex;flex-direction:column}
+@media print{html,body{background:#fff}.page{margin:0;page-break-after:always}}
+h1,h2,h3{font-family:var(--hd);letter-spacing:-.03em;line-height:1.05;font-weight:650}
+.mono{font-family:var(--mono);text-transform:uppercase;letter-spacing:.12em;font-size:8px;font-weight:500}
+.bub{position:absolute;border-radius:50%}
+.soft{background:radial-gradient(circle at 35% 30%,#F4F8FF,var(--sky2))}
+.ring{border:1.5px solid var(--sky2)}
+.z{position:relative;z-index:2}
+.top{display:flex;align-items:center;justify-content:space-between}
+.logos{display:flex;align-items:center;gap:10px}
+.logos img{height:28px}.logos .c{width:28px}
+.logos .x{font-family:var(--mono);color:var(--mut);font-size:10px}
+.tag{background:var(--blue);color:#fff;padding:5px 10px;border-radius:99px}
+h2{font-size:19px;margin-bottom:7px;display:flex;align-items:center;gap:8px}
+h2 .dot{width:9px;height:9px;border-radius:50%;background:var(--blue);flex:none}
+.sec{margin-top:6mm}
+.foot{margin-top:auto;padding-top:7px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:9px;color:var(--mut)}
+.foot b{color:var(--ink)}
+
+/* p1 */
+.kick{color:var(--blue);margin-top:8mm}
+h1{font-size:54px;letter-spacing:-.045em;margin-top:6px;font-weight:700}
+h1 span{color:var(--blue)}
+.lede{font-family:var(--hd);font-size:17px;line-height:1.28;letter-spacing:-.015em;font-weight:500;margin-top:8px;max-width:520px}
+.lede b{color:var(--blue);font-weight:650}
+.count{position:absolute;right:14mm;top:30mm;width:132px;height:132px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#3D82F0,var(--blue) 70%);color:#fff;display:grid;place-items:center;text-align:center;z-index:3}
+.count b{font-family:var(--hd);font-size:50px;line-height:.9;letter-spacing:-.04em;display:block}
+.count span{font-family:var(--mono);font-size:7.6px;letter-spacing:.12em}
+.decide{background:var(--blue);color:#fff;border-radius:18px;padding:13px 16px;position:relative;overflow:hidden}
+.decide:after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;right:-30px;top:-50px;background:rgba(255,255,255,.08)}
+.decide .k{font-family:var(--mono);font-size:8px;letter-spacing:.12em;color:#BFD3FF}
+.decide h3{font-size:17px;margin:3px 0 7px;color:#fff}
+.decide ol{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;list-style:none;counter-reset:d}
+.decide li{counter-increment:d;display:grid;grid-template-columns:20px 1fr;gap:6px;font-size:10.4px;line-height:1.38}
+.decide li:before{content:counter(d);width:20px;height:20px;border-radius:50%;background:#fff;color:var(--blue);font-family:var(--hd);font-weight:700;font-size:10.5px;display:grid;place-items:center}
+.weeks{display:flex;flex-direction:column;gap:7px}
+.wk{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start;background:var(--sky);border-radius:14px;padding:9px 12px}
+.wk .w{font-family:var(--hd);font-weight:700;font-size:16px;color:var(--blue);letter-spacing:-.03em;line-height:1}
+.wk .w small{display:block;font-family:var(--mono);font-size:7.6px;letter-spacing:.08em;color:var(--mut);font-weight:500;margin-top:4px}
+.wk h3{font-size:13px;margin-bottom:2px}
+.wk p{font-size:10px;color:var(--ink);line-height:1.42}
+.wk.run{background:var(--blue);color:#fff}.wk.run .w,.wk.run p,.wk.run h3{color:#fff}.wk.run .w small{color:#BFD3FF}
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.rl{border:1px solid var(--line);border-radius:12px;padding:8px 10px}
+.rl .k{font-family:var(--mono);font-size:7.4px;letter-spacing:.1em;color:var(--blue);text-transform:uppercase}
+.rl h3{font-size:12px;margin:2px 0 2px}
+.rl p{font-size:9.2px;color:var(--mut);line-height:1.38}
+.rl .tbd{color:var(--blue);font-weight:600}
+
+/* p2 run sheet */
+.rs{border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.row{display:grid;grid-template-columns:74px 1fr 118px;gap:12px;padding:7.5px 12px;border-top:1px solid var(--line);align-items:baseline}
+.row:first-child{border-top:none}
+.row .t{font-family:var(--hd);font-weight:700;font-size:14px;color:var(--blue);letter-spacing:-.02em}
+.row h3{font-size:12.4px;display:inline}
+.row p{font-size:10px;color:var(--mut);line-height:1.4;margin-top:1px}
+.row .who{font-family:var(--mono);font-size:7.8px;letter-spacing:.08em;color:var(--blue);text-transform:uppercase;text-align:right}
+.row.ph{background:var(--blue);color:#fff;padding:5px 12px}
+.row.ph .t,.row.ph h3{color:#fff;font-family:var(--mono);font-size:8px;letter-spacing:.14em;font-weight:500}
+.row.key{background:var(--sky)}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.ru{background:var(--sky);border-radius:12px;padding:8px 10px;font-size:9.8px;line-height:1.4}
+.ru b{display:block;font-family:var(--hd);font-size:12px;letter-spacing:-.02em;color:var(--blue);margin-bottom:1px}
+
+/* p3 shells */
+.note{font-size:10.4px;color:var(--mut);margin-bottom:8px}
+.note b{color:var(--blue)}
+.dom{margin-top:8px}
+.dh{display:flex;align-items:center;gap:9px;margin-bottom:5px}
+.dh .n{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;font-family:var(--hd);font-weight:700;font-size:12px;background:radial-gradient(circle at 32% 30%,#3D82F0,var(--blue) 70%);flex:none}
+.dh h3{font-size:15px}
+.dh .s{font-family:var(--mono);font-size:7.6px;letter-spacing:.1em;color:var(--mut);text-transform:uppercase;margin-left:auto}
+.sh{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.sh div{background:var(--sky);border-radius:12px;padding:8px 10px;font-size:9.9px;line-height:1.42}
+.sh b{display:block;font-family:var(--hd);font-size:12px;letter-spacing:-.02em;margin-bottom:2px}
+.sh i{font-style:normal;font-family:var(--mono);font-size:7.4px;color:var(--blue);letter-spacing:.08em;margin-right:4px}
+
+/* p4 */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.box{border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.box h3{font-size:14px;margin-bottom:5px}
+.box ol,.box ul{margin-left:14px;font-size:10px;line-height:1.45}
+.box li+li{margin-top:2px}
+.box p{font-size:10px;line-height:1.45}
+.box p+p{margin-top:4px}
+.box b{color:var(--blue);font-weight:600}
+.jg{background:var(--blue);color:#fff;border:none}
+.jg h3{color:#fff}
+.jr{display:grid;grid-template-columns:1fr 40px;gap:8px;padding:5px 0;border-top:1px solid rgba(255,255,255,.2);font-size:10px;align-items:center}
+.jr:first-of-type{border-top:none}
+.jr b{color:#fff;font-weight:600}
+.jr span{font-family:var(--hd);font-weight:700;font-size:16px;text-align:right}
+.jr small{display:block;color:rgba(255,255,255,.78);font-size:9px}
+.kit{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+.kt{background:var(--sky);border-radius:12px;padding:8px 9px}
+.kt h3{font-size:11.5px;color:var(--blue);margin-bottom:3px}
+.kt ul{list-style:none;font-size:9.2px;line-height:1.38}
+.kt li{padding-left:12px;position:relative}
+.kt li+li{margin-top:2px}
+.kt li:before{content:"";position:absolute;left:0;top:3px;width:7px;height:7px;border:1.5px solid var(--blue);border-radius:2px}
+.sheet{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:4px}
+.sheet div{background:#fff;border:1.5px dashed var(--sky2);border-radius:10px;padding:7px 8px;font-size:9.2px;line-height:1.35;color:var(--mut)}
+.sheet b{display:block;color:var(--ink);font-family:var(--hd);font-size:11px;letter-spacing:-.02em}
+.p3x .note{font-size:11.4px}.p3x .dom{margin-top:17px}.p3x .dh h3{font-size:17px}.p3x .dh .n{width:34px;height:34px;font-size:13px}
+.p3x .sh div{font-size:11.2px;padding:13px 13px}.p3x .sh b{font-size:13.5px;margin-bottom:3px}.p3x .ru{font-size:10.8px;padding:10px 12px}.p3x .ru b{font-size:13px}
+.p2x .row{padding:4.6px 12px}.p2x .row .t{font-size:15px}.p2x .row h3{font-size:13px}.p2x .row p{font-size:10.4px}.p2x .row.ph{padding:6px 12px}
+.p2x .row.ph .t,.p2x .row.ph h3{font-size:8px;font-family:var(--mono);letter-spacing:.14em;font-weight:500}
+.kt ul{font-size:10px}.kt h3{font-size:12.5px}.kt{padding:10px 10px}
+
+.date{position:absolute;right:14mm;top:30mm;width:132px;height:132px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#3D82F0,var(--blue) 70%);color:#fff;display:grid;place-items:center;text-align:center;z-index:3}
+.date b{font-family:var(--hd);font-size:34px;line-height:.95;letter-spacing:-.04em;display:block}
+.date span{font-family:var(--mono);font-size:7.6px;letter-spacing:.12em}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.stat{background:var(--sky);border-radius:14px;padding:9px 12px}
+.stat b{font-family:var(--hd);font-size:28px;color:var(--blue);letter-spacing:-.04em;display:block;line-height:1}
+.stat span{font-size:9.6px;color:var(--mut)}
+.doms{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.dm{background:var(--blue);color:#fff;border-radius:14px;padding:10px 11px;position:relative;overflow:hidden}
+.dm:after{content:"";position:absolute;width:60px;height:60px;border-radius:50%;right:-20px;top:-24px;background:rgba(255,255,255,.1)}
+.dm .k{font-family:var(--mono);font-size:7.6px;letter-spacing:.12em;color:#BFD3FF}
+.dm h3{font-size:13.5px;margin:3px 0 4px;color:#fff}
+.dm p{font-size:9.2px;line-height:1.38;color:rgba(255,255,255,.88)}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chips span{background:var(--sky);color:var(--blue);border-radius:99px;padding:4px 10px;font-size:9.8px;font-weight:600}
+.slip{display:grid;grid-template-columns:1.1fr 1fr;gap:10px}
+.boxes{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.boxes div{border:1.5px dashed var(--blue);border-radius:11px;padding:7px 9px;font-size:9.6px;line-height:1.35}
+.boxes b{display:block;font-family:var(--hd);font-size:11.5px;color:var(--blue);letter-spacing:-.02em}
+.sizes{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:7px}
+.sizes div{background:var(--sky);border-radius:10px;padding:6px 8px;font-size:9.2px;line-height:1.3;color:var(--mut)}
+.sizes b{display:block;font-family:var(--hd);font-size:13px;color:var(--ink);letter-spacing:-.02em}
+.tb{width:100%;border-collapse:collapse;font-size:9.8px}
+.tb td,.tb th{padding:5px 8px;border-top:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.38}
+.tb th{font-family:var(--mono);font-size:7.6px;letter-spacing:.1em;color:var(--blue);font-weight:500;text-transform:uppercase;border-top:none}
+.tb td:first-child{font-weight:600;white-space:nowrap}
+.tb td.w{text-align:right;font-family:var(--hd);font-weight:700;color:var(--blue);font-size:12px}
+.dims{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:8px}
+.dims div{background:var(--blue);color:#fff;border-radius:11px;padding:7px 9px;font-family:var(--hd);font-size:12px;letter-spacing:-.02em;font-weight:650}
+.dims small{display:block;font-family:var(--mono);font-size:7px;letter-spacing:.1em;color:#BFD3FF;font-weight:500}
+.redir{margin-top:7px;background:var(--sky);border-radius:11px;padding:8px 10px;font-size:9.8px;line-height:1.4}
+.redir b{color:var(--blue)}
+.cols2{columns:2;column-gap:18px}
+.pri{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.pri div{background:var(--sky);border-radius:11px;padding:7px 9px;font-size:9.6px;line-height:1.36}
+.pri b{display:block;font-family:var(--hd);font-size:12px;letter-spacing:-.02em}
+.pri i{font-style:normal;font-family:var(--mono);font-size:7.4px;color:var(--blue);letter-spacing:.1em}
+.b1 .sec{margin-top:8mm}.b1 .lede{font-size:18.5px}.b1 .stat b{font-size:34px}.b1 .stat span{font-size:10.6px}.b1 .stat{padding:12px 14px}
+.b1 .dm{padding:13px 13px}.b1 .dm h3{font-size:15px}.b1 .dm p{font-size:10.4px}.b1 .chips span{font-size:10.8px;padding:5px 11px}
+.b1 .boxes div{font-size:10.6px;padding:10px 11px}.b1 .boxes b{font-size:13px}.b1 .sizes div{font-size:10px}
+.b3 .sec{margin-top:8mm}.b3 .tb{font-size:10.8px}.b3 .tb td{padding:7px 8px}.b3 .redir{font-size:10.8px;padding:11px 12px;margin-top:9px}
+.b3 .dims div{font-size:13.5px;padding:10px 11px}.b3 .sheet div{font-size:10px;padding:10px 9px}.b3 .sheet b{font-size:12px}
+.b3 .box p,.b3 .box ol{font-size:10.6px}.b3 .jr{font-size:11px;padding:8px 0}.b3 .box h3{font-size:15px}
+.b3 .box{padding:14px 15px}.b3 .jr{padding:11px 0}.b3 .tb td{padding:9px 8px}.b3 .sheet div{padding:13px 10px}.b3 .dims div{padding:13px 12px}
+</style>
+</head>
+<body>
+<section class="page b1">
+ <div class="bub soft" style="width:300px;height:300px;right:-120px;top:-120px"></div>
+ <div class="bub ring" style="width:100px;height:100px;right:150px;top:-50px"></div>
+ <div class="bub soft" style="width:170px;height:170px;left:-95px;bottom:-75px"></div>
+ <div class="top z"><div class="logos"><img src="../../medinn-logo.png" alt="Medinn"><span class="x">×</span><img class="c" src="img/tinkerhub.png" alt="TinkerSpace by TinkerHub"><span class="x">×</span><img class="c" src="img/iedc.png" alt="IEDC CMC"></div><span class="mono tag">Internal · Planning brochure</span></div>
+ <div class="date"><div><b>29–30<br>JAN</b><span>OVERNIGHT · 2027</span></div></div>
+ <div class="mono kick z">39th Kerala Science Congress · St. Joseph's College, Devagiri, Kozhikode</div>
+ <h1 class="z">Health Hack<br><span>2027</span></h1>
+ <p class="lede z">An overnight healthcare innovation sprint. People with <b>different capabilities</b> take a <b>real gap in healthcare delivery</b>, understand it, and solve it with whatever they have, in one night.</p>
+ <div class="sec z"><div class="stats">
+  <div class="stat"><b>50</b><span>registrations targeted</span></div>
+  <div class="stat"><b>40+</b><span>expected attendance</span></div>
+  <div class="stat"><b>10</b><span>multidisciplinary teams</span></div>
+  <div class="stat"><b>4</b><span>healthcare domains</span></div>
+ </div></div>
+ <div class="sec z"><h2><span class="dot"></span>Four domains</h2><div class="doms">
+  <div class="dm"><div class="k">DOMAIN 01</div><h3>Geriatric &amp; chronic care</h3><p>Ageing, multimorbidity, continuity of care and home-based monitoring.</p></div>
+  <div class="dm"><div class="k">DOMAIN 02</div><h3>Medication management &amp; patient safety</h3><p>Adherence, polypharmacy, prescriptions and medication-related harm.</p></div>
+  <div class="dm"><div class="k">DOMAIN 03</div><h3>Maternal, newborn &amp; child health</h3><p>High-risk pregnancy, newborn monitoring and child development.</p></div>
+  <div class="dm"><div class="k">DOMAIN 04</div><h3>Infectious disease &amp; preparedness</h3><p>Surveillance, early detection, infection prevention and outbreak response.</p></div>
+ </div></div>
+ <div class="sec z"><h2><span class="dot"></span>What a team can make</h2><div class="chips">
+  <span>Medical devices and hardware prototypes</span><span>Software and digital health platforms</span><span>AI-powered tools</span><span>Clinical and hospital workflow improvements</span><span>Patient monitoring and screening</span><span>Operational interventions and process redesign</span><span>Research-based recommendations and implementation models</span>
+ </div><p style="font-size:10px;color:var(--mut);margin-top:6px">Every team leaves behind a <b style="color:var(--blue)">tangible, documented output</b>. Judged on clinical relevance and safety first, not on technical novelty.</p></div>
+ <div class="sec z"><h2><span class="dot"></span>Teams: random, by name slips</h2><div class="slip">
+  <div>
+   <p style="font-size:10.4px;line-height:1.45">At registration, everyone writes their name on a slip and drops it into the box for their discipline. The curator draws one slip from each box in turn, team by team, until everyone is placed. <b style="color:var(--blue)">Every team gets a mix of disciplines, and nobody picks their friends.</b></p>
+   <div class="sizes">
+    <div><b>40 people</b>10 teams of 4</div><div><b>45 people</b>10 teams of 4 or 5</div><div><b>50 people</b>10 teams of 5</div><div><b>Under 40</b>Fewer teams, still aim for ten outputs</div>
+   </div>
+  </div>
+  <div class="boxes">
+   <div><b>Box 1</b>Medicine &amp; healthcare</div><div><b>Box 2</b>Engineering, CS &amp; IT</div>
+   <div><b>Box 3</b>Core sciences &amp; pharmacy</div><div><b>Box 4</b>Design, business &amp; public health</div>
+  </div>
+ </div></div>
+ <div class="foot z"><span class="mono">Health Hack 2027 · Planning brochure · Internal</span><span class="mono">1 / 4</span></div>
+</section><section class="page p2x">
+ <div class="bub soft" style="width:240px;height:240px;right:-110px;top:-110px"></div>
+ <div class="bub soft" style="width:170px;height:170px;left:-90px;bottom:-80px"></div>
+ <div class="top z"><div class="logos"><img src="../../medinn-logo.png" alt="Medinn" style="height:22px"></div><span class="mono tag">The night</span></div>
+ <div class="sec z" style="margin-top:5mm">
+  <h2><span class="dot"></span>Run sheet: 29 Jan, 5:30 PM to 30 Jan, morning</h2>
+  <div class="rs">
+   <div class="row ph"><div class="t">EVENING</div><h3>FROM PROBLEM TO PLAN</h3><div></div></div>
+   <div class="row"><div class="t">5:30 PM</div><div><h3>Registration and the name-slip draw</h3><p>Check-in, consent forms, slips into the four boxes, teams drawn and seated.</p></div><div class="who">Logistics · Curator</div></div>
+   <div class="row key"><div class="t">6:00</div><div><h3>Voices from inside and outside</h3><p>Two or three short perspectives: someone from the health system, a frontline worker, a patient or caregiver.</p></div><div class="who">Curator</div></div>
+   <div class="row key"><div class="t">6:20</div><div><h3>Problem identification</h3><p>Teams pick from the challenge bank, pitch it and sharpen it with the curator until it is specific.</p></div><div class="who">Curator</div></div>
+   <div class="row"><div class="t">8:00</div><div><h3>Transition</h3><p>Consolidate the problem statements and prepare for dinner.</p></div><div class="who">Curator</div></div>
+   <div class="row"><div class="t">8:15</div><div><h3>Dinner</h3><p>Break.</p></div><div class="who">Logistics</div></div>
+   <div class="row"><div class="t">8:45</div><div><h3>Preparation</h3><p>Water, equipment, essentials and workspaces.</p></div><div class="who">Logistics</div></div>
+   <div class="row ph"><div class="t">OVERNIGHT</div><h3>BUILD</h3><div></div></div>
+   <div class="row key"><div class="t">9:00</div><div><h3>Build sprint 1</h3><p>Development begins.</p></div><div class="who">All teams</div></div>
+   <div class="row key"><div class="t">11:30</div><div><h3>Checkpoint 1</h3><p>The formal progress assessment: six questions per team (page 3).</p></div><div class="who">Curator</div></div>
+   <div class="row"><div class="t">12:00 AM</div><div><h3>Build sprint 2</h3><p>Development and refinement, with technical and clinical mentor reviews through the night.</p></div><div class="who">Mentors</div></div>
+   <div class="row"><div class="t">3:00</div><div><h3>Checkpoint 2 (short)</h3><p>Five minutes per team to catch drift before the last stretch.</p></div><div class="who">Curator</div></div>
+   <div class="row"><div class="t">5:00</div><div><h3>Finalisation</h3><p>One-page brief, documentation and the demonstration ready.</p></div><div class="who">Documentation</div></div>
+   <div class="row ph"><div class="t">MORNING</div><h3>SHOW</h3><div></div></div>
+   <div class="row key"><div class="t">5:30 AM</div><div><h3>Presentations</h3><p>Ten teams, ten minutes each: six to demonstrate, four to defend. About 100 minutes, timer on screen.</p></div><div class="who">Judges</div></div>
+   <div class="row"><div class="t">7:10</div><div><h3>Consolidation</h3><p>Judges note potential pilots and inputs for the white paper.</p></div><div class="who">Judges · Curator</div></div>
+   <div class="row key"><div class="t">7:20</div><div><h3>Tea as we part</h3><p>Thanks, next steps, and home safely.</p></div><div class="who">Everyone</div></div>
+  </div>
+ </div>
+ <div class="sec z"><h2><span class="dot"></span>House rules</h2><div class="rules">
+  <div class="ru"><b>No patient data</b>Only made-up or public data. No real records, photos or names.</div>
+  <div class="ru"><b>Clinician review first</b>Screening is not diagnosis. AI never changes a prescription on its own.</div>
+  <div class="ru"><b>Check what exists</b>Look at existing products and programmes before building something new.</div>
+  <div class="ru"><b>Rest is allowed</b>A quiet rest area is open all night.</div>
+  <div class="ru"><b>Nobody goes home alone</b>Leaving at night? Tell the logistics desk; we arrange safe transport.</div>
+  <div class="ru"><b>Credit and consent</b>Credit, IP and photo consent are agreed on the form, before the night.</div>
+ </div></div>
+ <div class="foot z"><span class="mono">Health Hack 2027 · Planning brochure · Internal</span><span class="mono">2 / 4</span></div>
+</section><section class="page b3">
+ <div class="bub soft" style="width:240px;height:240px;left:-120px;top:-120px"></div>
+ <div class="bub soft" style="width:170px;height:170px;right:-90px;bottom:-80px"></div>
+ <div class="top z"><div class="logos"><img src="../../medinn-logo.png" alt="Medinn" style="height:22px"></div><span class="mono tag">Checkpoints · Outputs · Judging</span></div>
+ <div class="sec z" style="margin-top:5mm">
+  <h2><span class="dot"></span>The curator's checkpoints</h2>
+  <p style="font-size:10.4px;margin-bottom:7px">The curator gives continuous innovation direction, not just supervision. Every team is assessed on four dimensions.</p>
+  <div class="dims"><div><small>01</small>Problem clarity</div><div><small>02</small>Feasibility of the approach</div><div><small>03</small>Progress to a demonstrable output</div><div><small>04</small>Relevance to the real gap</div></div>
+  <div class="two">
+   <div class="box"><h3>At 11:30 PM, each team answers</h3><table class="tb">
+    <tr><td>Problem</td><td>What exactly are you solving?</td></tr>
+    <tr><td>Approach</td><td>How are you solving it?</td></tr>
+    <tr><td>Resources</td><td>Do you have what you need?</td></tr>
+    <tr><td>Progress</td><td>What has been built so far?</td></tr>
+    <tr><td>Bottleneck</td><td>What is preventing progress?</td></tr>
+    <tr><td>Next milestone</td><td>What will you achieve in the next two hours?</td></tr>
+   </table></div>
+   <div class="box"><h3>Redirect a team when it is</h3>
+    <div class="redir"><b>Overengineering:</b> building more than the problem needs by morning.</div>
+    <div class="redir"><b>Making unsupported clinical assumptions:</b> claims a clinician would not sign off.</div>
+    <div class="redir"><b>Drifting:</b> solving something other than the problem it chose.</div>
+   </div>
+  </div>
+ </div>
+ <div class="sec z"><h2><span class="dot"></span>What every team submits</h2>
+  <div class="sheet">
+   <div><b>Problem statement</b>The problem, who it affects, and where</div>
+   <div><b>Existing solutions &amp; gap</b>What exists, what is missing, why this differs</div>
+   <div><b>Proposed solution</b>What the team developed</div>
+   <div><b>Demonstration</b>Live demo, prototype, simulation or walkthrough</div>
+   <div><b>Limitations</b>What is not yet tested or validated</div>
+   <div><b>Next steps</b>Resources, expertise, validation, partners</div>
+  </div>
+ </div>
+ <div class="sec z"><div class="two">
+  <div class="box jg"><h3>Judging, out of 100</h3>
+   <div class="jr"><div><b>Problem identification and relevance</b></div><span>25</span></div>
+   <div class="jr"><div><b>Innovation and solution design</b></div><span>20</span></div>
+   <div class="jr"><div><b>Working demonstration</b></div><span>25</span></div>
+   <div class="jr"><div><b>Practical feasibility</b></div><span>15</span></div>
+   <div class="jr"><div><b>Potential for further development</b></div><span>15</span></div>
+   <p style="font-size:9.4px;color:rgba(255,255,255,.85);margin-top:6px">For devices and clinical applications, safety, feasibility and clinical relevance count over technical novelty.</p>
+  </div>
+  <div class="box"><h3>Documentation</h3>
+   <p><b>Each team:</b> a one-page brief, photos and video, the final presentation, the prototype or demo, and its technical and clinical limits.</p>
+   <p><b>The white paper</b> consolidates all ten projects for the District Collector, Kozhikode, and for presenting the outcomes at the Congress:</p>
+   <ol class="cols2" style="margin-top:4px">
+    <li>Introduction and objectives</li><li>The four domains</li><li>Method and participants</li><li>Identified gaps</li><li>The ten projects</li><li>Observations</li><li>Recommendations</li><li>Potential pilots</li><li>Further research</li><li>Conclusion</li>
+   </ol>
+   <p style="margin-top:4px;color:var(--mut)">It keeps prototypes, proposed interventions and validated solutions clearly apart.</p>
+  </div>
+ </div></div>
+ <div class="foot z"><span class="mono">Health Hack 2027 · Planning brochure · Internal</span><span class="mono">3 / 4</span></div>
+</section><section class="page">
+ <div class="bub soft" style="width:240px;height:240px;right:-110px;top:-110px"></div>
+ <div class="bub soft" style="width:170px;height:170px;left:-90px;bottom:-80px"></div>
+ <div class="top z"><div class="logos"><img src="../../medinn-logo.png" alt="Medinn" style="height:22px"></div><span class="mono tag">Selection · Execution</span></div>
+ <div class="sec z" style="margin-top:5mm"><h2><span class="dot"></span>Choosing the fifty</h2><div class="two">
+  <div class="box"><h3>The application form, five sections</h3>
+   <ol><li>Participant information</li><li>Background and expertise</li><li>Technical capabilities and tools</li><li>Contribution and problem-solving</li><li>Participation and consent</li></ol>
+   <p style="margin-top:5px">The question behind it: <b>if we put this person in a room with three others, what can they help build?</b> The capability matrix makes sure every discipline is in the room; the teams themselves are drawn at random.</p>
+  </div>
+  <div class="box"><h3>Selection weights (proposed)</h3><table class="tb">
+   <tr><td>Relevant skills and expertise</td><td class="w">25%</td></tr>
+   <tr><td>Practical technical capabilities</td><td class="w">25%</td></tr>
+   <tr><td>Understanding of healthcare problems</td><td class="w">20%</td></tr>
+   <tr><td>Potential contribution to a team</td><td class="w">20%</td></tr>
+   <tr><td>Previous project experience</td><td class="w">10%</td></tr>
+  </table></div>
+ </div></div>
+ <div class="sec z"><h2><span class="dot"></span>Workstreams</h2><div class="box" style="padding:6px 12px"><table class="tb">
+  <tr><th>Workstream</th><th>Immediate requirement</th><th>Lead</th></tr>
+  <tr><td>Curatorial</td><td>Finalise the four domains and ten challenges</td><td>Dr. Sidharth Narayanan</td></tr>
+  <tr><td>Research</td><td>Clinicians validate the challenge statements</td><td style="color:var(--blue)">To be named</td></tr>
+  <tr><td>Registration</td><td>Create and circulate the application form</td><td style="color:var(--blue)">To be named</td></tr>
+  <tr><td>Selection</td><td>Review applications and map capabilities</td><td style="color:var(--blue)">To be named</td></tr>
+  <tr><td>Technical</td><td>Confirm tools, kits, hardware and software</td><td>TinkerHub</td></tr>
+  <tr><td>Mentorship</td><td>Identify clinical and technical mentors</td><td>IEDC CMC · TinkerHub</td></tr>
+  <tr><td>Logistics</td><td>Venue, overnight permission, food, Wi-Fi, safety</td><td style="color:var(--blue)">To be named</td></tr>
+  <tr><td>Judging</td><td>Identify the panel; brief them on the criteria</td><td style="color:var(--blue)">To be named</td></tr>
+  <tr><td>Documentation</td><td>Video, team sheets and the white paper</td><td style="color:var(--blue)">To be named</td></tr>
+  <tr><td>Partnerships</td><td>Congress organisers and the District Collector presentation</td><td>Dr. Sidharth Narayanan</td></tr>
+ </table></div></div>
+ <div class="sec z"><h2><span class="dot"></span>In this order</h2><div class="pri">
+  <div><i>PRIORITY 1 · NOW</i><b>Venue and overnight permission</b>The hall at Devagiri for 29–30 January.</div>
+  <div><i>PRIORITY 2 · BY 10 JAN</i><b>Clinician review</b>Of the twelve challenge statements.</div>
+  <div><i>PRIORITY 3 · NOW</i><b>Release the application</b>Form out, with a closing date.</div>
+  <div><i>PRIORITY 4 · BY 17 JAN</i><b>Mentors, judges, tools</b>Confirmed and briefed.</div>
+  <div><i>PRIORITY 5 · BY 20 JAN</i><b>Select the fifty</b>Every discipline in the room.</div>
+  <div><i>PRIORITY 6 · BY 25 JAN</i><b>Final run sheet</b>Logistics and evaluation locked.</div>
+ </div><p style="font-size:9px;color:var(--mut);margin-top:5px">Dates after "now" are proposals.</p></div>
+ <div class="sec z"><h2><span class="dot"></span>Kit checklist</h2><div class="kit">
+  <div class="kt"><h3>Venue</h3><ul><li>Overnight approval</li><li>Security</li><li>Rest areas, incl. for women</li><li>First aid, on-call doctor</li><li>Transport home</li></ul></div>
+  <div class="kt"><h3>Power &amp; net</h3><ul><li>Extension boards per team</li><li>Wi-Fi and backup hotspot</li><li>Projector, mic, speaker</li><li>Timer on screen</li></ul></div>
+  <div class="kt"><h3>Build</h3><ul><li>Tools and kits from TinkerHub</li><li>Chart paper, markers, sticky notes</li><li>Printed challenge booklet</li></ul></div>
+  <div class="kt"><h3>Food</h3><ul><li>Dinner</li><li>Midnight snacks</li><li>Tea and coffee all night</li><li>Morning tea</li><li>Water</li></ul></div>
+  <div class="kt"><h3>Paper</h3><ul><li>Name slips and four boxes</li><li>Consent forms</li><li>Checkpoint and team sheets</li><li>Judging sheets</li><li>Signage</li></ul></div>
+ </div></div>
+ <div class="foot z"><span><b>Dr. Sidharth Narayanan</b> · Medinn · <b>+91 94005 13128</b> · medinnnetworking@gmail.com · medinn.in</span><span class="mono">4 / 4</span></div>
+</section>
+</body>
+</html>
