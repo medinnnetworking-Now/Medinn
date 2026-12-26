@@ -75,7 +75,7 @@ h2("01", "The thirteen tracks")
 TR = [
  ("12", "Malabar roundtables", "<b>The heart of it all.</b> Regular roundtables with KOLs, founders, decision makers and pharma; every track starts and ends here.", "Feb, then every two months"),
  ("7", "February launch roundtable", "Closed launch at TinkerHub with KOLs, decision leaders, medical innovators and healthcare people. Not a pitch event.", "Feb"),
- ("1", "Health Hack series", "Kerala Science Congress edition (50 people, 10 teams of 5), then North, Central and South zonal hacks with KUHS, IMA-MSN and anchor hospitals, and a state finale.", "Jan; Jul–Oct"),
+ ("1", "Health Hack series", "Kerala Science Congress edition, night of 29–30 January (50 people, 10 teams of 5), then North, Central and South zonal hacks with KUHS, IMA-MSN and anchor hospitals, and a state finale.", "29–30 Jan; Jul–Oct"),
  ("6", "Hospital immersion", "Inside KMCT, BMH and the public system, to see the gaps first-hand.", "Mar, Jul"),
  ("11", "Medical Repair Cafés", "Repair devices, learn why they fail; a report to health authorities and a device care manual.", "Apr, Aug, Dec"),
  ("13", "Reimagining care at IPM", "TinkerSpace Calicut operates at the Institute of Palliative Medicine. Design-thinking workshops on palliative care and the care stack with IPM's international fellows.", "With each IPM cohort"),
@@ -102,7 +102,7 @@ table([[cell("<b>From</b><br>AI model companies (Claude, Qwen and others) · Med
 
 h2("03", "Key dates")
 table([[cell(f'<span style="{HEAD}font-size:11pt;font-weight:700;color:{BLUE}">{m}</span><br>{t}', SKY, size=9, pad="5pt 6pt")
-        for m,t in [("Jan","Health Hack at the Kerala Science Congress"),("Feb","Launch roundtable at TinkerHub"),
+        for m,t in [("29–30 Jan","Health Hack at the Kerala Science Congress, overnight"),("Feb","Launch roundtable at TinkerHub"),
                     ("Jun","Angel pitch day; six-month review"),("Jul–Oct","Zonal Health Hacks and state finale"),
                     ("Dec","Demo day and plan for 2028")]]])
 

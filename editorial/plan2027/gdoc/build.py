@@ -119,7 +119,7 @@ table([
 h2("03", "The twelve tracks")
 track(1, "Health Hack series", "Find the problems",
       "Hosting, curating and setting the template for overnight Health Hacks on public health challenges. It starts at the "
-      "39th Kerala Science Congress (28–31 January; 50 participants in 10 teams of 5), then goes state-wide as <b>zonal Health "
+      "39th Kerala Science Congress (the night of 29–30 January; 50 participants in 10 teams of 5), then goes state-wide as <b>zonal Health "
       "Hacks with the Kerala University of Health Sciences, IMA-MSN and anchor hospitals</b>: North, Central and South zones, "
       "ending in a state finale, just like the Arts Fest. Domains: public health education, obstetric care, paediatric care, geriatrics.",
       "The Health Hack playbook (run sheet, problem shells, judging), a white paper per edition for the district, and teams that move into the pipeline.",
@@ -211,7 +211,7 @@ table([[cell(a, SKY, BLUE, True, 9.5, MONO, "28%"), cell(b)] for a, b in [
 # ---------- 6. Timeline ----------
 h2("06", "2027, month by month")
 months = [
-    ("January", [("Health Hack at the Kerala Science Congress, Devagiri, Kozhikode", "T1"), ("Open validation channel opens", "T8")]),
+    ("January", [("Health Hack at the Kerala Science Congress, night of 29–30 January, Devagiri", "T1"), ("Open validation channel opens", "T8")]),
     ("February", [("Launch roundtable at TinkerHub: KOLs, decision leaders, innovators", "T7"), ("Health Hack outcomes shared", "T1"), ("Malabar roundtable", "T12")]),
     ("March", [("Hospital immersion, cohort 1: BMH, KMCT, GMC Kozhikode", "T6"), ("Health Hack white paper to the District Collector, Kozhikode", "T1")]),
     ("April", [("Device teardown and redesign sprint", "T3"), ("Design for care spaces studio", "T2"), ("Medical Repair Café", "T11"), ("Malabar roundtable", "T12")]),
@@ -258,7 +258,7 @@ ul(["<b>A Health Hack playbook</b> that any college can run",
 
 # ---------- 8. Annex: Health Hack ----------
 h2("08", "Annex: Health Hack at the Kerala Science Congress")
-p(f'<span style="{MONO}font-size:9pt;color:{BLUE}">39TH KERALA SCIENCE CONGRESS · 28–31 JANUARY 2027 · ST. JOSEPH\'S COLLEGE, DEVAGIRI, KOZHIKODE</span>')
+p(f'<span style="{MONO}font-size:9pt;color:{BLUE}">39TH KERALA SCIENCE CONGRESS · NIGHT OF 29–30 JANUARY 2027 · ST. JOSEPH\'S COLLEGE, DEVAGIRI, KOZHIKODE</span>')
 p("<b>One night. Fifty minds. Real health problems turned into startups, products and solutions that work.</b> "
   "Curated by Dr. Sidharth Narayanan (House Surgeon, GMC Kozhikode) with TinkerHub Foundation, a makers community of engineers "
   "and designers, and IEDC CMC, the Innovation &amp; Entrepreneurship Development Centre of Government Medical College, Kozhikode.")
