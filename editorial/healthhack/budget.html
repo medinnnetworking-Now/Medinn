@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Health Hack 2027: Budget ask</title>
+<style>
+@font-face{font-family:'Bricolage';src:url(../../bricolage.woff2) format('woff2');font-weight:200 800}
+@font-face{font-family:'Geist';src:url(../../geist.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:'Geist Mono';src:url(../../geist-mono.woff2) format('woff2');font-weight:100 900}
+@page{size:A4;margin:0}
+:root{--blue:#0149AB;--sky:#EAF1FD;--sky2:#D6E4FB;--ink:#0B1630;--mut:#55627F;--line:#D9E2F2;
+ --hd:'Bricolage',Arial,sans-serif;--bd:'Geist',Arial,sans-serif;--mono:'Geist Mono',monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#E8ECF3}
+body{font-family:var(--bd);color:var(--ink);font-size:10.6px;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;background:#fff;position:relative;overflow:hidden;padding:13mm 14mm 10mm;margin:0 auto 10mm;display:flex;flex-direction:column}
+@media print{html,body{background:#fff}.page{margin:0;page-break-after:always}}
+h1,h2,h3{font-family:var(--hd);letter-spacing:-.03em;line-height:1.05;font-weight:650}
+.mono{font-family:var(--mono);text-transform:uppercase;letter-spacing:.12em;font-size:8px;font-weight:500}
+.bub{position:absolute;border-radius:50%}
+.soft{background:radial-gradient(circle at 35% 30%,#F4F8FF,var(--sky2))}
+.ring{border:1.5px solid var(--sky2)}
+.z{position:relative;z-index:2}
+.top{display:flex;align-items:center;justify-content:space-between}
+.logos{display:flex;align-items:center;gap:10px}
+.logos img{height:28px}.logos .c{width:28px}
+.logos .x{font-family:var(--mono);color:var(--mut);font-size:10px}
+.tag{background:var(--blue);color:#fff;padding:5px 10px;border-radius:99px}
+h2{font-size:19px;margin-bottom:7px;display:flex;align-items:center;gap:8px}
+h2 .dot{width:9px;height:9px;border-radius:50%;background:var(--blue);flex:none}
+.sec{margin-top:6mm}
+.foot{margin-top:auto;padding-top:7px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:9px;color:var(--mut)}
+.foot b{color:var(--ink)}
+
+/* p1 */
+.kick{color:var(--blue);margin-top:8mm}
+h1{font-size:54px;letter-spacing:-.045em;margin-top:6px;font-weight:700}
+h1 span{color:var(--blue)}
+.lede{font-family:var(--hd);font-size:17px;line-height:1.28;letter-spacing:-.015em;font-weight:500;margin-top:8px;max-width:520px}
+.lede b{color:var(--blue);font-weight:650}
+.count{position:absolute;right:14mm;top:30mm;width:132px;height:132px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#3D82F0,var(--blue) 70%);color:#fff;display:grid;place-items:center;text-align:center;z-index:3}
+.count b{font-family:var(--hd);font-size:50px;line-height:.9;letter-spacing:-.04em;display:block}
+.count span{font-family:var(--mono);font-size:7.6px;letter-spacing:.12em}
+.decide{background:var(--blue);color:#fff;border-radius:18px;padding:13px 16px;position:relative;overflow:hidden}
+.decide:after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;right:-30px;top:-50px;background:rgba(255,255,255,.08)}
+.decide .k{font-family:var(--mono);font-size:8px;letter-spacing:.12em;color:#BFD3FF}
+.decide h3{font-size:17px;margin:3px 0 7px;color:#fff}
+.decide ol{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;list-style:none;counter-reset:d}
+.decide li{counter-increment:d;display:grid;grid-template-columns:20px 1fr;gap:6px;font-size:10.4px;line-height:1.38}
+.decide li:before{content:counter(d);width:20px;height:20px;border-radius:50%;background:#fff;color:var(--blue);font-family:var(--hd);font-weight:700;font-size:10.5px;display:grid;place-items:center}
+.weeks{display:flex;flex-direction:column;gap:7px}
+.wk{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start;background:var(--sky);border-radius:14px;padding:9px 12px}
+.wk .w{font-family:var(--hd);font-weight:700;font-size:16px;color:var(--blue);letter-spacing:-.03em;line-height:1}
+.wk .w small{display:block;font-family:var(--mono);font-size:7.6px;letter-spacing:.08em;color:var(--mut);font-weight:500;margin-top:4px}
+.wk h3{font-size:13px;margin-bottom:2px}
+.wk p{font-size:10px;color:var(--ink);line-height:1.42}
+.wk.run{background:var(--blue);color:#fff}.wk.run .w,.wk.run p,.wk.run h3{color:#fff}.wk.run .w small{color:#BFD3FF}
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.rl{border:1px solid var(--line);border-radius:12px;padding:8px 10px}
+.rl .k{font-family:var(--mono);font-size:7.4px;letter-spacing:.1em;color:var(--blue);text-transform:uppercase}
+.rl h3{font-size:12px;margin:2px 0 2px}
+.rl p{font-size:9.2px;color:var(--mut);line-height:1.38}
+.rl .tbd{color:var(--blue);font-weight:600}
+
+/* p2 run sheet */
+.rs{border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.row{display:grid;grid-template-columns:74px 1fr 118px;gap:12px;padding:7.5px 12px;border-top:1px solid var(--line);align-items:baseline}
+.row:first-child{border-top:none}
+.row .t{font-family:var(--hd);font-weight:700;font-size:14px;color:var(--blue);letter-spacing:-.02em}
+.row h3{font-size:12.4px;display:inline}
+.row p{font-size:10px;color:var(--mut);line-height:1.4;margin-top:1px}
+.row .who{font-family:var(--mono);font-size:7.8px;letter-spacing:.08em;color:var(--blue);text-transform:uppercase;text-align:right}
+.row.ph{background:var(--blue);color:#fff;padding:5px 12px}
+.row.ph .t,.row.ph h3{color:#fff;font-family:var(--mono);font-size:8px;letter-spacing:.14em;font-weight:500}
+.row.key{background:var(--sky)}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.ru{background:var(--sky);border-radius:12px;padding:8px 10px;font-size:9.8px;line-height:1.4}
+.ru b{display:block;font-family:var(--hd);font-size:12px;letter-spacing:-.02em;color:var(--blue);margin-bottom:1px}
+
+/* p3 shells */
+.note{font-size:10.4px;color:var(--mut);margin-bottom:8px}
+.note b{color:var(--blue)}
+.dom{margin-top:8px}
+.dh{display:flex;align-items:center;gap:9px;margin-bottom:5px}
+.dh .n{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;font-family:var(--hd);font-weight:700;font-size:12px;background:radial-gradient(circle at 32% 30%,#3D82F0,var(--blue) 70%);flex:none}
+.dh h3{font-size:15px}
+.dh .s{font-family:var(--mono);font-size:7.6px;letter-spacing:.1em;color:var(--mut);text-transform:uppercase;margin-left:auto}
+.sh{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.sh div{background:var(--sky);border-radius:12px;padding:8px 10px;font-size:9.9px;line-height:1.42}
+.sh b{display:block;font-family:var(--hd);font-size:12px;letter-spacing:-.02em;margin-bottom:2px}
+.sh i{font-style:normal;font-family:var(--mono);font-size:7.4px;color:var(--blue);letter-spacing:.08em;margin-right:4px}
+
+/* p4 */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.box{border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.box h3{font-size:14px;margin-bottom:5px}
+.box ol,.box ul{margin-left:14px;font-size:10px;line-height:1.45}
+.box li+li{margin-top:2px}
+.box p{font-size:10px;line-height:1.45}
+.box p+p{margin-top:4px}
+.box b{color:var(--blue);font-weight:600}
+.jg{background:var(--blue);color:#fff;border:none}
+.jg h3{color:#fff}
+.jr{display:grid;grid-template-columns:1fr 40px;gap:8px;padding:5px 0;border-top:1px solid rgba(255,255,255,.2);font-size:10px;align-items:center}
+.jr:first-of-type{border-top:none}
+.jr b{color:#fff;font-weight:600}
+.jr span{font-family:var(--hd);font-weight:700;font-size:16px;text-align:right}
+.jr small{display:block;color:rgba(255,255,255,.78);font-size:9px}
+.kit{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+.kt{background:var(--sky);border-radius:12px;padding:8px 9px}
+.kt h3{font-size:11.5px;color:var(--blue);margin-bottom:3px}
+.kt ul{list-style:none;font-size:9.2px;line-height:1.38}
+.kt li{padding-left:12px;position:relative}
+.kt li+li{margin-top:2px}
+.kt li:before{content:"";position:absolute;left:0;top:3px;width:7px;height:7px;border:1.5px solid var(--blue);border-radius:2px}
+.sheet{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:4px}
+.sheet div{background:#fff;border:1.5px dashed var(--sky2);border-radius:10px;padding:7px 8px;font-size:9.2px;line-height:1.35;color:var(--mut)}
+.sheet b{display:block;color:var(--ink);font-family:var(--hd);font-size:11px;letter-spacing:-.02em}
+.p3x .note{font-size:11.4px}.p3x .dom{margin-top:17px}.p3x .dh h3{font-size:17px}.p3x .dh .n{width:34px;height:34px;font-size:13px}
+.p3x .sh div{font-size:11.2px;padding:13px 13px}.p3x .sh b{font-size:13.5px;margin-bottom:3px}.p3x .ru{font-size:10.8px;padding:10px 12px}.p3x .ru b{font-size:13px}
+.p2x .row{padding:4.6px 12px}.p2x .row .t{font-size:15px}.p2x .row h3{font-size:13px}.p2x .row p{font-size:10.4px}.p2x .row.ph{padding:6px 12px}
+.p2x .row.ph .t,.p2x .row.ph h3{font-size:8px;font-family:var(--mono);letter-spacing:.14em;font-weight:500}
+.kt ul{font-size:10px}.kt h3{font-size:12.5px}.kt{padding:10px 10px}
+
+.date{position:absolute;right:14mm;top:30mm;width:132px;height:132px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#3D82F0,var(--blue) 70%);color:#fff;display:grid;place-items:center;text-align:center;z-index:3}
+.date b{font-family:var(--hd);font-size:34px;line-height:.95;letter-spacing:-.04em;display:block}
+.date span{font-family:var(--mono);font-size:7.6px;letter-spacing:.12em}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.stat{background:var(--sky);border-radius:14px;padding:9px 12px}
+.stat b{font-family:var(--hd);font-size:28px;color:var(--blue);letter-spacing:-.04em;display:block;line-height:1}
+.stat span{font-size:9.6px;color:var(--mut)}
+.doms{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.dm{background:var(--blue);color:#fff;border-radius:14px;padding:10px 11px;position:relative;overflow:hidden}
+.dm:after{content:"";position:absolute;width:60px;height:60px;border-radius:50%;right:-20px;top:-24px;background:rgba(255,255,255,.1)}
+.dm .k{font-family:var(--mono);font-size:7.6px;letter-spacing:.12em;color:#BFD3FF}
+.dm h3{font-size:13.5px;margin:3px 0 4px;color:#fff}
+.dm p{font-size:9.2px;line-height:1.38;color:rgba(255,255,255,.88)}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chips span{background:var(--sky);color:var(--blue);border-radius:99px;padding:4px 10px;font-size:9.8px;font-weight:600}
+.slip{display:grid;grid-template-columns:1.1fr 1fr;gap:10px}
+.boxes{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.boxes div{border:1.5px dashed var(--blue);border-radius:11px;padding:7px 9px;font-size:9.6px;line-height:1.35}
+.boxes b{display:block;font-family:var(--hd);font-size:11.5px;color:var(--blue);letter-spacing:-.02em}
+.sizes{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:7px}
+.sizes div{background:var(--sky);border-radius:10px;padding:6px 8px;font-size:9.2px;line-height:1.3;color:var(--mut)}
+.sizes b{display:block;font-family:var(--hd);font-size:13px;color:var(--ink);letter-spacing:-.02em}
+.tb{width:100%;border-collapse:collapse;font-size:9.8px}
+.tb td,.tb th{padding:5px 8px;border-top:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.38}
+.tb th{font-family:var(--mono);font-size:7.6px;letter-spacing:.1em;color:var(--blue);font-weight:500;text-transform:uppercase;border-top:none}
+.tb td:first-child{font-weight:600;white-space:nowrap}
+.tb td.w{text-align:right;font-family:var(--hd);font-weight:700;color:var(--blue);font-size:12px}
+.dims{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:8px}
+.dims div{background:var(--blue);color:#fff;border-radius:11px;padding:7px 9px;font-family:var(--hd);font-size:12px;letter-spacing:-.02em;font-weight:650}
+.dims small{display:block;font-family:var(--mono);font-size:7px;letter-spacing:.1em;color:#BFD3FF;font-weight:500}
+.redir{margin-top:7px;background:var(--sky);border-radius:11px;padding:8px 10px;font-size:9.8px;line-height:1.4}
+.redir b{color:var(--blue)}
+.cols2{columns:2;column-gap:18px}
+.pri{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.pri div{background:var(--sky);border-radius:11px;padding:7px 9px;font-size:9.6px;line-height:1.36}
+.pri b{display:block;font-family:var(--hd);font-size:12px;letter-spacing:-.02em}
+.pri i{font-style:normal;font-family:var(--mono);font-size:7.4px;color:var(--blue);letter-spacing:.1em}
+.b1 .sec{margin-top:8mm}.b1 .lede{font-size:18.5px}.b1 .stat b{font-size:34px}.b1 .stat span{font-size:10.6px}.b1 .stat{padding:12px 14px}
+.b1 .dm{padding:13px 13px}.b1 .dm h3{font-size:15px}.b1 .dm p{font-size:10.4px}.b1 .chips span{font-size:10.8px;padding:5px 11px}
+.b1 .boxes div{font-size:10.6px;padding:10px 11px}.b1 .boxes b{font-size:13px}.b1 .sizes div{font-size:10px}
+.b3 .sec{margin-top:8mm}.b3 .tb{font-size:10.8px}.b3 .tb td{padding:7px 8px}.b3 .redir{font-size:10.8px;padding:11px 12px;margin-top:9px}
+.b3 .dims div{font-size:13.5px;padding:10px 11px}.b3 .sheet div{font-size:10px;padding:10px 9px}.b3 .sheet b{font-size:12px}
+.b3 .box p,.b3 .box ol{font-size:10.6px}.b3 .jr{font-size:11px;padding:8px 0}.b3 .box h3{font-size:15px}
+.b3 .box{padding:14px 15px}.b3 .jr{padding:11px 0}.b3 .tb td{padding:9px 8px}.b3 .sheet div{padding:13px 10px}.b3 .dims div{padding:13px 12px}
+
+.bt{width:100%;border-collapse:collapse;font-size:12px}
+.bt td{padding:9px 12px;border-top:1px solid var(--line)}
+.bt td.a{text-align:right;font-family:var(--hd);font-weight:650;font-size:14px;white-space:nowrap}
+.bt tr.h td{background:var(--blue);color:#fff;font-family:var(--mono);font-size:8.6px;letter-spacing:.12em;text-transform:uppercase;border:none}
+.bt tr.h td.a{font-family:var(--mono);font-size:8.6px;font-weight:500}
+.bt tr.s td{background:var(--sky);font-weight:650}.bt tr.s td.a{color:var(--blue)}
+.bt small{display:block;color:var(--mut);font-size:10px;margin-top:1px}
+.total{margin-top:9px;background:linear-gradient(100deg,var(--blue),#0A5BD0);color:#fff;border-radius:16px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center}
+.total .k{font-family:var(--mono);font-size:9px;letter-spacing:.14em;color:#BFD3FF}
+.total b{font-family:var(--hd);font-size:38px;letter-spacing:-.04em}
+.big{font-family:var(--hd);font-size:64px;font-weight:700;letter-spacing:-.05em;color:var(--blue);line-height:1}
+.three3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.three3 div{background:var(--sky);border-radius:13px;padding:10px 12px;font-size:10.6px;line-height:1.42}
+.three3 b{display:block;font-family:var(--hd);font-size:20px;color:var(--blue);letter-spacing:-.03em}
+.nb{font-size:10.4px;color:var(--mut);line-height:1.45}
+</style></head><body>
+<section class="page">
+ <div class="bub soft" style="width:300px;height:300px;right:-120px;top:-120px"></div>
+ <div class="bub ring" style="width:100px;height:100px;right:150px;top:-50px"></div>
+ <div class="bub soft" style="width:170px;height:170px;left:-95px;bottom:-75px"></div>
+ <div class="top z"><div class="logos"><img src="../../medinn-logo.png" alt="Medinn"><span class="x">×</span><img class="c" src="img/tinkerhub.png" alt="TinkerSpace by TinkerHub"><span class="x">×</span><img class="c" src="img/iedc.png" alt="IEDC CMC"></div><span class="mono tag">Budget ask</span></div>
+ <div class="mono kick z">Health Hack 2027 · 39th Kerala Science Congress · Night of 29–30 Jan · Devagiri, Kozhikode</div>
+ <h1 class="z" style="font-size:46px">One night, <span>₹30,000</span></h1>
+ <p class="lede z">To feed <b>60 people through the night</b> and award <b>₹15,000 in prizes</b> to the teams that turn a real healthcare gap into a working solution.</p>
+
+ <div class="sec z"><div class="three3">
+  <div><b>50</b>participants across medicine, engineering, sciences, pharmacy, design and public health</div>
+  <div><b>10</b>teams, each leaving behind a documented, demonstrable solution</div>
+  <div><b>1</b>white paper for the District Collector, Kozhikode</div>
+ </div></div>
+
+ <div class="sec z"><h2><span class="dot"></span>The ask</h2>
+  <div class="rs"><table class="bt">
+   <tr class="h"><td>Item</td><td>Basis</td><td class="a">Amount</td></tr>
+   <tr><td>Dinner<small>Served at 8:15 PM</small></td><td>60 × about ₹150</td><td class="a">₹9,000</td></tr>
+   <tr><td>Overnight refreshments<small>Midnight snacks, tea and coffee all night, water</small></td><td>60 × about ₹70</td><td class="a">₹4,200</td></tr>
+   <tr><td>Morning tea<small>As we part, around 7:30 AM</small></td><td>60 × about ₹30</td><td class="a">₹1,800</td></tr>
+   <tr class="s"><td>Food and refreshments</td><td>60 people × ₹250</td><td class="a">₹15,000</td></tr>
+   <tr><td>Winner</td><td>Cash prize</td><td class="a">₹7,000</td></tr>
+   <tr><td>Runner-up</td><td>Cash prize</td><td class="a">₹5,000</td></tr>
+   <tr><td>Third place</td><td>Cash prize</td><td class="a">₹3,000</td></tr>
+   <tr class="s"><td>Prize money</td><td>Top three teams</td><td class="a">₹15,000</td></tr>
+  </table></div>
+  <div class="total"><div><div class="k">TOTAL ASK</div><div style="font-size:11px;opacity:.85;margin-top:2px">Food and refreshments ₹15,000 + prize money ₹15,000</div></div><b>₹30,000</b></div>
+  <p class="nb" style="margin-top:7px">60 people: 50 participants, plus curators, mentors and volunteers. The split of ₹250 per head across dinner, refreshments and morning tea is indicative.</p>
+ </div>
+
+ <div class="sec z"><div class="two">
+  <div class="box"><h3>Who it reaches</h3><p>Medical students and doctors, engineers, scientists, pharmacists, designers and public health people from across the Congress, working in mixed teams on four domains: geriatric and chronic care, medication safety, maternal and child health, and infectious disease.</p></div>
+  <div class="box"><h3>Not in this ask</h3><p>Venue, printing, certificates, kits and transport. These are covered by the partners or in kind.</p></div>
+ </div></div>
+
+ <div class="foot z"><span><b>Dr. Sidharth Narayanan</b> · Medinn · <b>+91 94005 13128</b> · medinnnetworking@gmail.com · medinn.in</span><span class="mono">Health Hack 2027</span></div>
+</section></body></html>
