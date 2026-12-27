@@ -2,209 +2,376 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Wearable medication delivery: a short review</title>
+<title>Wearable medication delivery: idea validation</title>
 <style>
-@font-face { font-family:'Bricolage'; src:url('/home/user/Medinn/bricolage.woff2') format('woff2'); font-weight:200 800; font-display:block; }
-@font-face { font-family:'Geist'; src:url('/home/user/Medinn/geist.woff2') format('woff2'); font-weight:100 900; font-display:block; }
-@font-face { font-family:'GeistMono'; src:url('/home/user/Medinn/geist-mono.woff2') format('woff2'); font-weight:100 900; font-display:block; }
+@font-face{font-family:'Bricolage';src:url('../../bricolage.woff2') format('woff2');font-weight:200 800;font-display:block}
+@font-face{font-family:'Geist';src:url('../../geist.woff2') format('woff2');font-weight:100 900;font-display:block}
+@font-face{font-family:'GeistMono';src:url('../../geist-mono.woff2') format('woff2');font-weight:100 900;font-display:block}
 
 :root{
-  --ink:#0C1118; --body:#2A313C; --muted:#6A7383; --rule:#D9DFE8;
-  --accent:#6E95FF; --accent-ink:#2A4CB8; --dark:#05070D; --wash:#F3F6FB; --warn:#B4442E;
+  --blue:#0149AB; --deep:#01449F; --wash:#EAF0FC; --wash2:#F4F8FE;
+  --ink:#0A0D12; --body:#2B323D; --mute:#71798A; --line:#D7DFEC;
 }
-@page{ size:A4; margin:13mm 14mm 11mm 14mm; }
+@page{ size:A4; margin:13mm 13mm 11mm 13mm; }
 *{ box-sizing:border-box; }
 html,body{ margin:0; padding:0; }
-body{ font-family:'Geist',system-ui,sans-serif; font-size:8.2pt; line-height:1.32; color:var(--body); -webkit-font-smoothing:antialiased; }
-h1,h2,h3{ font-family:'Bricolage',Georgia,serif; color:var(--ink); font-weight:600; letter-spacing:-0.01em; }
-p{ margin:0 0 1.7mm 0; }
+body{ font-family:'Geist',system-ui,sans-serif; font-size:8.4pt; line-height:1.4; color:var(--body); -webkit-font-smoothing:antialiased; }
+h1,h2,h3{ font-family:'Bricolage',Georgia,serif; color:var(--ink); font-weight:700; letter-spacing:-0.02em; }
+p{ margin:0 0 1.8mm 0; }
 strong{ color:var(--ink); font-weight:600; }
-a{ color:var(--accent-ink); text-decoration:none; }
-ul{ margin:0 0 2mm 0; padding-left:4.2mm; }
-li{ margin-bottom:0.85mm; }
-li::marker{ color:var(--accent-ink); }
+a{ color:var(--blue); text-decoration:none; }
 
-.band{ background:var(--dark); color:#fff; padding:5mm 7mm 4mm 7mm; margin:0 0 3.2mm 0; }
-.kicker{ font-family:'GeistMono',monospace; font-size:6.4pt; letter-spacing:0.16em; text-transform:uppercase; color:var(--accent); margin-bottom:3mm; }
-.band h1{ color:#fff; font-size:17.5pt; line-height:1.05; margin:0 0 1.6mm 0; }
-.band .sub{ font-size:8.6pt; color:#A9B3C5; margin:0 0 3.5mm 0; max-width:150mm; }
-.who{ display:flex; gap:11mm; border-top:1px solid #1C2433; padding-top:2.5mm; font-size:7.4pt; color:#C2CAD8; line-height:1.38; }
-.who b{ font-family:'GeistMono',monospace; font-weight:400; font-size:6.1pt; letter-spacing:0.13em; text-transform:uppercase; color:#68748A; display:block; margin-bottom:0.8mm; }
+.sheet{ height:273mm; display:flex; flex-direction:column; position:relative; page-break-after:always; overflow:hidden; }
+.sheet:last-child{ page-break-after:auto; }
+.blob{ position:absolute; border-radius:50%; background:var(--wash); z-index:-1; }
 
-h2{ font-size:10.2pt; margin:2.6mm 0 1.3mm 0; padding-bottom:1.1mm; border-bottom:1.6px solid var(--ink); line-height:1.15; break-after:avoid; }
-h2 .n{ font-family:'GeistMono',monospace; font-size:7pt; color:var(--accent-ink); letter-spacing:0.08em; vertical-align:1.6pt; margin-right:2.2mm; }
-h3{ font-size:8.6pt; font-family:'Geist',sans-serif; font-weight:600; margin:2mm 0 0.7mm 0; break-after:avoid; }
+/* top bar */
+.top{ display:flex; align-items:center; justify-content:space-between; margin-bottom:6mm; }
+.top img{ height:7mm; }
+.tag{ background:var(--blue); color:#fff; font-family:'GeistMono',monospace; font-size:6.2pt; letter-spacing:0.13em; text-transform:uppercase; padding:1.5mm 3.4mm; border-radius:40px; }
 
-.answer{ background:var(--wash); border-left:3px solid var(--accent); padding:2.4mm 3.4mm; margin-bottom:1mm; font-size:8.7pt; line-height:1.36; color:var(--ink); }
-.answer p:last-child{ margin-bottom:0; }
+h1{ font-size:25pt; line-height:1.0; margin:0 0 2.5mm 0; }
+h1 .b{ color:var(--blue); }
+.stand{ font-size:9.6pt; line-height:1.42; color:var(--ink); max-width:158mm; margin-bottom:4mm; }
 
-.two{ display:grid; grid-template-columns:1fr 1fr; gap:5mm; }
-.three{ display:grid; grid-template-columns:1fr 1fr 1fr; gap:4.5mm; }
+h2{ font-size:11.4pt; margin:4.5mm 0 2.2mm 0; display:flex; align-items:center; gap:2.4mm; break-after:avoid; }
+h2:before{ content:''; width:2.4mm; height:2.4mm; border-radius:50%; background:var(--blue); flex:none; }
+h2 .b{ color:var(--blue); }
+.sub{ font-size:8.2pt; color:var(--mute); margin:-1.4mm 0 2.4mm 4.8mm; }
 
-table{ width:100%; border-collapse:collapse; font-size:7.6pt; margin:1.5mm 0 2mm 0; }
-th{ text-align:left; font-family:'GeistMono',monospace; font-size:6.1pt; letter-spacing:0.09em; text-transform:uppercase; color:var(--ink); border-bottom:1.3px solid var(--ink); padding:0 2.4mm 1.2mm 0; font-weight:400; vertical-align:bottom; }
-td{ padding:1.25mm 2.4mm 1.25mm 0; border-bottom:1px solid var(--rule); vertical-align:top; line-height:1.34; }
-td:last-child,th:last-child{ padding-right:0; }
-.yes{ color:#1F7A4D; font-weight:600; }
-.no{ color:var(--warn); font-weight:600; }
+h3{ font-size:9pt; margin:0 0 1.2mm 0; }
 
-.card{ border-top:1.4px solid var(--ink); padding-top:1.8mm; break-inside:avoid; }
-.card .tag{ font-family:'GeistMono',monospace; font-size:6.1pt; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent-ink); display:block; margin-bottom:0.8mm; }
-.card h3{ margin-top:0; }
+/* cards */
+.wash{ background:var(--wash); border-radius:2.4mm; padding:3.4mm 4mm; }
+.wash p:last-child{ margin-bottom:0; }
+.fill{ background:var(--blue); color:#fff; border-radius:2.4mm; padding:4mm 4.6mm; }
+.fill h3{ color:#fff; font-size:11pt; margin-bottom:1.6mm; }
+.fill.anchor{ margin-top:auto; padding:6mm 6mm; }
+.fill.anchor h3{ font-size:14pt; margin-bottom:2.6mm; }
+.fill.anchor p{ font-size:9pt; line-height:1.45; }
+.fill.anchor + .foot{ margin-top:4mm; }
+.fill p{ color:#DCE6F8; margin-bottom:1.5mm; }
+.fill p:last-child{ margin-bottom:0; }
+.fill b{ color:#fff; }
 
-.num3{ counter-reset:s; }
-.num3 .s{ position:relative; padding-left:6.5mm; margin-bottom:1.2mm; }
-.num3 .s:before{ counter-increment:s; content:counter(s); position:absolute; left:0; top:0.1mm; width:4.4mm; height:4.4mm; background:var(--ink); color:#fff; font-family:'GeistMono',monospace; font-size:6.2pt; border-radius:50%; display:flex; align-items:center; justify-content:center; }
+.lead{ font-size:9.2pt; line-height:1.42; color:var(--ink); }
+.lead b{ color:var(--blue); }
 
-.flag{ border:1px solid var(--rule); border-left:3px solid var(--warn); padding:2.8mm 3.6mm; margin:2.5mm 0; font-size:8.3pt; break-inside:avoid; page-break-inside:avoid; }
-.flag p:last-child{ margin-bottom:0; }
+/* product card */
+.prod{ display:grid; grid-template-columns:45mm 1fr; gap:4.5mm; background:var(--wash2); border:1px solid var(--line); border-radius:2.4mm; padding:3mm 3.6mm; margin-bottom:2.6mm; break-inside:avoid; }
+.shot{ display:flex; align-items:center; justify-content:center; background:#fff; border:1px solid #E6ECF6; border-radius:1.8mm; padding:2.2mm; min-height:24mm; }
+.shot img{ width:100%; height:auto; max-height:32mm; object-fit:contain; }
+.shot.tall img{ width:auto; max-width:100%; max-height:34mm; }
+.pname{ display:flex; align-items:baseline; gap:2.4mm; margin-bottom:1mm; }
+.pname h3{ margin:0; }
+.pname span{ font-family:'GeistMono',monospace; font-size:6pt; letter-spacing:0.1em; text-transform:uppercase; color:var(--mute); }
+.how{ margin-bottom:1.4mm; }
+.why{ background:#fff; border-left:2.5px solid var(--blue); padding:1.6mm 2.4mm; font-size:8pt; border-radius:0 1.2mm 1.2mm 0; margin-bottom:1.4mm; }
+.why b{ color:var(--blue); }
+.lnk{ font-family:'GeistMono',monospace; font-size:6.3pt; color:var(--blue); word-break:break-all; line-height:1.3; }
+.lnk em{ color:var(--mute); font-style:normal; }
 
-.close{ background:var(--dark); color:#C2CAD8; padding:3.2mm 4.4mm; margin-top:2.2mm; }
-.close h3{ color:#fff; margin:0 0 1.6mm 0; font-size:10pt; font-family:'Bricolage',serif; }
-.close p{ font-size:8.4pt; margin-bottom:1.4mm; }
-.close p:last-child{ margin-bottom:0; }
-.close b{ color:var(--accent); }
+/* fail cards */
+.three{ display:grid; grid-template-columns:1fr 1fr 1fr; gap:3mm; }
+.two{ display:grid; grid-template-columns:1fr 1fr; gap:4mm; }
+.fail{ background:var(--wash); border-radius:2.4mm; padding:2.8mm 3.2mm; break-inside:avoid; }
+.fail h3{ font-size:8.6pt; margin-bottom:1mm; }
+.fail .v{ font-family:'GeistMono',monospace; font-size:5.9pt; letter-spacing:0.09em; text-transform:uppercase; color:#A33520; display:block; margin-bottom:1.4mm; }
+.fail p{ font-size:7.9pt; margin-bottom:1.2mm; }
 
-.refs{ font-size:6.9pt; line-height:1.3; color:var(--muted); margin-top:2.5mm; }
-.refs b{ color:var(--ink); font-weight:600; }
-.foot{ margin-top:2mm; padding-top:1.5mm; border-top:1px solid var(--rule); font-size:6.1pt; color:var(--muted); line-height:1.35; }
+/* table */
+table{ width:100%; border-collapse:collapse; font-size:7.7pt; margin:1.5mm 0 2mm 0; break-inside:avoid; border-radius:2mm; overflow:hidden; }
+th{ background:var(--blue); color:#fff; text-align:left; font-family:'GeistMono',monospace; font-size:6pt; letter-spacing:0.09em; text-transform:uppercase; font-weight:400; padding:2mm 2.6mm; }
+td{ padding:1.9mm 2.6mm; border-bottom:1px solid var(--line); vertical-align:top; line-height:1.34; }
+tr:nth-child(even) td{ background:#F7FAFE; }
+.y{ color:#0A7A45; font-weight:600; }
+.n{ color:#B4442E; font-weight:600; }
+
+/* numbered steps */
+.steps{ counter-reset:s; }
+.st{ position:relative; padding-left:8.5mm; margin-bottom:2mm; break-inside:avoid; }
+.st:before{ counter-increment:s; content:counter(s); position:absolute; left:0; top:-0.3mm; width:5.6mm; height:5.6mm; background:var(--blue); color:#fff; font-family:'GeistMono',monospace; font-size:7pt; border-radius:50%; display:flex; align-items:center; justify-content:center; }
+.st:last-child:before{ background:#0E2A5E; }
+
+.opt{ background:var(--wash); border-radius:2.4mm; padding:3mm 3.4mm; break-inside:avoid; }
+.opt .tag2{ font-family:'GeistMono',monospace; font-size:5.9pt; letter-spacing:0.1em; text-transform:uppercase; color:var(--blue); display:block; margin-bottom:1.2mm; }
+.opt h3{ font-size:8.8pt; }
+.opt p{ font-size:7.9pt; margin-bottom:0; }
+
+ul{ margin:0 0 1.6mm 0; padding-left:4mm; }
+li{ margin-bottom:0.9mm; }
+li::marker{ color:var(--blue); }
+
+.refs{ font-size:7.2pt; line-height:1.36; }
+.refs b{ color:var(--ink); }
+.refs a{ font-family:'GeistMono',monospace; font-size:6.4pt; }
+
+/* footer */
+.foot{ margin-top:auto; padding-top:2.6mm; border-top:1px solid var(--line); display:flex; justify-content:space-between; align-items:flex-end; font-size:6.3pt; color:var(--mute); line-height:1.4; }
+.foot b{ color:var(--ink); font-weight:600; }
+.pg{ font-family:'GeistMono',monospace; color:var(--blue); white-space:nowrap; padding-left:6mm; }
+.credit{ font-size:6pt; color:#98A1B2; margin-top:1mm; }
 </style>
 </head>
 <body>
 
-<div class="band">
-  <div class="kicker">Medinn &middot; clinical validation and product evaluation</div>
-  <h1>Wearable medication delivery</h1>
-  <p class="sub">A short review of your smart band with a detachable medicine cartridge, and what to build instead.</p>
-  <div class="who">
-    <div><b>For</b>Niamathulla C M<br>2nd year B.Tech CSE, AWH Engineering College</div>
-    <div><b>From</b>Dr. Sidharth Narayanan<br>House Surgeon, GMC Kozhikode. Founder, Medinn</div>
-    <div><b>Date</b>27 December 2026<br>Early-stage concept review</div>
+<!-- ================= SHEET 1 ================= -->
+<div class="sheet">
+  <div class="blob" style="width:64mm;height:64mm;right:-34mm;top:16mm;opacity:.55"></div>
+  
+
+  <div class="top">
+    <img src="../../medinn-logo.png" alt="Medinn">
+    <span class="tag">Idea validation &middot; review</span>
+  </div>
+
+  <h1>Wearable medication <span class="b">delivery</span></h1>
+  <p class="stand">You asked whether a fitness band with a detachable medicine cartridge could work. Here is the honest answer, the products that already do this, how each one actually works, and what to build instead.</p>
+
+  <div class="wash" style="margin-bottom:1mm">
+    <p class="lead"><b>The short answer.</b> Your idea already exists and it works. It is called an <b>on-body injector</b>, and several are approved and sold today. What does not exist, and cannot in the form you drew it, is a <b>wrist</b> band with <b>swappable cartridges for any medicine</b>. Two changes fix that. Everything here is the evidence and the fix.</p>
+  </div>
+
+  <h2>Five that already exist, and <span class="b">how each one works</span></h2>
+  <p class="sub">Plain words, no jargon. Open the links. These are your competitors and your teachers.</p>
+
+  <div class="prod">
+    <div class="shot"><img src="img/c_onpro.png" alt="Neulasta Onpro parts"></div>
+    <div>
+      <div class="pname"><h3>Neulasta Onpro</h3><span>Amgen &middot; cancer care</span></div>
+      <p class="how">A nurse fills it from an ordinary syringe and sticks it on the back of your arm. Then it waits. About 27 hours later it beeps, a very fine needle goes in by itself, and a small motor pushes the medicine in slowly over about 45 minutes. A green light blinks while it works, a window lets you see the soft tube under the skin, and a sliding bar shows full or empty.</p>
+      <p class="why"><b>Why it matters to you.</b> This is your idea, approved, and used in cancer wards every day. Programmed, scheduled, worn, automatic.</p>
+      <p class="lnk"><em>Instructions for use (read the troubleshooting pages):</em><br><a href="https://pi.amgen.com/united_states/neulasta/neulasta_hcp_ifu_obi.pdf">pi.amgen.com/united_states/neulasta/neulasta_hcp_ifu_obi.pdf</a></p>
+    </div>
+  </div>
+
+  <div class="prod">
+    <div class="shot"><img src="img/c_omnipod.png" alt="Omnipod worn on arm"></div>
+    <div>
+      <div class="pname"><h3>Omnipod 5</h3><span>Insulet &middot; diabetes</span></div>
+      <p class="how">A pod about the size of a matchbox sticks to the arm or belly. You fill it with insulin, then your phone tells it to start. A needle fires in, lays a soft plastic tube under the skin and pulls straight back out. A tiny motor then pushes insulin out in very small steps all day. It listens to a glucose sensor and the phone works out the amount. After three days you peel it off and use a new one.</p>
+      <p class="why"><b>Why it matters to you.</b> The closest thing to your cartridge idea. Note the three day limit. That is not a battery limit, it is the skin and the tube.</p>
+      <p class="lnk"><em>Technical user guide, with the hardware details:</em><br><a href="https://www.omnipod.com/sites/default/files/omnipod-5_fsl3-lmr_technical-user-guide_us-english.pdf">omnipod.com/sites/default/files/omnipod-5_fsl3-lmr_technical-user-guide_us-english.pdf</a></p>
+    </div>
+  </div>
+
+  <div class="prod">
+    <div class="shot"><img src="img/c_furoscix.png" alt="Furoscix ReadyFlow autoinjector"></div>
+    <div>
+      <div class="pname"><h3>Furoscix</h3><span>Heart failure &middot; read this one twice</span></div>
+      <p class="how">Same medicine, two devices, and the second one is the whole lesson. The worn version clips a cartridge into a patch on the belly and drips the dose in over about five hours at home, instead of a hospital drip. Then in July 2026 the very same 80 mg dose was approved as a simple pen that does it in about ten seconds.</p>
+      <p class="why"><b>Why it matters to you.</b> When a plain injection can do the same job, the worn device loses. Wearing something is a cost to the patient. It has to buy them something.</p>
+      <p class="lnk"><em>FDA label, and the device registry entry for the worn version:</em><br><a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/209988s007lbl.pdf">accessdata.fda.gov/drugsatfda_docs/label/2026/209988s007lbl.pdf</a><br><a href="https://accessgudid.nlm.nih.gov/devices/00371767000009">accessgudid.nlm.nih.gov/devices/00371767000009</a></p>
+    </div>
+  </div>
+
+  <div class="foot">
+    <div><b>Dr. Sidharth Narayanan</b> &middot; Medinn &middot; +91 94005 13128 &middot; medinnnetworking@gmail.com &middot; medinn.in
+      <div class="credit">Device photographs and diagrams are reproduced from the manufacturers' own public materials for identification and comment: Amgen, Insulet, scPharmaceuticals, Tandem Diabetes Care.</div>
+    </div>
+    <div class="pg">1 / 4</div>
   </div>
 </div>
 
-<div class="answer">
-<p><strong>The short answer.</strong> Your idea already exists and it works. It is called an on-body injector, and several are approved and sold today. What does not exist, and cannot in the form you drew it, is a <em>wrist</em> band with <em>swappable cartridges for any medicine</em>. Two changes fix that. Everything below is the evidence and the fix.</p>
+<!-- ================= SHEET 2 ================= -->
+<div class="sheet">
+  <div class="blob" style="width:50mm;height:50mm;left:-30mm;top:120mm;opacity:.55"></div>
+
+  <div class="top">
+    <img src="../../medinn-logo.png" alt="Medinn">
+    <span class="tag">The products &middot; and the rule</span>
+  </div>
+
+  <div class="prod">
+    <div class="shot tall"><img src="img/c_tandem.png" alt="Tandem insulin pumps"></div>
+    <div>
+      <div class="pname"><h3>Control-IQ</h3><span>Tandem &middot; software, not hardware</span></div>
+      <p class="how">This one is not a wearable at all. It is the software. A sensor reads sugar every five minutes, the program predicts where it will be in half an hour, and tells the pump to give more, give less or stop. The FDA cleared it on its own, as software, separately from any pump.</p>
+      <p class="why"><b>Why it matters to you.</b> Two reasons. It is the only place in medicine where the loop truly closes, and only because the body signal can be measured non-stop. And it proves the <b>software alone can be the product</b>, which is the opening for someone with your training.</p>
+      <p class="lnk"><em>Product page, and the FDA clearance describing it as software only:</em><br><a href="https://www.tandemdiabetes.com/products/automated-insulin-delivery">tandemdiabetes.com/products/automated-insulin-delivery</a><br><a href="https://www.accessdata.fda.gov/cdrh_docs/pdf23/K232382.pdf">accessdata.fda.gov/cdrh_docs/pdf23/K232382.pdf</a></p>
+    </div>
+  </div>
+
+  <div class="prod">
+    <div class="shot" style="flex-direction:column;gap:1mm">
+      <svg viewBox="0 0 210 132" style="width:100%;height:auto">
+        <rect x="14" y="22" width="44" height="62" rx="8" fill="#0149AB"/>
+        <rect x="22" y="31" width="28" height="19" rx="2.5" fill="#FFFFFF" opacity="0.9"/>
+        <circle cx="36" cy="68" r="7" fill="#FFFFFF" opacity="0.9"/>
+        <path d="M58 56 C 96 56, 104 84, 134 84" stroke="#0149AB" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M108 110 C 128 100, 160 100, 190 110" stroke="#A9BEE0" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <line x1="142" y1="86" x2="142" y2="106" stroke="#0149AB" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="142" cy="84" r="8.5" fill="#EAF0FC" stroke="#0149AB" stroke-width="3"/>
+        <text x="36" y="97" text-anchor="middle" font-family="Geist" font-size="9" fill="#2B323D">pump on belt</text>
+        <text x="152" y="124" text-anchor="middle" font-family="Geist" font-size="9" fill="#2B323D">needle on the belly</text>
+        <text x="96" y="46" text-anchor="middle" font-family="Geist" font-size="9" fill="#71798A">thin tube</text>
+        <text x="190" y="36" text-anchor="end" font-family="GeistMono" font-size="8.5" fill="#0149AB">24 h / day</text>
+      </svg>
+      <div style="font-family:'GeistMono',monospace;font-size:5.4pt;letter-spacing:.08em;text-transform:uppercase;color:#A3ACBC">Schematic &middot; Medinn</div>
+    </div>
+    <div>
+      <div class="pname"><h3>Vyalev / Produodopa</h3><span>AbbVie &middot; Parkinson's disease</span></div>
+      <p class="how">A small pump worn on a belt, with a thin tube running to a needle taped on the belly. It pushes a liquid form of the Parkinson's medicine in slowly, twenty four hours a day, so the level in the blood never dips and the symptoms do not come back between tablets. The needle is moved to a fresh patch of skin each day.</p>
+      <p class="why"><b>Why it matters to you.</b> This is a timing problem that no tablet can solve. That is exactly when a worn device earns its place, and it is the test your own idea has to pass.</p>
+      <p class="lnk"><em>Prescribing information:</em><br><a href="https://www.rxabbvie.com/pdf/vyalev_pi.pdf">rxabbvie.com/pdf/vyalev_pi.pdf</a></p>
+    </div>
+  </div>
+
+  <h2>Three that failed, and <span class="b">why</span></h2>
+  <p class="sub">These teach more than the successes. Notice that none of them failed on software or mechanics.</p>
+  <div class="three">
+    <div class="fail">
+      <span class="v">Pulled from sale, 2016</span>
+      <h3>Zecuity</h3>
+      <p>A patch with a tiny battery that used a weak electric current to pull migraine medicine through the skin. No needle at all.</p>
+      <p><strong>What went wrong:</strong> patients got burns and lasting marks where it sat. Approval formally withdrawn in 2020.</p>
+    </div>
+    <div class="fail">
+      <span class="v">Rejected twice</span>
+      <h3>Qtrypta</h3>
+      <p>A patch covered in hundreds of microscopic needles coated in dried medicine. Press it on and the tips dissolve into the skin.</p>
+      <p><strong>What went wrong:</strong> the amount reaching the blood differed between factory batches. Not the patch. The consistency.</p>
+    </div>
+    <div class="fail">
+      <span class="v">Refused for good, 2024</span>
+      <h3>ITCA 650</h3>
+      <p>A matchstick-sized tube slipped under the skin that used the body's own water to squeeze medicine out steadily for six months.</p>
+      <p><strong>What went wrong:</strong> beautiful engineering is not enough. A delivery device carries the full weight of a new medicine approval.</p>
+    </div>
+  </div>
+
+  <h2>The rule that decides <span class="b">your whole project</span></h2>
+  <table>
+    <tr><th style="width:21%">Route</th><th style="width:25%">How much it can carry</th><th style="width:16%">Can an app control it</th><th>What stops it</th></tr>
+    <tr><td><strong>Needle or soft tube under the skin</strong></td><td>Real doses. 1 to 3 mL at once, 10 to 30 mL if dripped in slowly</td><td class="y">Yes</td><td>Infection, sore skin, blockages, sharps, cold storage</td></tr>
+    <tr><td><strong>Hollow micro-needles</strong></td><td>Tiny amounts only</td><td class="y">Yes</td><td>Dose changes with skin thickness, blocks easily</td></tr>
+    <tr><td><strong>Ordinary skin patch</strong></td><td>Only small, oily molecules at low daily doses</td><td class="n">No</td><td>Most medicines simply cannot cross skin</td></tr>
+    <tr><td><strong>Electric push through skin</strong></td><td>Small charged molecules only</td><td class="y">Yes</td><td>Burns and irritation. This is what killed Zecuity</td></tr>
+  </table>
+
+  <div class="wash">
+    <p class="lead"><b>No route is needle-free, high-dose and app-controlled at the same time.</b> Your design quietly assumes one is. Choose which of the three to give up, and that choice <em>is</em> your project.</p>
+  </div>
+
+  <div class="foot">
+    <div><b>Dr. Sidharth Narayanan</b> &middot; Medinn &middot; +91 94005 13128 &middot; medinnnetworking@gmail.com &middot; medinn.in</div>
+    <div class="pg">2 / 4</div>
+  </div>
 </div>
 
-<h2><span class="n">01</span>Go and study these first</h2>
-<div class="two">
-<div>
-<h3 style="margin-top:0">Works today</h3>
-<ul>
-<li><strong>Neulasta Onpro.</strong> A patch injector stuck on the skin after chemotherapy. Waits about 27 hours, then injects over about 45 minutes. This is your idea, approved.</li>
-<li><strong>Furoscix.</strong> A worn infusor giving a diuretic at home in heart failure, around 10 mL.</li>
-<li><strong>Vyalev / Produodopa.</strong> 24 hour continuous infusion under the skin for Parkinson's disease.</li>
-<li><strong>Omnipod.</strong> Tubeless insulin patch pump with a cartridge and a cannula. Read its user guide.</li>
-<li><strong>Control-IQ, CamAPS FX.</strong> The only truly automatic dosing systems in medicine, and only because glucose can be measured continuously.</li>
-</ul>
-</div>
-<div>
-<h3 style="margin-top:0">Failed, and why</h3>
-<ul>
-<li><strong>Zecuity</strong>, a migraine patch pushing drug through skin electrically. Sold from 2015, pulled in 2016 after many reports of serious burns and scarring.</li>
-<li><strong>Qtrypta</strong>, a microneedle patch. Rejected by the FDA twice because the drug level in the blood varied between manufacturing batches.</li>
-<li><strong>ITCA 650</strong>, a 6 month implanted pump for diabetes. Rejected in 2017, 2020, and refused for good in 2024.</li>
-</ul>
-<p style="margin-top:2mm"><strong>Notice the pattern.</strong> None of them failed because of software or mechanics. They failed on the medicine, the skin, and proving the dose was consistent. Your engineering is not the risk here.</p>
-</div>
+<!-- ================= SHEET 3 ================= -->
+<div class="sheet">
+  <div class="blob" style="width:56mm;height:56mm;right:-32mm;top:6mm;opacity:.5"></div>
+
+  <div class="top">
+    <img src="../../medinn-logo.png" alt="Medinn">
+    <span class="tag">What to fix &middot; and what to build</span>
+  </div>
+
+  <h2>Three numbers. One afternoon. <span class="b">Do this first</span></h2>
+  <div class="steps">
+    <div class="st"><strong>Dose.</strong> How many milligrams must actually go in, each time?</div>
+    <div class="st"><strong>Volume.</strong> Divide that by how many milligrams dissolve in 1 mL. Is the answer under 3 mL? If not, it will not fit under the skin.</div>
+    <div class="st"><strong>Heat.</strong> Does it survive at 33 degrees, which is skin temperature, for as long as the cartridge sits on the body? Most modern medicines need a fridge.</div>
+  </div>
+  <p>Try it on metformin 500 mg twice a day, then on a medicine dosed in micrograms. The filter will be obvious, and you will see why the list of medicines that fit is so short.</p>
+
+  <h2>Two things to change <span class="b">in your design</span></h2>
+  <div class="two">
+    <div class="opt">
+      <span class="tag2">Change one</span>
+      <h3>Get off the wrist</h3>
+      <p>The wrist is close to the worst possible spot. There is almost no fat under the skin, the main nerve and arteries run just below the surface, tendons sit right there, and it is the most-moved joint you wear anything on, which drags a tube out. Every approved device sits on the belly, thigh or upper arm. <strong>The band is for sensing, not delivering.</strong></p>
+    </div>
+    <div class="opt">
+      <span class="tag2">Change two</span>
+      <h3>Drop the universal cartridge</h3>
+      <p>One device with cartridges for any medicine is not one product to a regulator. Each medicine and device pair needs its own approval, its own testing and its own label. You would not be building one product, you would be building forty, and the company that owns each medicine has to agree. That is why these are nearly always built together with the drug company.</p>
+    </div>
+  </div>
+
+  <div class="fill" style="margin-top:3mm">
+    <h3>The number to design against</h3>
+    <p>In a large trial of continuous infusion under the skin for Parkinson's disease, the treatment clearly worked. It also caused red skin in 27 per cent of patients, pain in 26 per cent, <b>a skin infection in 19 per cent</b>, and 22 per cent stopped treatment because of side effects, against 1 per cent of those taking tablets.</p>
+    <p>So the real unsolved problem in wearable drug delivery is not the pump, and not the app. <b>It is the skin where the needle sits.</b> That is a sensing and data problem, which happens to be your subject.</p>
+  </div>
+
+  <h2>Build one of these <span class="b">instead</span></h2>
+  <div class="three">
+    <div class="opt">
+      <span class="tag2">Best fit for you</span>
+      <h3>Prove the dose happened</h3>
+      <p>Forget delivery. Millions already inject at home. Nobody can reliably prove from outside that a dose went in: a tube can block with no alarm while the app still records success. Build the layer that catches that, using motion sensing, pressure patterns, skin temperature or a smart pen cap. No medicine, no needle, no sterile factory.</p>
+    </div>
+    <div class="opt">
+      <span class="tag2">Keep the hardware</span>
+      <h3>One medicine, right place</h3>
+      <p>Same device, but on the belly or thigh, with a fixed cartridge, for one medicine people already inject. You build the device and the software, a pharma partner brings the medicine. A realistic final year project and a realistic company.</p>
+    </div>
+    <div class="opt">
+      <span class="tag2">Most interesting</span>
+      <h3>A patch with a timer</h3>
+      <p>Ordinary patches have one flaw: they cannot be switched on and off. Yet blood pressure surges in the early morning, asthma worsens at night, and Parkinson's symptoms return before dawn. A patch whose release can be scheduled answers a real need, and keeps a shape close to yours.</p>
+    </div>
+  </div>
+
+  <p style="margin-top:2.6mm" class="lead"><b>And here is the version that rescues your original idea.</b> Split it in three. The band on the wrist <em>senses</em>, and wrist sensors can already spot Parkinson's symptoms at home with over 90 per cent accuracy. The phone <em>decides</em>. A patch on the belly <em>delivers</em>. You were not wrong about the wrist. You just gave it the wrong job.</p>
+
+
+  <div class="foot">
+    <div><b>Dr. Sidharth Narayanan</b> &middot; Medinn &middot; +91 94005 13128 &middot; medinnnetworking@gmail.com &middot; medinn.in</div>
+    <div class="pg">3 / 4</div>
+  </div>
 </div>
 
-<h2><span class="n">02</span>The rule that decides your whole project</h2>
-<table>
-<tr><th style="width:21%">Route</th><th style="width:26%">How much it can carry</th><th style="width:19%">Can an app control it</th><th>What stops it</th></tr>
-<tr><td><strong>Needle or cannula under the skin</strong></td><td>Real doses. 1 to 3 mL at once, 10 to 30 mL if infused slowly</td><td class="yes">Yes</td><td>Infection, site reactions, blockages, sharps, cold storage</td></tr>
-<tr><td><strong>Hollow microneedles</strong></td><td>Micrograms to a few mg</td><td class="yes">Yes</td><td>Dose varies with skin thickness, blocks easily</td></tr>
-<tr><td><strong>Ordinary skin patch</strong></td><td>Only small, fatty molecules at low daily doses</td><td class="no">No</td><td>Most medicines simply cannot cross skin</td></tr>
-<tr><td><strong>Electrical push through skin</strong> (iontophoresis)</td><td>Small charged molecules only</td><td class="yes">Yes</td><td>Burns and skin irritation. This killed Zecuity</td></tr>
-</table>
-<div class="answer" style="font-size:8.8pt">
-<p><strong>No route is needle-free, high-dose and app-controlled at the same time.</strong> Your design assumes one is. Choose which of the three to give up, and that choice is your project.</p>
-</div>
+<!-- ================= SHEET 4 ================= -->
+<div class="sheet">
+  <div class="blob" style="width:78mm;height:78mm;left:-30mm;top:112mm;opacity:.55"></div>
+  <div class="blob" style="width:40mm;height:40mm;right:-14mm;top:150mm;opacity:.45"></div>
 
-<h2><span class="n">03</span>Three numbers. One afternoon. Do this before anything else</h2>
-<div class="num3">
-<div class="s"><strong>Dose mass.</strong> How many milligrams must actually go in, each time?</div>
-<div class="s"><strong>Volume.</strong> Divide that by how many mg dissolve in 1 mL. Is the answer under 3 mL? If not, it will not fit.</div>
-<div class="s"><strong>Stability at 33 degrees C</strong>, which is skin temperature, for as long as the cartridge stays on the body. Most antibody medicines need a fridge.</div>
-</div>
-<p>Try it on metformin 500 mg twice a day, then on a medicine dosed in micrograms. The filter will be obvious, and you will see why the surviving list is so short.</p>
+  <div class="top">
+    <img src="../../medinn-logo.png" alt="Medinn">
+    <span class="tag">What happens next</span>
+  </div>
 
-<h2><span class="n">04</span>Two things to change in your design</h2>
-<div class="two">
-<div>
-<h3 style="margin-top:0">Get off the wrist</h3>
-<p>The wrist is close to the worst possible site. There is almost no fat under the skin, the main nerve and arteries run just below the surface, tendons sit right there, and it is the most-moved joint you wear anything on, which drags a cannula out. Every approved device sits on the abdomen, thigh or upper arm. <strong>The band is for sensing, not delivering.</strong></p>
-</div>
-<div>
-<h3 style="margin-top:0">Drop the universal cartridge</h3>
-<p>One device with cartridges for any medicine is not one product in the eyes of a regulator. Each medicine and device pair needs its own approval, its own stability data and its own label. You would not be building one product, you would be building forty, and the company that owns each medicine has to agree. This is why these devices are almost always built together with the drug company.</p>
-</div>
-</div>
 
-<div class="flag">
-<p><strong>The number to design against.</strong> In a large trial of continuous infusion under the skin for Parkinson's disease, the treatment clearly worked. It also caused redness at the site in 27 per cent of patients, pain in 26 per cent, <strong>a skin infection in 19 per cent</strong>, and 22 per cent stopped treatment because of side effects, against 1 per cent of those taking tablets.<sup>3</sup> So the real unsolved problem in wearable drug delivery is not the pump and not the app. <strong>It is the skin where the needle sits.</strong> That is a sensing and data problem, which is your subject.</p>
-</div>
+  <div class="two">
+    <div>
+      <h2 style="margin-top:0">What we <span class="b">can help with</span></h2>
+      <ul>
+        <li><strong>Clinical validation and product evaluation.</strong> Would a doctor use this, and what would stop them.</li>
+        <li><strong>A real problem from the ward</strong>, instead of a guessed one.</li>
+        <li><strong>Talking to patients and doctors</strong> through GMC Kozhikode, with the proper ethical approvals.</li>
+        <li><strong>IEDC GMC Kozhikode</strong>, TinkerSpace Calicut for building, and NIT Calicut for the electronics and mechanical work.</li>
+        <li><strong>MedTech Malabar</strong>, and routes into Kerala Startup Mission funding.</li>
+      </ul>
+      <p style="font-size:7.9pt"><strong>What we cannot do,</strong> so you are not waiting on it: reformulate a medicine, run stability testing, provide sterile manufacturing, or give a regulatory opinion.</p>
+    </div>
+    <div>
+      <h2 style="margin-top:0">Read these <span class="b">four</span></h2>
+      <p class="refs">
+        <b>1.</b> Prausnitz &amp; Langer. Transdermal drug delivery. <i>Nat Biotechnol</i> 2008;26(11):1261-8. Free, and the best map of this field.<br><a href="https://doi.org/10.1038/nbt.1504">doi.org/10.1038/nbt.1504</a><br>
+        <b>2.</b> Pettis. The case for on-body wearable injectors. <i>Expert Opin Drug Deliv</i> 2026;23(10):1745-60. Your market.<br><a href="https://doi.org/10.1080/17425247.2026.2725755">doi.org/10.1080/17425247.2026.2725755</a><br>
+        <b>3.</b> Soileau et al. Parkinson's infusion trial. <i>Lancet Neurol</i> 2022;21(12):1099-109. The skin numbers above.<br><a href="https://doi.org/10.1016/S1474-4422(22)00400-8">doi.org/10.1016/S1474-4422(22)00400-8</a><br>
+        <b>4.</b> McVey et al. Infusion set performance. <i>J Diabetes Sci Technol</i> 2015;9(6):1282-91. Blockages that raise no alarm.<br><a href="https://doi.org/10.1177/1932296815598327">doi.org/10.1177/1932296815598327</a>
+      </p>
+      <p class="refs" style="color:var(--mute)">Also free: the NPTEL course <b>Drug Delivery: Principles and Engineering</b> (IISc Bangalore). Papers retrieved from PubMed.</p>
+    </div>
+  </div>
 
-<h2><span class="n">05</span>Build one of these instead</h2>
-<div class="three">
-<div class="card">
-<span class="tag">Best fit for you</span>
-<h3>Prove the dose happened</h3>
-<p>Forget delivery. Millions already inject at home: insulin, blood thinners, methotrexate, fertility drugs. Nobody can reliably prove from the outside that a dose went in. A cannula can block with no alarm while the app still records success.<sup>4</sup> Build the layer that detects that, using motion sensing, pressure patterns, skin temperature or an instrumented pen cap. No medicine, no needle, no sterile factory. All software and sensors.</p>
-</div>
-<div class="card">
-<span class="tag">Keep the hardware</span>
-<h3>One medicine, right place</h3>
-<p>Same device, but on the abdomen or thigh, with a fixed cartridge, for one medicine that is already injected under the skin. You build the device and software, a pharma partner brings the medicine. This is a realistic final year project and a realistic company.</p>
-</div>
-<div class="card">
-<span class="tag">Most interesting</span>
-<h3>A patch with a timer</h3>
-<p>Ordinary skin patches have one flaw: they cannot be switched on and off. Yet blood pressure surges in the early morning, asthma worsens at night, and Parkinson's symptoms return before dawn. A patch whose release can be scheduled answers a real need, and keeps a form close to yours.</p>
-</div>
-</div>
-<p style="margin-top:2.5mm"><strong>And here is the version that rescues your original idea.</strong> Split it in three. The band on the wrist <em>senses</em>, and wrist sensors can already identify Parkinson's symptoms at home with over 90 per cent accuracy.<sup>5</sup> The phone <em>decides</em>. A patch on the abdomen <em>delivers</em>. You were not wrong about the wrist. You just gave it the wrong job.</p>
+  <div class="fill anchor">
+    <h3>What I need from you next</h3>
+    <p>Pick <b>one</b> medicine and <b>one</b> group of patients. Send me the three numbers above, plus one paragraph on who the patient is and what goes wrong for them today.</p>
+    <p>Answer those and you have a project worth taking to the IEDC and to NIT Calicut, and I will help you take it there. If you cannot answer the third, you have a reminder app with a needle attached, and it is far better to learn that now than in your final year. You asked a serious question and you asked it well. That is rarer than a good idea.</p>
+  </div>
 
-<h2><span class="n">06</span>What we can help with, once you have those three numbers</h2>
-<div class="two">
-<div>
-<ul>
-<li><strong>Clinical validation and product evaluation.</strong> A proper review of whether a doctor would use this, and what would stop them.</li>
-<li><strong>A real problem from the ward</strong>, instead of a guessed one. This is the fastest correction available to you.</li>
-<li><strong>Talking to patients and doctors</strong> through GMC Kozhikode, with the proper ethical approvals.</li>
-<li><strong>IEDC GMC Kozhikode</strong>, our innovation centre, inside the Kerala Startup Mission network.</li>
-</ul>
+  <div class="foot">
+    <div><b>Dr. Sidharth Narayanan</b> &middot; Medinn &middot; +91 94005 13128 &middot; medinnnetworking@gmail.com &middot; medinn.in
+      <div class="credit">A review of an early-stage concept submitted for feedback. Not clinical advice, not a regulatory opinion, and not an evaluation of any commercial product. Regulatory details summarised from public FDA and EMA records as at December 2026.</div>
+    </div>
+    <div class="pg">4 / 4</div>
+  </div>
 </div>
-<div>
-<ul>
-<li><strong>TinkerSpace Calicut</strong> for building, and <strong>NIT Calicut</strong> for the mechanical and electronics work you cannot do alone.</li>
-<li><strong>MedTech Malabar</strong>, our pipeline from idea to prototype to startup, with hospital incubation underway.</li>
-<li><strong>Routes into funding</strong> through Kerala Startup Mission and the Kerala Biotechnology Commission.</li>
-</ul>
-<p><strong>What we cannot do,</strong> so you are not waiting on it: reformulate a medicine, run stability testing, provide sterile manufacturing, or give a regulatory opinion.</p>
-</div>
-</div>
-
-<h2><span class="n">07</span>Read these four, in this order</h2>
-<p class="refs" style="color:var(--body); font-size:7.8pt">
-<b>1.</b> Prausnitz MR, Langer R. Transdermal drug delivery. <i>Nat Biotechnol.</i> 2008;26(11):1261-8. Free to read, and the best map of this field. <a href="https://doi.org/10.1038/nbt.1504">doi.org/10.1038/nbt.1504</a><br>
-<b>2.</b> Pettis RJ. The case for on-body wearable injectors. <i>Expert Opin Drug Deliv.</i> 2026;23(10):1745-60. Your market and your competitors. <a href="https://doi.org/10.1080/17425247.2026.2725755">doi.org/10.1080/17425247.2026.2725755</a><br>
-<b>3.</b> Soileau MJ, et al. Continuous subcutaneous foslevodopa-foscarbidopa in advanced Parkinson's disease. <i>Lancet Neurol.</i> 2022;21(12):1099-109. The skin numbers above. <a href="https://doi.org/10.1016/S1474-4422(22)00400-8">doi.org/10.1016/S1474-4422(22)00400-8</a><br>
-<b>4.</b> McVey E, et al. Infusion set performance under 24-hour conditions. <i>J Diabetes Sci Technol.</i> 2015;9(6):1282-91. Blockages that raise no alarm. <a href="https://doi.org/10.1177/1932296815598327">doi.org/10.1177/1932296815598327</a><br>
-<b>5.</b> Sica M, et al. Home monitoring of Parkinson's disease using inertial sensors. <i>PLoS One.</i> 2021;16(2):e0246528. <a href="https://doi.org/10.1371/journal.pone.0246528">doi.org/10.1371/journal.pone.0246528</a>
-</p>
-<p class="refs">Also free: the NPTEL course <b>Drug Delivery: Principles and Engineering</b> (Prof. Rachit Agarwal, IISc Bangalore), and the Instructions for Use for Omnipod and Neulasta Onpro, where the warnings and troubleshooting sections are the best engineering document you will find at no cost. All five papers above were retrieved from PubMed.</p>
-
-<div class="close">
-<h3>What I need from you next</h3>
-<p>Pick <b>one</b> medicine and <b>one</b> group of patients. Send me the three numbers from section 3, plus one paragraph on who the patient is and what goes wrong for them today.</p>
-<p>Answer those and you have a project worth taking to the IEDC and to NIT Calicut, and I will help you take it there. If you cannot answer the third, you have a reminder app with a needle attached, and it is far better to learn that now than in your final year.</p>
-<p>You asked a serious question and you asked it well. That is rarer than a good idea.</p>
-</div>
-
-<p class="foot">Dr. Sidharth Narayanan, House Surgeon, Government Medical College, Kozhikode. Founder, Medinn (Medical Innovation Networking). medinn.in &middot; medinnnetworking@gmail.com<br>
-A review of an early-stage concept submitted for feedback. Not clinical advice, not a regulatory opinion, and not an evaluation of any named commercial product. Product and regulatory histories are summarised from public FDA and EMA records as at December 2026 and should be checked against current sources before being relied on.</p>
 
 </body>
 </html>
