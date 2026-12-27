@@ -1,0 +1,156 @@
+/* MEDINN PRINT: design language v1
+   For Medinn proposals, concept notes, briefs, budgets, posters and form headers
+   (Health Hack 2027, the 2027 plan, KSCSTE proposal). White with infused blue.
+   Not for the article series: that is ledger.css.
+   Formats: A4 pages (.page) and 1080 x 1350 posters (.poster). See MEDINN-PRINT.md. */
+
+@font-face{font-family:'Bricolage';src:url(../../bricolage.woff2) format('woff2');font-weight:200 800}
+@font-face{font-family:'Geist';src:url(../../geist.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:'Geist Mono';src:url(../../geist-mono.woff2) format('woff2');font-weight:100 900}
+@page{size:A4;margin:0}
+
+:root{
+  --blue:#0149AB;      /* Medinn blue: headings accents, tags, number circles, dark cards */
+  --blue2:#0A5BD0;     /* gradient partner for blue */
+  --hi:#3D82F0;        /* highlight in number-circle gradients */
+  --sky:#EAF1FD;       /* soft card fill */
+  --sky2:#D6E4FB;      /* bubbles, rings, dividers on sky */
+  --ink:#0B1630;       /* body text */
+  --mut:#55627F;       /* secondary text */
+  --line:#D9E2F2;      /* hairlines and box borders */
+  --onblue:#BFD3FF;    /* small labels on blue */
+  --hd:'Bricolage',Arial,sans-serif;   /* headings, numbers, amounts */
+  --bd:'Geist',Arial,sans-serif;       /* body */
+  --mono:'Geist Mono',monospace;       /* kickers, tags, labels, times */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#E8ECF3}
+body{font-family:var(--bd);color:var(--ink);font-size:10.6px;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,h2,h3{font-family:var(--hd);letter-spacing:-.03em;line-height:1.05;font-weight:650}
+b{font-weight:650}
+.z{position:relative;z-index:2}                 /* lift content above bubbles */
+.mono{font-family:var(--mono);text-transform:uppercase;letter-spacing:.12em;font-size:8px;font-weight:500}
+
+/* ---------- formats ---------- */
+.page{width:210mm;height:297mm;background:#fff;position:relative;overflow:hidden;padding:13mm 14mm 10mm;margin:0 auto 10mm;display:flex;flex-direction:column}
+@media print{html,body{background:#fff}.page{margin:0;page-break-after:always}}
+.poster{width:1080px;height:1350px;position:relative;overflow:hidden;margin:0 auto 30px;display:flex;flex-direction:column;padding:64px 70px 56px;background:#fff;font-size:20px}
+.poster.blue{background:radial-gradient(circle at 85% 8%,#2F77E6 0,var(--blue) 45%,#013A8A 100%);color:#fff}
+.banner{width:1600px;height:400px;position:relative;overflow:hidden;display:flex;align-items:center;padding:0 90px;gap:60px;background:radial-gradient(circle at 88% 0%,#2F77E6 0,var(--blue) 48%,#013A8A 100%);color:#fff}  /* Google Form header */
+
+/* ---------- motifs ---------- */
+.bub{position:absolute;border-radius:50%}
+.soft{background:radial-gradient(circle at 35% 30%,#F4F8FF,var(--sky2))}
+.ring{border:1.5px solid var(--sky2)}
+.glass{background:rgba(255,255,255,.07)}        /* bubble on blue */
+.n{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;font-family:var(--hd);font-weight:700;font-size:12px;background:radial-gradient(circle at 32% 30%,var(--hi),var(--blue) 70%);flex:none}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--blue);flex:none;display:inline-block}
+
+/* ---------- header, title, footer ---------- */
+.top{display:flex;align-items:center;justify-content:space-between}
+.logos{display:flex;align-items:center;gap:10px}
+.logos img{height:28px}.logos .c{width:28px;border-radius:50%}
+.logos .x{font-family:var(--mono);color:var(--mut);font-size:10px}
+.tag{background:var(--blue);color:#fff;padding:5px 10px;border-radius:99px}
+.kick{color:var(--blue);margin-top:8mm}
+h1{font-size:54px;letter-spacing:-.045em;margin-top:6px;font-weight:700}
+h1 span{color:var(--blue)}
+.lede{font-family:var(--hd);font-size:17px;line-height:1.28;letter-spacing:-.015em;font-weight:500;margin-top:8px;max-width:520px}
+.lede b{color:var(--blue);font-weight:650}
+h2{font-size:19px;margin-bottom:7px;display:flex;align-items:center;gap:8px}
+.sec{margin-top:6mm}
+.foot{margin-top:auto;padding-top:7px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:9px;color:var(--mut)}
+.foot b{color:var(--ink)}
+
+/* organiser band: government and council logos with a line of text */
+.org{display:flex;align-items:center;gap:12px;background:var(--sky);border-radius:16px;padding:9px 14px;margin-top:10px;align-self:stretch}
+.org img{height:44px}
+.org img+img{padding-left:12px;border-left:1.5px solid var(--sky2);box-sizing:content-box}
+.org>div{padding-left:12px;border-left:1.5px solid var(--sky2);font-size:10.4px;line-height:1.3;color:var(--mut)}
+.org .mono{color:var(--blue)}
+.org b{display:block;color:var(--ink);font-family:var(--hd);font-size:12.5px}
+.blue .org,.banner .org{background:#fff;color:var(--ink)}
+
+/* ---------- blocks ---------- */
+.pp{font-size:11.6px;line-height:1.5}
+.pp p+p{margin-top:6px}
+.g2,.two{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.card{background:var(--sky);border-radius:13px;padding:10px 12px;font-size:10.6px;line-height:1.42}
+.card b{display:block;font-family:var(--hd);font-size:13.5px;color:var(--blue);margin-bottom:2px;letter-spacing:-.01em}
+.card.dark{background:var(--blue);color:#fff}.card.dark b{color:#fff}
+.box{border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.box h3{font-size:14px;margin-bottom:5px}
+.box p,.box li{font-size:10px;line-height:1.45}
+.box ol,.box ul{margin-left:14px}
+.box b{color:var(--blue)}
+.box.dark{background:var(--blue);color:#fff;border:none}.box.dark h3,.box.dark b{color:#fff}
+.stat{background:var(--sky);border-radius:13px;padding:10px 12px;font-size:10.6px}
+.stat b{display:block;font-family:var(--hd);font-size:22px;color:var(--blue);letter-spacing:-.03em;line-height:1}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chips span{background:var(--sky);color:var(--blue);border-radius:99px;padding:4px 10px;font-size:9.8px;font-weight:600}
+.strip{background:var(--blue);color:#fff;border-radius:14px;padding:9px 12px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.strip b{font-family:var(--hd);font-size:13px;margin-right:6px}
+.strip span{background:rgba(255,255,255,.16);border-radius:99px;padding:4px 10px;font-size:10px;font-weight:600}
+.nb{font-size:10.4px;color:var(--mut);line-height:1.45}
+
+/* run sheet: rows of time / item / owner, with phase bars and key rows */
+.rs{border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.row{display:grid;grid-template-columns:74px 1fr 118px;gap:12px;padding:7.5px 12px;border-top:1px solid var(--line);align-items:baseline}
+.row:first-child{border-top:none}
+.row .t{font-family:var(--hd);font-weight:700;font-size:14px;color:var(--blue);letter-spacing:-.02em}
+.row h3{font-size:12.4px;display:inline}
+.row p{font-size:10px;color:var(--mut);line-height:1.4;margin-top:1px}
+.row .who{font-family:var(--mono);font-size:7.8px;letter-spacing:.08em;color:var(--blue);text-transform:uppercase;text-align:right}
+.row.ph{background:var(--blue);color:#fff;padding:5px 12px}
+.row.ph .t,.row.ph h3{color:#fff;font-family:var(--mono);font-size:8px;letter-spacing:.14em;font-weight:500}
+.row.key{background:var(--sky)}
+
+/* compact two-column table (time | what) */
+.mini{width:100%;border-collapse:collapse;font-size:10.8px}
+.mini td{padding:5px 10px;border-top:1px solid var(--line);vertical-align:top}
+.mini tr:first-child td{border-top:none}
+.mini td:first-child{font-family:var(--hd);font-weight:650;color:var(--blue);white-space:nowrap;width:78px}
+
+/* budget table and total */
+.bt{width:100%;border-collapse:collapse;font-size:12px}
+.bt td{padding:6px 12px;border-top:1px solid var(--line)}
+.bt td.a{text-align:right;font-family:var(--hd);font-weight:650;font-size:14px;white-space:nowrap}
+.bt tr.h td{background:var(--blue);color:#fff;font-family:var(--mono);font-size:8.6px;letter-spacing:.12em;text-transform:uppercase;border:none}
+.bt tr.s td{background:var(--sky);font-weight:650}.bt tr.s td.a{color:var(--blue)}
+.bt small{display:block;color:var(--mut);font-size:9.6px;margin-top:1px}
+.total{margin-top:9px;background:linear-gradient(100deg,var(--blue),var(--blue2));color:#fff;border-radius:16px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center}
+.total .k{font-family:var(--mono);font-size:9px;letter-spacing:.14em;color:var(--onblue)}
+.total b{font-family:var(--hd);font-size:38px;letter-spacing:-.04em}
+
+/* numbered steps (posters and simple flows) */
+.steps{position:relative;display:flex;flex-direction:column;gap:8px}
+.steps:before{content:"";position:absolute;left:39px;top:30px;bottom:30px;border-left:4px dotted var(--sky2)}
+.st{display:grid;grid-template-columns:82px 170px 1fr;gap:20px;align-items:center;position:relative}
+.st .n{width:82px;height:82px;font-size:30px;box-shadow:0 0 0 7px #fff}
+.st .t{font-family:var(--hd);font-weight:700;font-size:36px;color:var(--blue);letter-spacing:-.03em;line-height:1}
+.st .t small{display:block;font-family:var(--mono);font-size:13px;letter-spacing:.12em;color:var(--mut);font-weight:500;margin-top:4px}
+.st h3{font-size:34px;letter-spacing:-.03em;line-height:1.02}
+.st p{font-size:20px;color:var(--mut);margin-top:3px;line-height:1.3}
+.st.key{background:var(--sky);border-radius:28px;padding:10px 18px 10px 0}
+.st.end .n{background:var(--ink)}
+
+/* QR block: always a real, scannable code; check it decodes before sending */
+.qr{background:#fff;border-radius:18px;padding:12px;display:inline-grid;place-items:center}
+.qr img{display:block;width:100%;height:auto}
+
+/* ---------- poster scale-up ---------- */
+.poster .logos img{height:52px}.poster .logos .c{width:58px;height:58px}.poster .logos .x{font-size:20px}
+.poster .tag{font-size:17px;padding:10px 18px}
+.poster .kick{font-size:20px;margin-top:44px}
+.poster h1{font-size:96px;letter-spacing:-.05em;line-height:.95;margin-top:12px}
+.poster .lede{font-size:40px;max-width:840px;margin-top:24px}
+.poster .org{border-radius:24px;padding:14px 22px;gap:16px;margin-top:30px}
+.poster .org img{height:66px}.poster .org>div{font-size:15px}.poster .org b{font-size:20px}.poster .org .mono{font-size:13px}
+.poster .chips span{font-size:19px;padding:9px 17px}
+.poster .foot{font-size:18px;padding-top:20px;border-top-width:1.5px}
+.blue .foot{border-color:rgba(255,255,255,.22);color:rgba(255,255,255,.85)}.blue .foot b{color:#fff}
+.blue .kick,.blue .lede b{color:var(--onblue)}.blue h1 span{color:var(--onblue)}
+.blue .tag{background:transparent;border:1.5px solid rgba(255,255,255,.4)}
+.blue .chips span{background:#fff}

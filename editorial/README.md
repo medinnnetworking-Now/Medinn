@@ -1,3 +1,5 @@
+> **Two design languages live here.** Medinn proposals, event material, posters and form headers use **Medinn Print**: read `system/MEDINN-PRINT.md` (`system/medinn-print.css`, `templates/`). The article series uses **the Ledger**, described below.
+
 # Before I Leave Medical College: the Ledger design language
 
 A separate identity from Medinn's other work (People of Healthcare, the Medinn site). It lives on medinn.in but looks like its own publication.

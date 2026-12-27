@@ -19,6 +19,7 @@ Do not mix their identities or wording. PoH and the series live on the same site
 - Verify with the real browser (Playwright is installed: `NODE_PATH=$(npm root -g) node script.js`) before saying something works. Look at screenshots; check text fits and QR codes decode (`cv2.QRCodeDetector`).
 - Never publish invented statistics, quotes or claims. Facts about the owner come from `internal/PROFILE.md` and `content.js`.
 - Site visual language for PoH/Medinn pages: `story.css` (dark, Bricolage + Geist). Series pages: `essays/ledger.css` (white/black/red/blue, Fraunces).
+- Print and event material for Medinn (proposals, briefs, budgets, posters, Google Form headers): **Medinn Print**, white with infused blue. Read `editorial/system/MEDINN-PRINT.md`; start from `editorial/templates/`; render with `editorial/system/render-print.js`.
 
 ## Owner's wording preferences
 - Say "MBBS" (not "the MBBS"). Premise: "MBBS is the foundation of every doctor's career. Right now, it feels undervalued."
