@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wearable medication delivery: a concept review</title>
+<style>
+@font-face { font-family: 'Bricolage'; src: url('/home/user/Medinn/bricolage.woff2') format('woff2'); font-weight: 200 800; font-display: block; }
+@font-face { font-family: 'Geist'; src: url('/home/user/Medinn/geist.woff2') format('woff2'); font-weight: 100 900; font-display: block; }
+@font-face { font-family: 'GeistMono'; src: url('/home/user/Medinn/geist-mono.woff2') format('woff2'); font-weight: 100 900; font-display: block; }
+
+:root{
+  --ink:#0C1118;
+  --body:#2A313C;
+  --muted:#6A7383;
+  --rule:#DCE1EA;
+  --accent:#6E95FF;
+  --accent-ink:#2A4CB8;
+  --dark:#05070D;
+  --wash:#F4F6FA;
+  --warn:#B4442E;
+}
+
+@page { size: A4; margin: 17mm 16mm 16mm 16mm; }
+
+*{ box-sizing:border-box; }
+html,body{ margin:0; padding:0; }
+body{
+  font-family:'Geist', system-ui, sans-serif;
+  font-size:9.6pt;
+  line-height:1.52;
+  color:var(--body);
+  -webkit-font-smoothing:antialiased;
+}
+
+h1,h2,h3,h4{ font-family:'Bricolage', Georgia, serif; color:var(--ink); font-weight:600; letter-spacing:-0.01em; }
+
+/* ---------- cover band ---------- */
+.band{
+  background:var(--dark);
+  color:#fff;
+  padding:19mm 16mm 13mm 16mm;
+  margin:-17mm -16mm 9mm -16mm;
+}
+.brandline{
+  font-family:'GeistMono', monospace;
+  font-size:7.4pt;
+  letter-spacing:0.17em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:11mm;
+}
+.band h1{
+  color:#fff;
+  font-size:27pt;
+  line-height:1.07;
+  margin:0 0 3.5mm 0;
+  max-width:150mm;
+}
+.band .sub{
+  font-size:11.2pt;
+  color:#AEB8CA;
+  line-height:1.4;
+  max-width:140mm;
+  margin:0 0 10mm 0;
+}
+.meta{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:4mm 10mm;
+  border-top:1px solid #1D2534;
+  padding-top:5mm;
+}
+.meta div{ font-size:8.4pt; color:#C6CEDC; line-height:1.45; }
+.meta .k{
+  font-family:'GeistMono', monospace;
+  font-size:6.9pt;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:#6E7A90;
+  display:block;
+  margin-bottom:1.2mm;
+}
+
+/* ---------- flow ---------- */
+.page{ padding:0 0mm; }
+section{ margin-bottom:7.5mm; }
+.brk{ page-break-before:always; }
+
+h2{
+  font-size:14.2pt;
+  margin:0 0 3mm 0;
+  padding-bottom:2mm;
+  border-bottom:2px solid var(--ink);
+  line-height:1.15;
+  break-after:avoid;
+  page-break-after:avoid;
+}
+h3,h4{ break-after:avoid; page-break-after:avoid; }
+h2 .num{
+  font-family:'GeistMono', monospace;
+  font-size:8.2pt;
+  color:var(--accent-ink);
+  letter-spacing:0.1em;
+  vertical-align:2.2pt;
+  margin-right:3mm;
+  font-weight:500;
+}
+h3{
+  font-size:10.6pt;
+  margin:5mm 0 1.6mm 0;
+  line-height:1.25;
+}
+h4{
+  font-size:9.6pt;
+  margin:4mm 0 1mm 0;
+  font-family:'Geist', sans-serif;
+  font-weight:600;
+  color:var(--ink);
+}
+p{ margin:0 0 2.6mm 0; }
+strong{ color:var(--ink); font-weight:600; }
+em{ font-style:italic; }
+a{ color:var(--accent-ink); text-decoration:none; }
+
+ul,ol{ margin:0 0 3mm 0; padding-left:5.2mm; }
+li{ margin-bottom:1.5mm; }
+li::marker{ color:var(--accent-ink); }
+
+.lead{
+  font-size:10.6pt;
+  line-height:1.5;
+  color:var(--ink);
+}
+
+.pull{
+  border-left:3px solid var(--accent);
+  background:var(--wash);
+  padding:4mm 5mm;
+  margin:4mm 0;
+  font-size:10pt;
+  line-height:1.48;
+  color:var(--ink);
+  page-break-inside:avoid;
+}
+.pull p:last-child{ margin-bottom:0; }
+
+.flag{
+  border:1px solid var(--rule);
+  border-left:3px solid var(--warn);
+  padding:3.6mm 4.5mm;
+  margin:4mm 0;
+  font-size:9.1pt;
+  page-break-inside:avoid;
+}
+.flag p:last-child{ margin-bottom:0; }
+
+/* ---------- tables ---------- */
+table{
+  width:100%;
+  border-collapse:collapse;
+  font-size:8.2pt;
+  margin:3mm 0 4mm 0;
+  page-break-inside:avoid;
+}
+caption{
+  caption-side:top;
+  text-align:left;
+  font-family:'GeistMono', monospace;
+  font-size:7pt;
+  letter-spacing:0.13em;
+  text-transform:uppercase;
+  color:var(--muted);
+  padding-bottom:1.8mm;
+}
+th{
+  text-align:left;
+  font-family:'GeistMono', monospace;
+  font-size:6.9pt;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  color:var(--ink);
+  border-bottom:1.5px solid var(--ink);
+  padding:0 3mm 1.6mm 0;
+  vertical-align:bottom;
+  font-weight:500;
+}
+td{
+  padding:2mm 3mm 2mm 0;
+  border-bottom:1px solid var(--rule);
+  vertical-align:top;
+  line-height:1.4;
+}
+td:last-child, th:last-child{ padding-right:0; }
+td strong{ font-weight:600; }
+.yes{ color:#1F7A4D; font-weight:600; }
+.no{ color:var(--warn); font-weight:600; }
+.part{ color:#9A6B11; font-weight:600; }
+
+/* ---------- steps ---------- */
+.steps{ counter-reset:step; }
+.step{
+  position:relative;
+  padding-left:9mm;
+  margin-bottom:4mm;
+  page-break-inside:avoid;
+}
+.step:before{
+  counter-increment:step;
+  content:counter(step);
+  position:absolute;
+  left:0; top:0.2mm;
+  width:6mm; height:6mm;
+  background:var(--ink);
+  color:#fff;
+  font-family:'GeistMono', monospace;
+  font-size:7.6pt;
+  border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+}
+.step h4{ margin-top:0; }
+
+.opt{
+  border-top:1.5px solid var(--ink);
+  padding-top:2.6mm;
+  margin-bottom:5mm;
+  page-break-inside:avoid;
+}
+.opt .tag{
+  font-family:'GeistMono', monospace;
+  font-size:6.9pt;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  color:var(--accent-ink);
+  display:block;
+  margin-bottom:1.2mm;
+}
+.opt h3{ margin:0 0 1.6mm 0; }
+
+/* ---------- references ---------- */
+.ref{
+  font-size:8.1pt;
+  line-height:1.42;
+  padding-left:7mm;
+  text-indent:-7mm;
+  margin-bottom:2.3mm;
+  color:var(--body);
+}
+.ref .n{
+  font-family:'GeistMono', monospace;
+  color:var(--accent-ink);
+  font-size:7.4pt;
+}
+
+.readrow{
+  display:grid;
+  grid-template-columns:30mm 1fr;
+  gap:3mm;
+  border-bottom:1px solid var(--rule);
+  padding:2.4mm 0;
+  font-size:8.6pt;
+  page-break-inside:avoid;
+}
+.readrow .what{
+  font-family:'GeistMono', monospace;
+  font-size:6.9pt;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  color:var(--muted);
+  padding-top:0.5mm;
+}
+
+.close{
+  background:var(--dark);
+  color:#C6CEDC;
+  padding:6mm 7mm;
+  margin-top:7mm;
+  page-break-inside:avoid;
+}
+.close h3{ color:#fff; margin:0 0 2.4mm 0; font-size:11.6pt; }
+.close p{ font-size:9.1pt; margin-bottom:2mm; }
+.close p:last-child{ margin-bottom:0; }
+.close strong{ color:var(--accent); }
+
+.foot{
+  margin-top:6mm;
+  padding-top:3mm;
+  border-top:1px solid var(--rule);
+  font-size:7.4pt;
+  color:var(--muted);
+  line-height:1.45;
+}
+</style>
+</head>
+<body>
+
+<div class="band">
+  <div class="brandline">Medinn &middot; clinical validation and product evaluation</div>
+  <h1>Wearable medication delivery</h1>
+  <p class="sub">A clinical and technical review of a smart band with a detachable medication cartridge, and the configurations that could make it work.</p>
+  <div class="meta">
+    <div><span class="k">Prepared for</span>Niamathulla C M<br>Second year B.Tech, Computer Science and Engineering<br>AWH Engineering College, Kerala</div>
+    <div><span class="k">Prepared by</span>Dr. Sidharth Narayanan<br>House Surgeon, Government Medical College, Kozhikode<br>Founder, Medinn</div>
+    <div><span class="k">Date</span>27 December 2026</div>
+    <div><span class="k">Status</span>Review of an early-stage concept. Not clinical advice, and not a regulatory opinion.</div>
+  </div>
+</div>
+
+<div class="page">
+
+<section>
+<h2><span class="num">01</span>Why this starts with the health check</h2>
+<p class="lead">The wrist is already a clinical instrument. A band worn there now reports heart rate, heart rate variability, sleep staging, step count, blood oxygen and, on some devices, a single-lead ECG. A systematic review of smartwatch interventions found measurable benefit across conditions as different as depression, atrial fibrillation diagnosis, foot ulcer recurrence and medication adherence, while naming the problems that keep recurring in practice: charging, synchronisation, the burden of carrying a second device, and data quality.<sup>12</sup></p>
+<p>So the first half of your premise is sound. We already accept a measuring device on the wrist, patients wear it willingly for months, and it has earned a place in clinical research. Your concept asks the second half of the question: can the object that measures also treat?</p>
+<p>That is a fair question and it has a real answer. This review gives it in three parts. What already exists, so you are not rebuilding it. What the physical and regulatory constraints are, so you know which walls are load bearing. And what configuration of existing technology could actually carry the idea.</p>
+<div class="pull">
+<p>One disclosure first, so you know this is not scepticism from the outside. At the Claude Hackathon in October 2026 our team, Cosense, took second prize for a wearable safety band for patients prone to wandering, including those with dementia. I have made the same bet on the wrist that you are making. That is part of why I can tell you where it gives way.</p>
+</div>
+</section>
+
+<section>
+<h2><span class="num">02</span>The idea, as you submitted it</h2>
+<p>A fitness-band form factor worn on the wrist, carrying a detachable sealed sterile cartridge of a prescribed medicine in liquid form. A controlled micro-delivery mechanism releases programmed doses at set times. A mobile application configures the schedule, sends reminders, reports cartridge status and keeps a delivery record. Safety logic handles dose control, delivery confirmation, prevention of repeat doses and protection against incorrect or incomplete delivery.</p>
+<p>You also stated, unprompted, that nothing would be reformulated or administered without pharmaceutical research, clinical validation and regulatory approval. That sentence is the reason this document exists rather than a two-line reply.</p>
+<h3>The review in one paragraph</h3>
+<p>The category is real, approved and commercially funded, so your instinct is not wrong. Your reading of adherence as the clinical problem is also correct. But two specific assumptions in the design as drawn will not survive contact with anatomy or with regulation: <strong>the wrist as the delivery site</strong>, and <strong>the universal swappable cartridge</strong>. Both are fixable without abandoning the idea. Sections 8 and 9 show how.</p>
+</section>
+
+<section>
+<h2><span class="num">03</span>What already exists</h2>
+<p>You cannot search for what you do not have a name for, so here are the names. Study the first table to see that the idea works. Study the second to see what kills it.</p>
+
+<table>
+<caption>Approved and marketed: this is your prior art</caption>
+<tr><th style="width:27%">System</th><th style="width:34%">What it does</th><th>Why it matters to you</th></tr>
+<tr><td><strong>Neulasta Onpro</strong><br>pegfilgrastim, Amgen</td><td>On-body injector applied to the skin on the day of chemotherapy. Waits about 27 hours, beeps, then delivers over about 45 minutes.</td><td>This is your concept, approved and in routine oncology use. Programmed, scheduled, automated, worn. Read its Instructions for Use closely.</td></tr>
+<tr><td><strong>Furoscix</strong><br>subcutaneous furosemide</td><td>On-body infusor delivering a diuretic at home in heart failure, in the 10 mL range over hours.</td><td>Proof that an on-body device can move real volumes outside hospital, for a common chronic condition.</td></tr>
+<tr><td><strong>Vyalev / Produodopa</strong><br>foslevodopa-foscarbidopa</td><td>Continuous 24 hour subcutaneous infusion of a levodopa prodrug in advanced Parkinson's disease.</td><td>The closest thing to a worn device solving a timing problem in a chronic neurological illness. Also the source of the hardest numbers in section 6.</td></tr>
+<tr><td><strong>Omnipod</strong><br>patch insulin pump</td><td>Tubeless adhesive pod with a reservoir and an inserted cannula, driven by a separate controller.</td><td>The reference design for a cartridge-bearing wearable. Its user guide is the best free engineering document in this field.</td></tr>
+<tr><td><strong>Control-IQ, CamAPS FX</strong><br>automated insulin delivery</td><td>Hybrid closed-loop systems that adjust insulin from continuous glucose readings.</td><td>The only genuinely automatic dosing systems in medicine. Understanding <em>why only insulin got here</em> is the single most important idea in this document.</td></tr>
+</table>
+
+<table>
+<caption>Approved, then failed: the more instructive list</caption>
+<tr><th style="width:27%">System</th><th style="width:34%">What happened</th><th>The lesson</th></tr>
+<tr><td><strong>Zecuity</strong><br>sumatriptan iontophoretic patch</td><td>Approved and marketed from September 2015. Withdrawn from sale in 2016 after many reports of serious burns and possible permanent scarring. Approval formally withdrawn in 2020.</td><td>Driving a drug through skin electrically is the route closest to your idea, and skin is what defeated it.</td></tr>
+<tr><td><strong>Qtrypta</strong><br>zolmitriptan microneedle patch</td><td>Rejected by the FDA in October 2020 over inconsistent zolmitriptan blood levels across clinical pharmacology studies and manufacturing lots. Rejected again in February 2022.</td><td>Not the patch. The <em>consistency of the dose</em>. Lot-to-lot variability is a manufacturing problem that no software fixes.</td></tr>
+<tr><td><strong>ITCA 650</strong><br>six-month exenatide osmotic implant</td><td>Rejected 2017, rejected again 2020, and a final decision refusing approval published in August 2024.</td><td>Excellent engineering is not sufficient. A delivery device carries the full regulatory weight of a new drug application.</td></tr>
+<tr><td><strong>IONSYS</strong><br>fentanyl iontophoretic system</td><td>Authorised in the EU in January 2006 for post-operative pain in hospital only. Not marketed in Europe after October 2008, suspended in January 2009 over quality issues, authorisation expired in 2011.</td><td>Even a working, patient-activated electronic delivery system can be undone by manufacturing quality.</td></tr>
+</table>
+
+<div class="pull">
+<p><strong>The pattern.</strong> Not one of these was defeated by bad software or bad mechanics. They were defeated by formulation, lot-to-lot consistency, skin, and dose certainty. Your engineering instincts are not the risk here. The pharmacy is.</p>
+</div>
+</section>
+
+<section class="brk">
+<h2><span class="num">04</span>The drug delivery routes</h2>
+<p>This is the map the concept is missing. For every route, three questions decide everything: what payload can it carry, can it be switched on and off electronically, and what actually limits it.</p>
+
+<table>
+<caption>Routes available to a worn device</caption>
+<tr><th style="width:19%">Route</th><th style="width:18%">Payload</th><th style="width:13%">Electronically scheduled</th><th style="width:14%">Status</th><th>What limits it</th></tr>
+<tr><td><strong>Subcutaneous cannula or needle</strong></td><td>Milligrams to hundreds of mg. 1 to 3 mL bolus, 10 to 30 mL infused slowly</td><td class="yes">Yes, fully</td><td>Approved, shipping</td><td>Site reactions, infection, occlusion, silent failure, sharps, cold chain</td></tr>
+<tr><td><strong>Hollow microneedles</strong></td><td>Micrograms to low mg</td><td class="yes">Yes</td><td>Clinical trials; influenza vaccination in use</td><td>Dose variability with skin thickness, blockage, low flow rate</td></tr>
+<tr><td><strong>Coated or dissolving microneedles</strong></td><td>Micrograms to about 1 mg</td><td class="no">No, single shot</td><td>Clinical and cosmetic</td><td>Dose ceiling and lot consistency. Drug sits <em>on</em> the needles, so no re-dosing from a reservoir</td></tr>
+<tr><td><strong>Passive transdermal patch</strong></td><td>Under about 500 Da, lipophilic, below roughly 10 to 20 mg per day</td><td class="no">No</td><td>Approved, used by millions</td><td>Physicochemistry. Most drugs simply cannot cross intact skin at a useful rate</td></tr>
+<tr><td><strong>Iontophoresis</strong></td><td>Small ionisable molecules, low flux</td><td class="yes">Yes, in real time</td><td>Approved products existed; both withdrawn</td><td>Skin burns, irritation, current density, power budget</td></tr>
+<tr><td><strong>Sonophoresis, electroporation, thermal or laser microporation</strong></td><td>Varies, generally small</td><td class="part">Partly</td><td>Research</td><td>Immaturity and skin trauma</td></tr>
+<tr><td><strong>Needle-free jet injection</strong></td><td>Full doses</td><td class="no">No, single shot</td><td>Approved</td><td>Pain and bruising; not a continuous wearable</td></tr>
+</table>
+
+<h3>The constraint that defines your project</h3>
+<div class="pull">
+<p>Payload and programmability pull against each other. Routes that carry a real dose need a needle in tissue. Routes that avoid a needle carry only tiny, skin-permeable payloads. <strong>No route is simultaneously needle-free, high-payload and electronically gated.</strong></p>
+<p>Your concept as drawn quietly assumes one exists. It does not. Choosing which of those three properties to give up is the single decision that defines what you are actually building.</p>
+</div>
+<p>Two numbers set the volume ceiling. Conventional subcutaneous dosing has long been held near 1 to 2 mL, extending to about 3 mL, and only reaches the 10 to 30 mL range with slow infusion or an added dispersion enzyme such as recombinant human hyaluronidase. Handheld autoinjectors still cap near 2 mL. Everything above that needs a device worn on the body, which is exactly why the on-body injector class exists.<sup>4</sup></p>
+</section>
+
+<section>
+<h2><span class="num">05</span>Run these three numbers before anything else</h2>
+<p>For any drug you are considering, these take an afternoon and will settle the concept faster than any prototype.</p>
+<div class="steps">
+<div class="step"><h4>Dose mass per administration, in milligrams</h4><p>What actually has to arrive in the body, each time.</p></div>
+<div class="step"><h4>Maximum solubility in an injectable vehicle, in mg/mL</h4><p>Divide the first number by this one. That is the volume of a single dose. Compare it against the 1 to 3 mL ceiling above. For concentrated protein drugs, also check viscosity, which governs whether the fluid can be pushed through a fine cannula at all.<sup>6</sup></p></div>
+<div class="step"><h4>Stability of that formulation at 33 degrees Celsius</h4><p>Skin temperature, for as many days as the cartridge is to stay on the body. Most monoclonal antibodies require 2 to 8 degrees. Insulin pump reservoirs are changed every two to three days for related reasons.</p></div>
+</div>
+<p>Now run the arithmetic on metformin 500 mg twice daily, then on a drug dosed in micrograms such as teriparatide or a granulocyte colony stimulating factor. The filter becomes obvious, and you will see why the surviving list is short and consists almost entirely of biologics and high-potency molecules. Derive that list yourself. It will mean more than being handed it.</p>
+</section>
+
+<section>
+<h2><span class="num">06</span>The research behind the idea, and the research against it</h2>
+<p>Sources retrieved from PubMed. Full citations with DOI links are in section 12.</p>
+
+<h3>What supports your thinking</h3>
+<ul>
+<li><strong>Electronic control of delivery rate is a real, published property of one route.</strong> Prausnitz and Langer group skin delivery into three generations and note specifically that the ability of iontophoresis to control delivery rates in real time provides added functionality.<sup>1</sup> That clause is the strongest published support for the programmable half of your concept. Start here.</li>
+<li><strong>Microneedles are a worked-out field with four distinct device classes</strong>, including hollow microneedles for infusion into skin, with influenza vaccination by hollow microneedle in widespread clinical use.<sup>2,3</sup> Hollow microneedles are the only microneedle class compatible with a refillable reservoir, which is what your design needs.</li>
+<li><strong>The industry has converged on exactly your form factor for large volumes.</strong> A 2026 review of on-body wearable injectors describes a crowded device landscape driven by biologics that cannot fit in a handheld injector, and positions on-body injectors as uniquely placed to bridge usability, volume capability and at-home use.<sup>4</sup></li>
+<li><strong>Wearability has already been tested, and it passed.</strong> In a formative usability study, 23 patients and healthcare professionals wore a 10 mL large-volume patch injector through two simulated 17 minute injections while performing predefined movements and activities, and rated size and weight acceptable, with only non-serious usability issues.<sup>5</sup> Your form factor question has been asked and answered, for a patch on the body, and not for a band on the wrist.</li>
+<li><strong>The commercial logic you assumed is real.</strong> US payers covering roughly 227 million lives identified a hidden needle, ease of use and minimal training as valuable, and most said such a system would warrant a price premium over a standalone subcutaneous vial.<sup>7</sup></li>
+<li><strong>A wrist sensor really can read a disease state.</strong> A systematic review of continuous home monitoring in Parkinson's disease using inertial sensors reported accuracies over 90 per cent for symptom assessment in free-living environments, including motor state fluctuation, and called for hardware and software giving real-time feedback to clinicians and patients.<sup>11</sup> Hold on to this one. Section 9 is built on it.</li>
+</ul>
+
+<h3>What constrains it, and these are the numbers to design against</h3>
+<ul>
+<li><strong>The real price of a cannula under the skin.</strong> In a phase 3 randomised trial of continuous 24 hour subcutaneous foslevodopa-foscarbidopa against oral levodopa-carbidopa, the infusion arm gained 1.75 hours of additional on time without troublesome dyskinesia. It also produced infusion site erythema in 27 per cent, pain in 26 per cent, <strong>cellulitis in 19 per cent</strong> and oedema in 12 per cent, and 22 per cent of patients stopped treatment because of adverse events, against 1 per cent on oral therapy.<sup>10</sup> This is a well-run trial of a device that works. Design against these numbers, not against an imagined clean baseline.</li>
+<li><strong>Delivery confirmation is an open research problem, not a feature.</strong> A randomised study of intradermal and subcutaneous infusion sets over 24 hours had to develop a dedicated pressure-based algorithm to detect periods of unalarmed but interrupted flow, which the authors call silent occlusions, and found them in both set types.<sup>8</sup> Your system would otherwise create a confident record of an event it cannot confirm. A pump measures pressure. It does not measure absorption.</li>
+<li><strong>Real-world wear is messier than the spec.</strong> Among long-term pump users, reported infusion set change intervals ranged from 2 to 10 days against a recommended 2 to 3, and catheter occlusions were significantly more frequent where there was bleeding at the infusion site.<sup>9</sup></li>
+<li><strong>Concentrated biologics fight back.</strong> High-concentration antibody formulations at or above 100 mg/mL run into viscosity driven by electrostatic and hydrophobic interactions, which affects both manufacturability and injectability.<sup>6</sup> The drugs that best fit your dose-mass filter are the hardest to push through a fine lumen.</li>
+<li><strong>Smartwatch programmes fail on boring things.</strong> The same review that found clinical benefit also lists charging frequency, dependence on a paired phone, and data quality as recurring obstacles.<sup>12</sup> A device that must not miss a dose cannot share a battery with a screen.</li>
+</ul>
+</section>
+
+<section>
+<h2><span class="num">07</span>What you need to solve</h2>
+<p>These are yours to own. None of them is software, which is the point.</p>
+<div class="steps">
+<div class="step"><h4>Move off the wrist, and justify wherever you move to</h4><p>The wrist is close to the worst available subcutaneous site. There is very little subcutaneous fat, the median nerve and the radial and ulnar arteries run superficially, flexor tendons sit immediately under the skin, and it is the highest-motion joint on which anything is worn, which shears and dislodges a cannula. Every approved on-body device sits on the abdomen, thigh or upper outer arm. The band form factor is a sensing form factor.</p></div>
+<div class="step"><h4>Abandon the universal cartridge, or explain how it clears regulation</h4><p>One device with interchangeable drug cartridges is not one product. Each drug and device pair is its own approval with its own stability data, container closure and material compatibility data, human factors study and label. A band that delivers any prescribed medicine is not one product but forty, and the company that owns each molecule has to want it. This is why on-body injectors are nearly always co-developed with the owner of the drug rather than sold as empty hardware.</p></div>
+<div class="step"><h4>Answer the therapeutic index question</h4><p>Automating a dose beats reminding a patient only if the drug needs continuous or precisely timed delivery a person cannot manage, or there is a measurement closing the loop. Insulin has both. Most chronic oral medication has neither, and for those you have added a needle, an adhesive, an infection risk and a mechanical failure mode in exchange for convenience that a pill box and a notification already provide. Automation is not free. State what yours buys.</p></div>
+<div class="step"><h4>Solve, or honestly bound, delivery confirmation</h4><p>This is the most interesting unsolved problem in your concept and it happens to sit in your field. Do not claim confirmation you cannot evidence. Decide what your system will assert, and what it will mark as unverified.</p></div>
+<div class="step"><h4>Pick a patient before you pick a mechanism</h4><p>Right now you have a solution looking for a patient. One population, where someone genuinely cannot take their medicine correctly, where the consequence is serious and measurable, and where the drug is already injectable. Twenty conversations with those patients and their clinicians, before the next block diagram.</p></div>
+</div>
+</section>
+
+<section>
+<h2><span class="num">08</span>Four ways to execute this</h2>
+<p>Ranked by how well they fit a second-year computer science student with no laboratory.</p>
+
+<div class="opt">
+<span class="tag">Option 1 &middot; strongest fit</span>
+<h3>Build the confirmation layer, not the pump</h3>
+<p>Leave delivery alone. Solve the silent-failure problem for the very large number of people who <em>already</em> inject at home: insulin, enoxaparin, methotrexate, GLP-1 agonists, biologics, fertility drugs. The question is whether you can prove from the outside that a dose went in. Approaches worth investigating: inertial signatures of an injection event, instrumented pen caps over Bluetooth or NFC, skin impedance or thermal change at the site, pressure trend analysis rather than threshold alarms, and depot detection. The deliverable is a dosing record a clinician can rely on. No formulation, no sterile manufacturing, no cartridge, no needle. There is already a literature to build on.<sup>8</sup></p>
+</div>
+
+<div class="opt">
+<span class="tag">Option 2 &middot; keep the hardware</span>
+<h3>A site-correct, single-drug on-body injector</h3>
+<p>Drop the wrist and drop the universal cartridge, keep everything else. One drug that is already subcutaneous and already self-administered. Abdomen, thigh or upper outer arm. A fixed cartridge. You own the device, electronics and software, and a pharmaceutical partner owns the molecule. Credible as a final-year or master's project, and credible as a company if you find the partner. The 2026 on-body injector review is your market map.<sup>4</sup></p>
+</div>
+
+<div class="opt">
+<span class="tag">Option 3 &middot; most interesting</span>
+<h3>A programmable transdermal patch, for chronotherapy</h3>
+<p>Existing passive patches have exactly one flaw: they cannot be switched on and off. Meanwhile many conditions have strong time-of-day structure, including the early morning blood pressure surge, nocturnal asthma, morning stiffness in rheumatoid arthritis and early morning off periods in Parkinson's disease. A patch whose release window can be scheduled electronically answers a documented clinical need, and keeps something close to your original form factor, because the upper arm and forearm tolerate patches well. Read why Zecuity and IONSYS failed before you start. Current density and skin tolerance will be the entire project, and the software will be the easy part.</p>
+</div>
+
+<div class="opt">
+<span class="tag">Option 4 &middot; the moonshot</span>
+<h3>Go looking for the second closed loop</h3>
+<p>Insulin with continuous glucose monitoring is the only drug and sensor pair in medicine with a working automatic feedback loop. Nobody has answered the obvious next question: what is the second one? You need a drug with a continuously measurable biomarker, a short enough lag between dose and signal, and a therapeutic index wide enough to titrate against safely. Candidate pairs to investigate include continuous ketones, lactate, cortisol, potassium, cuffless blood pressure, seizure detection with anti-epileptics, and motion sensing with levodopa in Parkinson's disease.</p>
+</div>
+</section>
+
+<section class="brk">
+<h2><span class="num">09</span>The configuration that could actually work</h2>
+<p class="lead">Your original design fails because it asks one object, in one place, to do two incompatible jobs. Split it. The wrist senses. Somewhere anatomically sensible delivers. The phone arbitrates. Nothing in that architecture needs inventing, because every component already exists and most can be licensed rather than built.</p>
+
+<h3>Worked example: Parkinson's disease</h3>
+<p>This is not a hypothetical. It is the one case where the published evidence already lines up on both sides.</p>
+<table>
+<caption>A split-architecture configuration</caption>
+<tr><th style="width:20%">Layer</th><th style="width:31%">What it is</th><th>Evidence that it works</th></tr>
+<tr><td><strong>Sense</strong><br><span style="color:#6A7383">wrist</span></td><td>Inertial measurement on a band. Detects motor state, tremor, bradykinesia, dyskinesia and on and off fluctuation, continuously, at home.</td><td>Systematic review reports over 90 per cent accuracy for symptom assessment in free-living conditions, and explicitly asks for systems giving real-time feedback.<sup>11</sup></td></tr>
+<tr><td><strong>Decide</strong><br><span style="color:#6A7383">phone</span></td><td>Scheduling and titration logic, clinician-facing record, alerting, and an explicit confidence state for every dose.</td><td>Your discipline. This is the part nobody has built properly and the part a clinician would actually pay for.</td></tr>
+<tr><td><strong>Deliver</strong><br><span style="color:#6A7383">abdomen or thigh</span></td><td>An on-body patch pump with a fixed cartridge, running continuous subcutaneous infusion with scheduled adjustment.</td><td>Phase 3 evidence that continuous subcutaneous levodopa prodrug infusion beats oral dosing on motor fluctuation.<sup>10</sup> A 10 mL patch injector has passed wearability testing through real movement.<sup>5</sup></td></tr>
+<tr><td><strong>Confirm</strong><br><span style="color:#6A7383">at the site</span></td><td>Occlusion and silent-failure detection, site condition monitoring, and early warning of the infusion site problems that actually stop therapy.</td><td>The open problem. Silent occlusions need a dedicated algorithm to detect.<sup>8</sup> Cellulitis at 19 per cent and a 22 per cent discontinuation rate are what you would be trying to reduce.<sup>10</sup></td></tr>
+</table>
+
+<div class="pull">
+<p><strong>Read the last row again.</strong> In that trial, the therapy worked and roughly one patient in five stopped it anyway, largely because of what happened where the cannula met the skin. The unmet need in wearable drug delivery is not the pump and it is not the app. It is the <em>site</em>. Whoever makes a worn cannula tolerable for months, and makes its failures legible before the patient is harmed, unlocks every other product in this document. That is a sensing, signal-processing and data problem. It is the most valuable thing in this review and it is sitting in your field.</p>
+</div>
+
+<h3>What you can buy instead of invent</h3>
+<ul>
+<li><strong>The pump.</strong> Patch injector and pump platforms exist as device platforms from established suppliers, with usability data already published.<sup>5</sup> You do not have to design a micropump, and you should not.</li>
+<li><strong>The sensing.</strong> Inertial measurement units, skin temperature and impedance sensing, and low-power Bluetooth are all commodity parts. Continuous biochemical sensing is the harder and more valuable frontier.</li>
+<li><strong>The cannula and set.</strong> Infusion sets, including intradermal microneedle sets, are manufactured and characterised, and their failure behaviour is published.<sup>8</sup></li>
+<li><strong>The drug.</strong> Never yours. Always a partner's. Choose one that is already approved for subcutaneous use and let the label do the heavy lifting.</li>
+</ul>
+<p>What is left for you, after all of that, is the decision logic, the confirmation layer and the clinical record. Which is, conveniently, the only part a computer science student is actually equipped to build, and the only part currently missing from the market.</p>
+</section>
+
+<section>
+<h2><span class="num">10</span>Where Medinn can help, once the technology question is settled</h2>
+<p>I am a clinician, not a pharmaceutical chemist and not a regulatory consultant. What follows is what I can genuinely open, and it is deliberately specific. None of it substitutes for the work in sections 5 and 7, which is yours.</p>
+
+<table>
+<caption>Available through Medinn and its network</caption>
+<tr><th style="width:33%">What</th><th>What it means in practice</th></tr>
+<tr><td><strong>Clinical validation and product evaluation</strong></td><td>A structured clinical review of a defined concept: does the claimed use match real practice, who would prescribe it, what would stop them, and what evidence a clinician would need before trusting it.</td></tr>
+<tr><td><strong>A real clinical problem statement</strong></td><td>Rather than guessing at a use case, getting one from the ward. This is the core of what Medinn does for makers and startups, and it is the fastest correction available to you.</td></tr>
+<tr><td><strong>Access to patients and clinicians, properly</strong></td><td>Structured conversations with the people who would use this, through Government Medical College, Kozhikode. Any contact with patients goes through the appropriate ethical approvals. That is not negotiable and it is also good training.</td></tr>
+<tr><td><strong>IEDC GMC Kozhikode</strong></td><td>The innovation and entrepreneurship centre at the medical college, launched May 2026, sitting inside the Kerala Startup Mission network. The route for medicine and engineering students to work on one bench.</td></tr>
+<tr><td><strong>TinkerSpace Calicut and TinkerHub</strong></td><td>Makerspace capacity for prototyping, and the venue for the hackathons and the Repair Caf&eacute; we have run with the college.</td></tr>
+<tr><td><strong>NIT Calicut</strong></td><td>Its Centre for Innovation, Entrepreneurship and Incubation, where interdisciplinary projects with the medical college are being set up. For the mechanical, electronic and materials work you cannot do alone.</td></tr>
+<tr><td><strong>MedTech Malabar</strong></td><td>The pipeline this all feeds: ideation, prototyping, product creation, startups, with incubation through a partner hospital underway.</td></tr>
+<tr><td><strong>Bio-entrepreneurship routes</strong></td><td>Pointers into Kerala Startup Mission, the Kerala Biotechnology Commission and the IIT Palakkad Technology I-Hub Foundation, which is where a combination-product idea would eventually need to go for funding and for regulatory guidance.</td></tr>
+</table>
+
+<div class="flag">
+<p><strong>What I cannot do, so you are not waiting on it.</strong> I cannot reformulate a drug, run a stability study, provide sterile manufacturing, or give you a regulatory pathway opinion. I cannot get a pharmaceutical company to open a molecule to a student project, though a funded pilot with a clinical partner changes that conversation. And I will not put my name to a claim about a device that has not been tested.</p>
+</div>
+</section>
+
+<section>
+<h2><span class="num">11</span>Reading list, in order</h2>
+<div class="readrow"><div class="what">First, a week</div><div><strong>Basic pharmacokinetics.</strong> Bioavailability, Cmax, Tmax, AUC, half-life, steady state, first-pass metabolism, and above all <strong>therapeutic index</strong>. Any standard pharmacology text will do: Rang and Dale, or Katzung. Without these the rest will not parse.</div></div>
+<div class="readrow"><div class="what">Then, formulation</div><div><strong>Aulton's Pharmaceutics: The Design and Manufacture of Medicines.</strong> More readable for a beginner than Remington. Read the parenteral and transdermal chapters.</div></div>
+<div class="readrow"><div class="what">The one paper</div><div><strong>Prausnitz and Langer, 2008</strong>, reference 1 below. Free on PubMed Central. The three-generation framework will give you the mental map you currently lack. Then reference 2 for microneedles.</div></div>
+<div class="readrow"><div class="what">Free course</div><div><strong>NPTEL, Drug Delivery: Principles and Engineering</strong>, Prof. Rachit Agarwal, IISc Bangalore. Free to enrol and learn, with a fee only for the certificate and exam. ICT Mumbai also runs Novel Drug Delivery Systems on NPTEL. Check the current session dates.</div></div>
+<div class="readrow"><div class="what">Best free spec sheets</div><div><strong>The Instructions for Use</strong> for Omnipod, Neulasta Onpro and Furoscix. Go to the warnings, contraindications and troubleshooting sections. That is a failure-mode catalogue someone already paid a fortune to compile, handed to you at no cost.</div></div>
+<div class="readrow"><div class="what">Industry</div><div><strong>ondrugdelivery.com</strong>, a free magazine with entire issues on wearable injectors. And search ClinicalTrials.gov for on-body injector, wearable injector and subcutaneous infusion to see what is actually in trials now.</div></div>
+<div class="readrow"><div class="what">One evening</div><div><strong>Regulatory titles only.</strong> FDA guidance on pen and jet injectors; FDA human factors and usability engineering guidance; 21 CFR Part 4 on combination products; India's Medical Devices Rules, 2017 and the CDSCO framework; ISO 11608, ISO 10993, ISO 14971, IEC 62304, IEC 60601-1. Also look up Software as a Medical Device, because that is the category your application falls into.</div></div>
+<div class="readrow"><div class="what">Two ideas</div><div>The <strong>500 Dalton rule</strong> for skin penetration (Bos and Meinardi), and <strong>chronotherapy</strong>. The second may become the centre of your project.</div></div>
+</section>
+
+<section class="brk">
+<h2><span class="num">12</span>References</h2>
+<p style="font-size:8.4pt; color:#6A7383; margin-bottom:3.5mm;">Items 1 to 12 were retrieved from PubMed. Regulatory and product histories cited in section 3 are drawn from FDA, EMA and Federal Register records and from the manufacturers' own patient materials, and are summarised there with dates so they can be checked directly.</p>
+
+<p class="ref"><span class="n">1.</span> Prausnitz MR, Langer R. Transdermal drug delivery. <em>Nat Biotechnol.</em> 2008;26(11):1261-8. <a href="https://doi.org/10.1038/nbt.1504">https://doi.org/10.1038/nbt.1504</a></p>
+<p class="ref"><span class="n">2.</span> Kim YC, Park JH, Prausnitz MR. Microneedles for drug and vaccine delivery. <em>Adv Drug Deliv Rev.</em> 2012;64(14):1547-68. <a href="https://doi.org/10.1016/j.addr.2012.04.005">https://doi.org/10.1016/j.addr.2012.04.005</a></p>
+<p class="ref"><span class="n">3.</span> Prausnitz MR. Microneedles for transdermal drug delivery. <em>Adv Drug Deliv Rev.</em> 2004;56(5):581-7. <a href="https://doi.org/10.1016/j.addr.2003.10.023">https://doi.org/10.1016/j.addr.2003.10.023</a></p>
+<p class="ref"><span class="n">4.</span> Pettis RJ. Addressing the needs for large-volume subcutaneous drug delivery: the case for on-body wearable injectors. <em>Expert Opin Drug Deliv.</em> 2026;23(10):1745-60. <a href="https://doi.org/10.1080/17425247.2026.2725755">https://doi.org/10.1080/17425247.2026.2725755</a></p>
+<p class="ref"><span class="n">5.</span> Lange J, Schneider A, Jordi C, Lau M, Disher T. Formative study on the wearability and usability of a large-volume patch injector. <em>Med Devices (Auckl).</em> 2021;14:363-77. <a href="https://doi.org/10.2147/MDER.S337670">https://doi.org/10.2147/MDER.S337670</a></p>
+<p class="ref"><span class="n">6.</span> Ren S. Current and emerging strategies for subcutaneous delivery of high-concentration and high-dose antibody therapeutics. <em>J Pharm Sci.</em> 2025;114(8):103877. <a href="https://doi.org/10.1016/j.xphs.2025.103877">https://doi.org/10.1016/j.xphs.2025.103877</a></p>
+<p class="ref"><span class="n">7.</span> Desai M, Kenney J, Pezalla E. Evaluating unmet needs in large-volume subcutaneous drug delivery: U.S. payer perspectives on a novel, large-volume on-body delivery system. <em>Curr Med Res Opin.</em> 2024. <a href="https://doi.org/10.1080/03007995.2024.2351165">https://doi.org/10.1080/03007995.2024.2351165</a></p>
+<p class="ref"><span class="n">8.</span> McVey E, Keith S, Herr JK, Sutter D, Pettis RJ. Evaluation of intradermal and subcutaneous infusion set performance under 24-hour basal and bolus conditions. <em>J Diabetes Sci Technol.</em> 2015;9(6):1282-91. <a href="https://doi.org/10.1177/1932296815598327">https://doi.org/10.1177/1932296815598327</a></p>
+<p class="ref"><span class="n">9.</span> Johansson UB, Adamson U, Lins PE, Wredling R. Patient management of long-term continuous subcutaneous insulin infusion. <em>J Adv Nurs.</em> 2005;51(2):112-8. <a href="https://doi.org/10.1111/j.1365-2648.2005.03475.x">https://doi.org/10.1111/j.1365-2648.2005.03475.x</a></p>
+<p class="ref"><span class="n">10.</span> Soileau MJ, Aldred J, Budur K, et al. Safety and efficacy of continuous subcutaneous foslevodopa-foscarbidopa in patients with advanced Parkinson's disease: a randomised, double-blind, active-controlled, phase 3 trial. <em>Lancet Neurol.</em> 2022;21(12):1099-109. <a href="https://doi.org/10.1016/S1474-4422(22)00400-8">https://doi.org/10.1016/S1474-4422(22)00400-8</a></p>
+<p class="ref"><span class="n">11.</span> Sica M, Tedesco S, Crowe C, et al. Continuous home monitoring of Parkinson's disease using inertial sensors: a systematic review. <em>PLoS One.</em> 2021;16(2):e0246528. <a href="https://doi.org/10.1371/journal.pone.0246528">https://doi.org/10.1371/journal.pone.0246528</a></p>
+<p class="ref"><span class="n">12.</span> Triantafyllidis A, Kondylakis H, Katehakis D, et al. Smartwatch interventions in healthcare: a systematic review of the literature. <em>Int J Med Inform.</em> 2024;190:105560. <a href="https://doi.org/10.1016/j.ijmedinf.2024.105560">https://doi.org/10.1016/j.ijmedinf.2024.105560</a></p>
+
+<div class="close">
+<h3>What I need from you next</h3>
+<p>Come back with three things for <strong>one</strong> specific drug and <strong>one</strong> specific patient group: the dose mass, the volume at maximum solubility, and the stability at skin temperature for your intended wear time. Add one paragraph on who the patient is and what goes wrong for them today.</p>
+<p>If you can answer those, you have a project worth taking to the IEDC and to NIT Calicut, and I will help you take it there. If you cannot answer the third, you have a reminder application with a needle attached, and it is better to learn that this month than in your final year.</p>
+<p>The question you asked was a serious one, asked well. That is rarer than a good idea.</p>
+</div>
+
+<p class="foot">Prepared by Dr. Sidharth Narayanan, House Surgeon, Government Medical College, Kozhikode, founder of Medinn (Medical Innovation Networking). medinn.in &middot; medinnnetworking@gmail.com<br>
+This document reviews an early-stage concept submitted for feedback. It is not clinical advice, not a regulatory opinion, and not an evaluation of any named commercial product. Product and regulatory histories are summarised from public FDA, EMA and Federal Register records as at December 2026 and should be verified against current sources before being relied upon. Research findings are attributed to their published sources, retrieved from PubMed.</p>
+</section>
+
+</div>
+</body>
+</html>
