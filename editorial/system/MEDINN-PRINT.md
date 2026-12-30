@@ -10,7 +10,7 @@ It is **not** for the article series (*Before I Leave Medical College*): that us
 | `system/medinn-print.css` | Tokens and every reusable block (below). Link it; don't copy it. |
 | `system/render-print.js` | Renders any file: A4 to PDF + PNGs, posters to PNG, banners to PNG, with a fit check. |
 | `system/qr.py` | Makes a QR code and checks that images decode. |
-| `assets/logos/` | Medinn, TinkerSpace (TinkerHub), IEDC CMC, Government of Kerala, KSCSTE, Kerala Biotechnology Commission. |
+| `assets/logos/` | Medinn, TinkerSpace (TinkerHub), IEDC CMC, Government of Keralam, KSCSTE, Kerala Biotechnology Commission. |
 | `templates/proposal.html` | 2-page A4 proposal: why, areas, who, outputs, schedule, budget, asks, QR. |
 | `templates/posters.html` | Blue hero poster and white "how it works" poster, 1080 x 1350. |
 | `templates/form-header.html` | 1600 x 400 Google Form header. |
